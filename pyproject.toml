@@ -1,0 +1,44 @@
+[project]
+name = "podcast-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "jiceher" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "caldav>=3.7.0",
+    "fastapi>=0.168.1",
+    "feedparser>=6.0.14",
+    "httpx>=0.29.0",
+    "keyring>=25.7.0",
+    "lameenc>=1.9.0",
+    "piper-tts>=1.9.2",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.5",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+podcast-agent = "podcast_agent:main"
+
+[project.optional-dependencies]
+pocket = [
+    "pocket-tts>=4.0.1",
+    "tokenizers<1",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.23,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "respx>=0.23.1",
+]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

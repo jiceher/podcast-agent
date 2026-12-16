@@ -1,0 +1,69 @@
+# ---- Personalization -------------------------------------------------------
+user:
+  name: "Julien"                 # how the host addresses you, e.g. "Jean-Christophe"
+  assistant_name: "Pauline"       # optional name of the host, e.g. "Léa"
+  language: fr             # fr | en : language of the script AND of the voice
+  voice_gender: female     # female | male
+  address_form: tu         # tu | vous (French only)
+  interests: []            # free hints used to pick highlights, e.g. [football, astronomie, cinéma]
+
+news:
+  country: FR              # Google News edition
+  # Order matters (episode order).
+  # Available: local, national, world, business, science, technology, sports, entertainment, health
+  categories: [national, world, science, sports]
+  items_per_category: 3
+
+# ---- Location --------------------------------------------------------------
+timezone: Europe/Paris
+home:
+  city: Paris
+  latitude: 48.8566
+  longitude: 2.3522
+
+# ---- Engines ---------------------------------------------------------------
+llm:                       # script writer
+  provider: openai         # ollama | anthropic | openai (any OpenAI-compatible API)
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+  api_key_env: DEEPSEEK_API_KEY
+  # Local fallback:  provider: ollama / model: qwen3:8b
+
+tts:
+  provider: piper          # piper (local, free) | azure
+  # voice: fr-FR-DeniseNeural                         # optional Azure voice override
+  # piper_model: models/piper/fr_FR-siwis-medium.onnx # optional Piper voice override
+  # By default the voice is chosen from user.language + user.voice_gender.
+
+script:
+  target_words: 1000
+  max_words: 1500
+
+# ---- Mail (strictly read-only IMAP, local copies) ----------------------------
+# Uncomment and adapt. Credentials go in .env (never here).
+# mail:
+#   lookback_hours: 24
+#   retention_days: 30         # local copies only; the mailboxes are never modified
+#   accounts:
+#     - {name: Free,  host: imap.free.fr,   username_env: FREE_USER,  password_env: FREE_PASS}
+#     - {name: Gmail, host: imap.gmail.com, username_env: GMAIL_USER, password_env: GMAIL_APP_PASSWORD}
+#     - {name: "1&1", host: imap.ionos.fr,  username_env: ONE_USER,   password_env: ONE_PASS}
+#   rules:
+#     personal_senders: []                         # e.g. ["marie@", "famille.fr"]
+#     administrative_senders: [impots.gouv.fr, ameli.fr, laposte.fr]
+#     deny_senders: []
+#   llm: {provider: ollama, model: qwen3:8b}       # local model recommended: mail never leaves the machine
+
+mail:
+  llm: {provider: ollama, model: qwen3:8b}   # mail bodies are classified locally, never sent to a cloud API
+  lookback_hours: 24
+  retention_days: 30
+  accounts:
+    # Direct read-only IMAP (credentials from the OS keychain). Windows test setup.
+    - {name: Free, host: imap.free.fr, username_env: FREE_USER, password_env: FREE_PASS}
+    - {name: "1&1", host: imap.ionos.fr, username_env: ONE_USER, password_env: ONE_PASS}
+    # On the Mac (target), use local copies kept by mbsync instead, see deploy/mbsyncrc.example:
+    # - {name: Free, type: maildir, path: ~/Mail/free}
+    # - {name: "1&1", type: maildir, path: ~/Mail/ionos}
+  rules:
+    administrative_senders: [impots.gouv.fr, ameli.fr, laposte.fr]

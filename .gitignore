@@ -1,0 +1,6 @@
+.venv/
+output/
+data/location.json
+.env
+__pycache__/
+logs/

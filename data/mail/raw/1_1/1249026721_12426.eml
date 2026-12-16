@@ -1,0 +1,414 @@
+Return-Path: <no_reply@email.apple.com>
+Authentication-Results: kundenserver.de; dkim=pass header.i=@email.apple.com
+ header.s=email0517; spf=pass smtp.mailfrom=no_reply@email.apple.com;
+ dmarc=pass header.from=email.apple.com policy.dmarc=reject; iprev=pass
+ policy.iprev=17.23.6.19
+Received: from st57p01nt-txnmsbadger003105.apple.com ([17.23.6.19]) by
+ mx.kundenserver.de (mxeue101 [212.227.15.188]) with ESMTPS (Nemesis) id
+ 1MXnQI-1xttrJ3F9g-00ShYF for <julien@richef.eu>; Tue, 15 Dec 2026 18:16:18
+ +0100
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=email.apple.com;
+	s=email0517; t=1797354962;
+	bh=ciDaTiEcuFBV0Zd6y0oMEUCow6gknO8rjdfdBO2qN20=;
+	h=Date:From:To:Message-ID:Subject:Content-Type;
+	b=apXHlGdWUvYTYrFLuzBRM3dpxhose6qRU+jx31Lo+qHaJ/4rwjitXlOv6ssV8zWe4
+	 hkbQYjii51Nf6OlQpjUxP2QCXIIvVAluM7G7aHy/ZyTmsEZPglBaWqsZwP6q6O+97r
+	 uUwSMtohs+RCFxMzY8SppUYXFOGnXsgidVxSp6FJSM0mfNcsETqvGh3F9wGb817rl4
+	 XWcD6u+rmKTLAyrZgogpWoZ5lIbzO+b0ettZUdqqDobPZWXtnrMy9TW66CdeOH3AjV
+	 iYK1WGH2PlYoY+udwOTk5mwYveF+vLalfI1/+WdimEplllah+2DPN3UD+auTYlhNHZ
+	 azsppBIJYlhZg==
+Date: Tue, 15 Dec 2026 17:16:02 +0000 (GMT)
+From: Apple <no_reply@email.apple.com>
+To: julien@richef.eu
+Message-ID: <1509929886.95029674.1797354962091@email.apple.com>
+Subject: =?ISO-8859-1?Q?Votre_re=E7u_Apple?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_95029672_924421602.1797354962090"
+X-Broadcast-Id: 10631
+X-Attach-Flag: N
+X-COMMS-C: false
+X-Sent-To: julien@richef.eu,2,E7U%2BaLZOFiL6ngAnBZ9nEnb4cHWotUeUJKNZNcH01GL3U4paBzxg3U1kQFVSV%2Fn1%2Bz4m4xQBfWBf%2FqsgGxSjNlDD%2FY1YM%2Fu4%2BHvfQlMqa0sIj3TOd%2FA6Ww%2Bxo0z%2FDPk6NXGIilMkbvlC6JJQMZRWbKERjuqx7rU3nO5cVCClQGHEbYoiwvNo6OO2nC9JG%2FZdeqtCAbL8kJZt01ZlEOIuWv1RHQul9tsg%2Fd4ieruFN%2FM4mfqtR5Xes2qc9xvtxyUBZ8%2FSFeewR%2Fkm8iScUWj9cH5sGmn7Cvy4jq4DXyHMFLOfCqaW5blPksJ6vqiRuCIAFHw%2FrfWYBMz7oD9pNS%2FaIs1n74F%2B3fUfgcW8jv6oAlID1wCwzn13X3SLfh4t5Zqyk9YlxwwlsFmhyHD8EGIdvcZxuZcyxJodCKMQYrrMCfUYyAMEJZnfF7z9tpz%2BPnS%2B
+X-TXN_ID: 938a2029-c285-439d-ad31-351b7b5ff10d
+X-DKIM_SIGN_REQUIRED: YES
+X-EmailType-Id: 10631
+X-Business-Group: iTunes
+X-Country: US
+Envelope-To: <julien@richef.eu>
+X-Spam-Flag: NO
+UI-InboundReport: notjunk:1;M01:P0:wQ5l7Hag+vU=;fRDwYwHKIjLFZKNI2bMI+Iq3HGDP
+ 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
+
+------=_Part_95029672_924421602.1797354962090
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: QUOTED-PRINTABLE
+Content-Disposition: inline
+
+Facture
+ -----------------------------------------------------------
+
+15 d=C3=A9cembre 2026
+
+S=C3=A9quence=C2=A0: 1-15168851492
+N=C2=B0 de commande : MVGN0JNV78
+Document=C2=A0: 838233997554
+Compte=C2=A0Apple=C2=A0: julien@richef.eu
+
+Apple TV
+Mensuel
+Renouv. le 15 janvier 2027
+9,99=C2=A0=E2=82=AC
+Dont TVA =C3=A0 20=C2=A0%1,66=C2=A0=E2=82=AC
+Facturation et paiement
+julien richefeu
+2, rue des pavillons
+75020 paris
+France
+Sous-total
+8,33=C2=A0=E2=82=AC
+TVA factur=C3=A9e au taux de 20=C2=A0%
+1,66=C2=A0=E2=82=AC
+PayPal
+9,99=C2=A0=E2=82=AC
+Vous pouvez d=C3=A9sactiver les re=C3=A7us de renouvellement pour ne plus r=
+ecevoir d=E2=80=99e=E2=80=91mails =C3=A0 chaque renouvellement d=E2=80=99ab=
+onnement ou paiement. Consultez vos re=C3=A7us =C3=A0 tout moment dans les =
+r=C3=A9glages de l=E2=80=99App=C2=A0Store > Historique des achats.
+
+D=C3=A9sactiver les e-mails de re=C3=A7u de renouvellement
+https://link.apple.com/account/toggle-renewal-receipts/c5c88741-63be-4ea6-9=
+214-c01f7261aeff?storefront=3DFRA&locale=3Dfr-fr
+
+Obtenir de l=E2=80=99aide pour les abonnements et les achats
+
+G=C3=A9rer les abonnements
+https://apps.apple.com/account/subscriptions
+
+Historique des achats
+https://apps.apple.com/account/purchases
+
+Signaler un probl=C3=A8me
+https://reportaproblem.apple.com
+
+Afficher les d=C3=A9tails du compte
+https://buy.itunes.apple.com/WebObjects/MZFinance.woa/wa/accountSummary?mt=
+=3D8
+
+Consulter l=E2=80=99assistance=C2=A0Apple
+https://support.apple.com/billing
+
+Pour annuler votre achat dans les 14=C2=A0jours suivant la r=C3=A9ception d=
+e ce re=C3=A7u, signalez un probl=C3=A8me (https://reportaproblem.apple.com=
+/) ou contactez=E2=80=91nous (https://www.apple.com/support/itunes/contact/=
+).
+
+En savoir plus sur votre droit de r=C3=A9tractation (https://www.apple.com/=
+legal/internet-services/itunes/fr/rightofwithdrawal-fr.pdf)
+
+TM et =C2=A9=C2=A02026 Apple Distribution International=C2=A0Ltd. Hollyhill=
+ Industrial Estate, Hollyhill, Cork, Irlande
+
+Ireland VAT Reg No. IE9700053D
+
+
+
+Tous droits r=C3=A9serv=C3=A9s
+https://www.apple.com/fr/legal/
+
+Engagement de confidentialit=C3=A9
+https://www.apple.com/fr/privacy/
+
+Conditions g=C3=A9n=C3=A9rales de vente
+https://www.apple.com/legal/internet-services/itunes/fr/terms.html#SALE
+------=_Part_95029672_924421602.1797354962090
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: QUOTED-PRINTABLE
+Content-Disposition: inline
+
+<html><head><meta name=3D"format-detection" content=3D"telephone=3Dno, date=
+=3Dno, address=3Dno, email=3Dno, url=3Dno"/><style data-emotion=3D"custom 1=
+bmuuw6 hnrueo 1ago99h 1p2cbqg m31y3a k8mnj0 6ffxnu rgm23z vl9saf m8pcrg 1dp=
+ba94 1cfbe7l ytumd6 1jcan1v 1sstyyn xg5gs4 4cxybv 1mv33yo 1yjvs5a 133bmcq 9=
+ro87k 1usedrw o0x0cp omvd4k b0vn9s udesjd i8xbl3 toqqp6 1nn7g7i 4anrg1 1uk1=
+gs8 460tp8 3f947x p1rp1y 10zimdb eateds 9urhlu 16fxnit 1deqyu 1y5v3n3 ixybl=
+9 1s7arqf pozur9 xbqerm 1gutsid 1ddb2z2">.custom-1bmuuw6{margin:20px 0px;fo=
+nt-family:system-ui,-apple-system,BlinkMacSystemFont,SF Pro,Segoe UI,Helvet=
+ica Neue,Helvetica,Arial,sans-serif;color:rgb(51, 51, 51);line-height:23px;=
+padding:20px;}.custom-1bmuuw6 .action{background-color:#027eff;color:#fff;}=
+.custom-1bmuuw6 .body-link{text-decoration:none;color:#0070C9;}.custom-hnru=
+eo{max-width:660px;margin:0 auto;}.custom-1ago99h{width:100%;}.custom-1p2cb=
+qg{margin-bottom:50px;}.custom-m31y3a{padding-bottom:40px;}.custom-k8mnj0{d=
+isplay:inline-block;font-weight:550;line-height:32px;margin:0;font-size:32p=
+x;color:#333333;display:inline-block;font-weight:550;line-height:32px;margi=
+n:0;font-size:32px;color:#333333;}.custom-6ffxnu{margin-bottom:25px;margin-=
+top:25px;width:100%;}.custom-rgm23z{margin-top:40px;width:100%;}.custom-rgm=
+23z+.custom-rgm23z{margin-top:25px;}.custom-vl9saf{font-size:17px;color:#33=
+3333;font-weight:550;line-height:20px;margin:0;}.custom-m8pcrg{font-size:14=
+px;color:#666666;line-height:20px;margin:0;}.rtl .custom-m8pcrg{margin-righ=
+t:5px;margin-left:0;}@media(max-width: 480px){.rtl .custom-m8pcrg{margin-ri=
+ght:0;}}.ltr .custom-m8pcrg{margin-right:0;margin-left:5px;}@media(max-widt=
+h: 480px){.ltr .custom-m8pcrg{margin-left:0;}}.rtl .custom-m8pcrg{margin-ri=
+ght:0;margin-left:0;}.ltr .custom-m8pcrg{margin-right:0;margin-left:0;}.cus=
+tom-1dpba94{font-weight:300;font-size:17px;line-height:23px;font-size:14px;=
+color:#666666;line-height:20px;margin:0;}.rtl .custom-1dpba94{margin-right:=
+5px;margin-left:0;}@media(max-width: 480px){.rtl .custom-1dpba94{margin-rig=
+ht:0;}}.ltr .custom-1dpba94{margin-right:0;margin-left:5px;}@media(max-widt=
+h: 480px){.ltr .custom-1dpba94{margin-left:0;}}.rtl .custom-1dpba94{margin-=
+right:0;margin-left:0;}.ltr .custom-1dpba94{margin-right:0;margin-left:0;}.=
+custom-1cfbe7l{font-weight:300;font-size:17px;line-height:23px;}.custom-ytu=
+md6{text-decoration:none;}.custom-1jcan1v{border-top:1px #ddd solid;padding=
+-top:15px;width:100%;}.custom-1sstyyn{margin:40px 0px;}.custom-xg5gs4{font-=
+size:17px;font-weight:550;line-height:21px;padding-bottom:8px;color:#333333=
+;margin:0;}.custom-4cxybv{padding-bottom:8px;}.custom-1mv33yo{font-size:17p=
+x;font-weight:300;color:#0070C9;text-decoration:none;line-height:27px;}.cus=
+tom-1mv33yo:link{text-decoration:none;color:#0070C9;}.custom-1mv33yo:visite=
+d{text-decoration:none;color:#0070C9;}.custom-1mv33yo:hover{text-decoration=
+:none;color:#0070C9;}.custom-1mv33yo:active{text-decoration:none;color:#007=
+0C9;}.custom-1yjvs5a{margin-bottom:32px;}.custom-133bmcq{font-weight:300;fo=
+nt-size:17px;line-height:23px;font-size:13px;color:#888888;margin-top:0;mar=
+gin-bottom:0;line-height:20px;}.custom-133bmcq a{color:#666666;}.custom-9ro=
+87k a:link{color:#666;}.footer-copy+.custom-9ro87k{margin-top:-20px;}.custo=
+m-1usedrw{color:#666;text-decoration:none;font-size:13px;}.custom-1usedrw:v=
+isited{text-decoration:none;color:#666;}.custom-1usedrw:hover{text-decorati=
+on:none;color:#666;}.custom-1usedrw:active{text-decoration:none;color:#666;=
+}.custom-o0x0cp{color:#999;margin:0px 5px;text-align:center;font-size:13px;=
+}.custom-omvd4k{width:60px;padding-inline:0 20px;}.custom-b0vn9s{box-sizing=
+:border-box;width:60px;height:auto;border-radius:14px;border:1px solid rgba=
+(128,128,128,0.2);}.custom-udesjd{padding-top:0;}@media(max-width: 480px){.=
+custom-udesjd{display:block;padding-top:0;}}.custom-i8xbl3{padding-inline-s=
+tart:32px;}.rtl .custom-i8xbl3{text-align:left;}.ltr .custom-i8xbl3{text-al=
+ign:right;}@media(max-width: 480px){.custom-i8xbl3{display:block;margin-top=
+:10px;padding-inline-start:0;width:100%;}.ltr .custom-i8xbl3{text-align:lef=
+t;}.rtl .custom-i8xbl3{text-align:right;}}.custom-toqqp6{font-weight:300;fo=
+nt-size:17px;line-height:23px;font-size:17px;color:#333333;font-weight:550;=
+line-height:20px;margin:0;}.custom-1nn7g7i{width:100%;}@media(max-width: 48=
+0px){.custom-1nn7g7i{text-align:center;}}.custom-4anrg1{font-size:14px;line=
+-height:1.47059;font-weight:200;letter-spacing:-0.022em;border-color:transp=
+arent;border-width:0px;border-radius:8px;cursor:pointer;display:inline-bloc=
+k;min-width:260px;max-width:340px;padding:8px 15px;margin:5px 0;text-align:=
+center;white-space:nowrap;}@media(max-width: 480px){.custom-4anrg1{min-widt=
+h:100%;}}.custom-1uk1gs8{margin:0;}.custom-460tp8{font-size:14px;color:#333=
+333;margin:0;display:inline-block;line-height:20px;margin-bottom:10px;}.rtl=
+ .custom-460tp8{margin-right:0;margin-left:5px;}.ltr .custom-460tp8{margin-=
+right:5px;margin-left:0;}.custom-3f947x{font-size:14px;color:#333333;margin=
+:0;display:inline-block;line-height:20px;font-weight:550;margin-right:5px;}=
+.rtl .custom-3f947x{margin-right:0;margin-left:5px;}.ltr .custom-3f947x{mar=
+gin-right:5px;margin-left:0;}.custom-p1rp1y{font-weight:300;font-size:17px;=
+line-height:23px;font-size:14px;color:#333333;margin:0;display:inline-block=
+;line-height:20px;}.rtl .custom-p1rp1y{margin-right:0;margin-left:5px;}.ltr=
+ .custom-p1rp1y{margin-right:5px;margin-left:0;}.custom-10zimdb{margin-top:=
+48px;width:100%;font-size:17px;}.payment-information+.custom-10zimdb{margin=
+-top:25px;}.custom-10zimdb+*{border-top:1px solid #e5e5e5;padding-top:48px;=
+}@media(max-width: 480px){.custom-10zimdb .payment-information__left{paddin=
+g-bottom:25px;}.custom-10zimdb .payment-information__col{width:100%!importa=
+nt;}}.custom-eateds{font-size:21px;color:#333333;font-weight:550;line-heigh=
+t:29px;margin:0;padding-bottom:8px;font-size:21px;color:#333333;font-weight=
+:550;line-height:20px;margin:0;padding-bottom:8px;}.custom-9urhlu{display:i=
+nline-block;width:50%;vertical-align:top;}.custom-16fxnit{font-size:17px;fo=
+nt-weight:300;color:#333333;line-height:25px;vertical-align:top;margin:0;pa=
+dding-right:6px;}.payment-information__subtotal-group+.custom-1deqyu{margin=
+-top:14px;}.custom-1y5v3n3{font-size:17px;font-weight:300;color:#333333;lin=
+e-height:25px;vertical-align:top;margin:0;display:inline-block;width:66%;te=
+xt-align:start;}.custom-ixybl9{font-size:17px;font-weight:300;color:#333333=
+;line-height:25px;vertical-align:top;margin:0;display:inline-block;width:34=
+%;text-align:end;}.custom-1s7arqf{margin:0;line-height:25px;}.custom-pozur9=
+{margin-top:12.5px;margin-bottom:12.5px;border:none;height:1px;color:#e5e5e=
+5;background-color:#e5e5e5;}.custom-xbqerm{font-weight:300;font-size:17px;l=
+ine-height:23px;font-size:17px;font-weight:550;color:#333333;line-height:25=
+px;vertical-align:top;margin:0;display:inline-block;width:66%;text-align:st=
+art;letter-spacing:0;}.custom-1gutsid{font-weight:300;font-size:17px;line-h=
+eight:23px;margin:0;line-height:25px;font-weight:550;}.rtl .custom-1ddb2z2{=
+margin-right:0;margin-left:10px;}.ltr .custom-1ddb2z2{margin-right:10px;mar=
+gin-left:0;}</style></head><body class=3D"custom-1bmuuw6"><div lang=3D"fr-f=
+r" dir=3D"ltr" class=3D"ltr custom-hnrueo" id=3D"email_container"><div id=
+=3D"header_section" class=3D"custom-1ago99h"><div class=3D"header custom-1p=
+2cbqg"><div class=3D"header__container custom-m31y3a"><img height=3D"24" sr=
+c=3D"https://s.mzstatic.com/email/modern/logo/apple-134-70x84.png" alt=3D"A=
+pple"/></div><div class=3D"header__container"><h1 class=3D"custom-k8mnj0">F=
+acture</h1></div></div></div><div id=3D"body_section" class=3D"custom-6ffxn=
+u"><div class=3D"billing-information"><p class=3D"custom-460tp8">15 d=C3=A9=
+cembre 2026</p><div><p class=3D"custom-3f947x">S=C3=A9quence=C2=A0:</p><p c=
+lass=3D"custom-p1rp1y">1-15168851492<br/></p></div><div><p class=3D"custom-=
+3f947x">N=C2=B0 de commande :</p><p class=3D"custom-p1rp1y">MVGN0JNV78<br/>=
+</p></div><div><p class=3D"custom-3f947x">Document=C2=A0:</p><p class=3D"cu=
+stom-p1rp1y">838233997554<br/></p></div><div><p class=3D"custom-3f947x">Com=
+pte=C2=A0Apple=C2=A0:</p><p class=3D"custom-p1rp1y">julien@richef.eu<br/></=
+p></div></div><table width=3D"100%" class=3D"lockup subscription-lockup__co=
+ntainer custom-rgm23z"><tr class=3D"subscription-lockup"><td valign=3D"top"=
+ class=3D"custom-omvd4k"><img width=3D"60" alt=3D"" src=3D"https://is1-ssl.=
+mzstatic.com/image/thumb/Features/v4/61/84/84/61848455-b094-13fb-6a2f-5c971=
+be13a2b/0db26dc7-e335-48e5-8bcf-b4925a0652b0.png/120x0w.jpg" class=3D"custo=
+m-b0vn9s"/></td><td valign=3D"top" class=3D"subscription-lockup__content cu=
+stom-udesjd"><p class=3D"custom-vl9saf">Apple TV</p><p class=3D"custom-1dpb=
+a94">Mensuel<br/></p><p class=3D"custom-1dpba94">Renouv. le 15 janvier 2027=
+<br/></p></td><td valign=3D"top" class=3D"subscription-lockup__bottom-text_=
+_col custom-i8xbl3"><p class=3D"custom-toqqp6">9,99=C2=A0=E2=82=AC<br/></p>=
+<p class=3D"custom-m8pcrg"><span class=3D"custom-1ddb2z2"><p class=3D"custo=
+m-1dpba94">Dont TVA =C3=A0 20=C2=A0%<br/></p></span><span class=3D"custom-1=
+uk1gs8"><p class=3D"custom-1dpba94">1,66=C2=A0=E2=82=AC<br/></p></span></p>=
+</td></tr></table><div class=3D"payment-information custom-10zimdb"><h2 cla=
+ss=3D"custom-eateds">Facturation et paiement</h2><div><div class=3D"payment=
+-information__col payment-information__left custom-9urhlu"><p class=3D"cust=
+om-16fxnit">julien richefeu</p><p class=3D"custom-16fxnit">2, rue des pavil=
+lons</p><p class=3D"custom-16fxnit">75020 paris</p><p class=3D"custom-16fxn=
+it">France</p></div><div class=3D"payment-information__col custom-9urhlu"><=
+div class=3D"payment-information__subtotal-group custom-1deqyu"><p class=3D=
+"custom-1y5v3n3">Sous-total<!-- --> </p><div class=3D"custom-ixybl9"><p cla=
+ss=3D"custom-1s7arqf">8,33=C2=A0=E2=82=AC<!-- --> </p></div><p class=3D"cus=
+tom-1y5v3n3">TVA factur=C3=A9e au taux de 20=C2=A0%<!-- --> </p><div class=
+=3D"custom-ixybl9"><p class=3D"custom-1s7arqf">1,66=C2=A0=E2=82=AC<!-- --> =
+</p></div></div><hr class=3D"custom-pozur9"/><p class=3D"custom-xbqerm">Pay=
+Pal<br/></p><div class=3D"custom-ixybl9"><p class=3D"custom-1gutsid">9,99=
+=C2=A0=E2=82=AC<br/></p></div></div></div></div></div><div id=3D"footer_sec=
+tion" class=3D"custom-1jcan1v"><p class=3D"custom-1cfbe7l">Vous pouvez d=C3=
+=A9sactiver les re=C3=A7us de renouvellement pour ne plus recevoir d=E2=80=
+=99e=E2=80=91mails =C3=A0 chaque renouvellement d=E2=80=99abonnement ou pai=
+ement. Consultez vos re=C3=A7us =C3=A0 tout moment dans les r=C3=A9glages d=
+e l=E2=80=99App=C2=A0Store > Historique des achats.<br/></p><div class=3D"c=
+ta-button action-button-cell custom-1nn7g7i"><a href=3D"https://link.apple.=
+com/account/toggle-renewal-receipts/c5c88741-63be-4ea6-9214-c01f7261aeff?st=
+orefront=3DFRA&locale=3Dfr-fr" target=3D"_=3Dblank" rel=3D"nofollow"><butto=
+n class=3D"action custom-4anrg1">D=C3=A9sactiver les e-mails de re=C3=A7u d=
+e renouvellement</button></a></div><div class=3D"link-group custom-1sstyyn"=
+><h3 class=3D"custom-xg5gs4">Obtenir de l=E2=80=99aide pour les abonnements=
+ et les achats</h3><div class=3D"custom-4cxybv"><a href=3D"https://apps.app=
+le.com/account/subscriptions" target=3D"_=3Dblank" rel=3D"nofollow" class=
+=3D"body-link custom-1mv33yo">G=C3=A9rer les abonnements<!-- --> <!-- -->=
+=E2=80=BA</a></div><div class=3D"custom-4cxybv"><a href=3D"https://apps.app=
+le.com/account/purchases" target=3D"_=3Dblank" rel=3D"nofollow" class=3D"bo=
+dy-link custom-1mv33yo">Historique des achats<!-- --> <!-- -->=E2=80=BA</a>=
+</div><div class=3D"custom-4cxybv"><a href=3D"https://reportaproblem.apple.=
+com" target=3D"_=3Dblank" rel=3D"nofollow" class=3D"body-link custom-1mv33y=
+o">Signaler un probl=C3=A8me<!-- --> <!-- -->=E2=80=BA</a></div><div class=
+=3D"custom-4cxybv"><a href=3D"https://buy.itunes.apple.com/WebObjects/MZFin=
+ance.woa/wa/accountSummary?mt=3D8" target=3D"_=3Dblank" rel=3D"nofollow" cl=
+ass=3D"body-link custom-1mv33yo">Afficher les d=C3=A9tails du compte<!-- --=
+> <!-- -->=E2=80=BA</a></div><div class=3D"custom-4cxybv"><a href=3D"https:=
+//support.apple.com/billing" target=3D"_=3Dblank" rel=3D"nofollow" class=3D=
+"body-link custom-1mv33yo">Consulter l=E2=80=99assistance=C2=A0Apple<!-- --=
+> <!-- -->=E2=80=BA</a></div></div><div class=3D"footer-copy custom-1yjvs5a=
+"><p class=3D"footer-copy custom-133bmcq">Pour annuler votre achat dans les=
+ 14=C2=A0jours suivant la r=C3=A9ception de ce re=C3=A7u, <a class=3D"foote=
+r-link custom-ytumd6" target=3D"_blank" rel=3D"noopener nofollow" href=3D"h=
+ttps://reportaproblem.apple.com/">signalez un probl=C3=A8me</a> ou <a class=
+=3D"footer-link custom-ytumd6" target=3D"_blank" rel=3D"noopener nofollow" =
+href=3D"https://www.apple.com/support/itunes/contact/">contactez=E2=80=91no=
+us</a>.<br/></p><p class=3D"footer-copy custom-133bmcq"><a class=3D"footer-=
+link custom-ytumd6" target=3D"_blank" rel=3D"noopener nofollow" href=3D"htt=
+ps://www.apple.com/legal/internet-services/itunes/fr/rightofwithdrawal-fr.p=
+df">En savoir plus sur votre droit de r=C3=A9tractation</a><br/></p></div><=
+div class=3D"footer-copy custom-1yjvs5a"><p class=3D"footer-copy custom-133=
+bmcq">TM et =C2=A9=C2=A02026 Apple Distribution International=C2=A0Ltd. Hol=
+lyhill Industrial Estate, Hollyhill, Cork, Irlande<br/></p><p class=3D"foot=
+er-copy custom-133bmcq">Ireland VAT Reg No. IE9700053D<br/></p></div><div c=
+lass=3D"inline-link-group custom-9ro87k"><span><a href=3D"https://www.apple=
+.com/fr/legal/" class=3D"custom-1usedrw">Tous droits r=C3=A9serv=C3=A9s</a>=
+<span class=3D"custom-o0x0cp"> | </span></span><span><a href=3D"https://www=
+.apple.com/fr/privacy/" class=3D"custom-1usedrw">Engagement de confidential=
+it=C3=A9</a><span class=3D"custom-o0x0cp"> | </span></span><span><a href=3D=
+"https://www.apple.com/legal/internet-services/itunes/fr/terms.html#SALE" c=
+lass=3D"custom-1usedrw">Conditions g=C3=A9n=C3=A9rales de vente</a></span><=
+/div></div></div></body></html>
+------=_Part_95029672_924421602.1797354962090--
