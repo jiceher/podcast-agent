@@ -30,7 +30,8 @@ llm:                       # script writer
   # Local fallback:  provider: ollama / model: qwen3:8b
 
 tts:
-  provider: piper          # piper (local, free) | azure
+  provider: piper          # piper (local, light) | pocket (Kyutai Pocket TTS, local, needs: uv sync --extra pocket) | azure (cloud)
+  # pocket_voice: estelle    # Pocket TTS voice (default from user.language + voice_gender); pocket_language: french | french_24l
   # voice: fr-FR-DeniseNeural                         # optional Azure voice override
   # piper_model: models/piper/fr_FR-siwis-medium.onnx # optional Piper voice override
   # By default the voice is chosen from user.language + user.voice_gender.
