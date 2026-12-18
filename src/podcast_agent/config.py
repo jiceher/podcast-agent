@@ -119,6 +119,8 @@ class ScriptConfig(BaseModel):
 class TTSConfig(BaseModel):
     provider: Literal["azure", "piper", "pocket"] = "azure"  # azure (cloud) | piper (local) | pocket (Kyutai, local)
     pocket_language: str | None = None  # default from user.language (french, english, french_24l...)
+    pocket_temperature: float | None = None  # sampling temperature (None: model default 0.3); lower = steadier, fewer slips
+    pocket_max_tokens: int | None = None  # max tokens per generated chunk (None: library default 50); lower = shorter chunks
     pocket_voice: str | None = None  # default from user.language + user.voice_gender (e.g. estelle)
     piper_dir: str = "models/piper"
     piper_model: str | None = None  # default: derived from user.language + user.voice_gender
@@ -126,6 +128,7 @@ class TTSConfig(BaseModel):
     rate: str = "+0%"
     output_format: str = "audio-24khz-48kbitrate-mono-mp3"
     chunk_chars: int = 2500
+    pronunciations: dict[str, str] = Field(default_factory=dict)  # {"Puyraimond": "Puiraimon"}: respell what the voice gets wrong
     key_env: str = "AZURE_SPEECH_KEY"
     region_env: str = "AZURE_SPEECH_REGION"
 

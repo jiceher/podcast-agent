@@ -103,7 +103,7 @@ def test_quote_inserted_deterministically():
 def test_normalize_and_separators():
     from podcast_agent.tts.normalize import normalize_for_speech
 
-    assert normalize_for_speech("13,3 km/h, 10 %, 7°C") == "13 virgule 3 kilomètres par heure, 10 pour cent, 7 degrés"
+    assert normalize_for_speech("13,3 km/h, 10 %, 7°C") == "treize virgule trois kilomètres par heure, dix pour cent, sept degrés"
     assert clean("a\n\n---\n\nb") == "a\n\nb"
 
 

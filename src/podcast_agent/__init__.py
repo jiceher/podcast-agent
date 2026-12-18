@@ -64,8 +64,15 @@ def _load_dotenv(path: str = ".env") -> None:
                 os.environ.setdefault(k.strip(), v.strip().strip("\"'"))
 
 
-def _day_dir(cfg, day: str | None) -> Path:
+def _day_dir(cfg, day: str | None, needs: str | None = None) -> Path:
+    """Output folder of the day. When `needs` (an input file) is missing today and no --date was given, reuse the
+    latest folder that has it, so `write` / `tts` can be re-run after midnight on the last collected data."""
     d = cfg.output_dir / (day or date.today().isoformat())
+    if needs and not day and not (d / needs).exists():
+        found = sorted(p for p in cfg.output_dir.glob("*") if (p / needs).exists())
+        if found:
+            print(f"no {needs} in {d}, using {found[-1]}")
+            return found[-1]
     d.mkdir(parents=True, exist_ok=True)
     return d
 
@@ -135,7 +142,8 @@ def main() -> None:
         for line in check_accounts(cfg) or ["no mail accounts configured"]:
             print(line)
         return
-    out = _day_dir(cfg, args.date)
+    needs = {"write": "data.json", "tts": "script.md"}.get(cmd)
+    out = _day_dir(cfg, args.date, needs)
 
     if cmd in ("collect", "run"):
         data = asyncio.run(collect_all(cfg))
@@ -148,7 +156,7 @@ def main() -> None:
         n = word_count(text)
         print(f"wrote {out / 'script.md'} ({n} words, about {n / 150:.1f} min)")
     if cmd in ("tts", "run"):
-        text = normalize_for_speech((out / "script.md").read_text(encoding="utf-8"), cfg.user.language)
+        text = normalize_for_speech((out / "script.md").read_text(encoding="utf-8"), cfg.user.language, cfg.tts.pronunciations)
         provider = args.tts or cfg.tts.provider
         if provider == "piper":
             from .tts.piper import synthesize_local as synthesize
