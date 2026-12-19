@@ -2,7 +2,8 @@ import sys
 import types
 
 import pytest
-import torch
+
+torch = pytest.importorskip("torch", reason="Pocket TTS extra not installed (uv sync --extra pocket)")
 
 from podcast_agent.config import Config
 from podcast_agent.tts.pocket import pocket_settings, synthesize_pocket
