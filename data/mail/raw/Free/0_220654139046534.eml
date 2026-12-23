@@ -1,0 +1,798 @@
+Return-Path: v-bplnbfb_clnmdjbph_lidjhhko_lidjhhko_a-1@bounce.particuliers3.engie.fr
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Mon, 21 Dec 2026 15:13:06 +0100
+ (CET)
+Received: from mail10271.particuliers3.engie.fr (mx28-g26.priv.proxad.net [172.20.243.98])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id 3B4E7F5EB1B
+	for <jiceher@free.fr>; Mon, 21 Dec 2026 15:13:06 +0100 (CET)
+Received-SPF: pass (mx28-g26.free.fr: domain of bounce.particuliers3.engie.fr designates 129.41.77.191 as permitted sender) client-ip=129.41.77.191; envelope-from=v-bplnbfb_clnmdjbph_lidjhhko_lidjhhko_a-1@bounce.particuliers3.engie.fr; helo=mail10271.particuliers3.engie.fr;
+Received: from mail10271.particuliers3.engie.fr ([129.41.77.191])
+	by mx1-g20.free.fr (MXproxy) with ESMTPS for jiceher@free.fr
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 bits=256);
+	Mon, 21 Dec 2026 15:13:06 +0100 (CET)
+X-ProXaD-SC: state=HAM score=0
+X-ProXaD-Cause: dmFkZTFqeMo224QhVB3/l0GDRS/sLJSAuhYZmAC7R6bFLJJHvBRwT7vLru66c3F8W8JtFupr0r07Xfwi9lR1yZn8w/0V5u3EFdx/LAy9IcMOJ8QAOhB3fL5tRLx6EAmY24OSul4COPnFTou8czgb3gZWFGyXPaYHC3wmYGkpBztCK4nbq1M4oTIRDf9HijmYuNU2O4T3E1OC601lTwEtI9bjjCI1nVT0AWHGufQwm7JlCXoLS3Y0o5RuSJGJ7RWeG7EiiMAktrrjSWOlb/MD/ZLuTbgw0WKxjG2S3kZ0gRuTiOfVwguauy+7cU3vk/TxUDMezaDInr14sebmvdCThDOdO2kBm+qVx9zcKhxdrNl4q8jl6qwY+v3vApZSvTP7XFuWynNsNX2QZYqSLQiEnFYCkwhNK2y+VkpnCUi1FtYXS7CaEZ/MtXpACWe+DJFkbM9Yn37tlqsYfw/d4g3CnzzmF5UpmeogIGsfvmaAcpNkIK1nywhgtpcXjKL4z9ApH1WFYdMby1gr9SXLE48NUOlZsbXH8ZlHOHoCEmX7ZSlPWogB63zXQyBr89gsOndm68DzIGvOPx3cP9Chqb8b4ciQOTJ6l/YFy79XYCGCGYCigDUZviLra0uLKCvV4YFRYGvuB6mbOj6z430dJ6yZxLny5fFZ9ebZz6hQ4n4RwxSDZ4NjGg
+X-ProXaD-Context: 
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=spop2048; d=particuliers3.engie.fr;
+ h=Date:From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:
+ X-CSA-Complaints; i=service-clients@particuliers3.engie.fr;
+ bh=Z9zVvJ/UHyp6NoPeq+et8XJle1p5MP0WvjNzDoQMjJY=;
+ b=SeIc5vNs6s/AKPFHyYQWdByE6DiULVeMqIAK4qoFoVFdUMZeDc8eCYtmd+aYRuIybeuVwNLGs3d9
+   lgd5Hakuu30zV6IqfyIF3uVzMHjt1e2ylHEvNx7qdjY32ls26SD/beqDeydqbyuaOncWpEY8KtLf
+   gzrvkKOcrq101k+/qtoBrZQUx1qxoj7KSAtqbHcFAyANBpjVhoyQVYESgRLpzHLnUgcazozSbupS
+   cZozltfB/1K0lplxgDmi7DwhAG0RyZ1HcRw4vaq0JMsjn71nAZq3w5XVJjwCaha7EozpCB8DIbL9
+   O1dEb0j+rxkxN26JcC+GLO79k9mCVil+BXhjnQ==
+Received: by bg63-ca-ec1.prod.awspr id h54pv43ain0u for <jiceher@free.fr>; Mon, 21 Dec 2026 14:13:05 +0000 (envelope-from <v-bplnbfb_clnmdjbph_lidjhhko_lidjhhko_a-1@bounce.particuliers3.engie.fr>)
+Date: Mon, 21 Dec 2026 14:13:05 +0000 (UTC)
+From: ENGIE Particuliers <service-clients@particuliers3.engie.fr>
+Reply-To: noreply@particuliers3.engie.fr
+To: jiceher@free.fr
+Message-ID: <14302408.192787191797862385994.JavaMail.app@ap61-ca-ec1.prod.awspr>
+Subject: Votre paiement en ligne
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_9677029_1597891363.1797862385986"
+x-mid: 33280337
+X-CSA-Complaints: whitelist-complaints@eco.de
+x-rpcampaign: sp33280337
+x-job: 33280337
+x-transactionId: EDGPPRODOCTOPUS0211224204
+x-orgId: 34802
+X-TUID: ly+lMaewRJTm
+
+------=_Part_9677029_1597891363.1797862385986
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+
+          <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "h=
+ttps://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"https://www.w3.org/1999/xhtml"=09xmlns:v=3D"urn:schemas-micr=
+osoft-com:vml"=09xmlns:o=3D"urn:schemas-microsoft-com:office:office" lang=
+=3D"fr">
+=09<head>
+=09=09<!--[if gte mso 9]>
+=09=09<xml>
+=09=09<o:OfficeDocumentSettings>
+=09=09<o:AllowPNG/>
+=09=09<o:PixelsPerInch>96</o:PixelsPerInch>
+=09=09</o:OfficeDocumentSettings></xml>
+=09=09<![endif]-->
+=09=09<meta http-equiv=3D"Content-Type"=09content=3D"text/html; charset=3DU=
+TF-8"/>
+=09=09<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3D9; IE=3D8; IE=3D=
+7; IE=3DEDGE"/>
+=09=09<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scal=
+e=3D1, user-scalable=3Dyes">
+=09=09<link href=3D"https://fonts.googleapis.com/css?family=3DLato:900|Lato=
+:normal|Lato:700"=09rel=3D"stylesheet"/>
+=09=09<title>ENGIE Particuliers</title>
+=09=09<style type=3D"text/css">
+=09=09#outlook a{padding:0}span.MsoHyperlink{mso-style-priority:1;color:inh=
+erit}span.MsoHyperlinkFollowed{mso-style-priority:1;
+color:inherit}body{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;=
+padding:0;color:#000000;margin:0 auto}
+.ExternalClass{width:100%;display:block!important}.ExternalClass,.ExternalC=
+lass *,.ExternalClass div,.ExternalClass font,.ExternalClass p,.ExternalCla=
+ss span,.ExternalClass{line-height:150%}
+img{outline:0;text-decoration:none;-ms-interpolation-mode:bicubic}a img{bor=
+der:none}u+* img+div{display:none}table td{border-collapse:collapse;
+mso-line-height-rule:exactly}table{border-collapse:collapse;mso-table-lspac=
+e:0;mso-table-rspace:0}a{color:inherit;text-decoration:none;
+mso-line-height-rule:exactly}.appleLinks,.appleLinksWhite{text-decoration:n=
+one!important}a[x-apple-data-detectors]{color:inherit!important;
+text-decoration:none!important;font-size:inherit!important;font-family:inhe=
+rit!important;font-weight:inherit!important;line-height:inherit!important}
+table[class^=3Dox] sup{font-size:.7em;vertical-align:baseline}sup{font-size=
+:.8em;vertical-align:text-top;line-height:1;height:0;
+mso-text-raise:24%}div>u+* table{zoom:100%}:not(#outlook).lato{font-family:=
+Lato,Arial,Helvetica,sans-serif!important}:not(#outlook).lato{font-family:L=
+ato,Arial,Helvetica,sans-serif!important}
+:not(#outlook).lato{font-family:Lato,Arial,Helvetica,sans-serif!important}
+.d_none {display:none!important}
+
+@media screen and (min-width:451px) and (max-width:640px),screen and (min-d=
+evice-width:451px) and (max-device-width:640px){
+=09=09.t_flnone{float:none!important}
+=09=09.t_w100p{width:100%!important}
+=09=09.t_flright{float:right!important}
+=09=09.t_flleft{float:left!important}
+=09=09.t_h16px{height:16px!important}.t_w40p{width:40%!important}
+=09=09.t_bxzborderminbox{box-sizing:border-box!important}
+=09=09.t_w50p{width:50%!important}
+=09=09.t_w80p{width:80%!important}
+=09=09.t_pb0px{padding-bottom:0!important}
+=09=09.t_fz12px{font-size:12px!important}
+=09=09.t_dnone{display:none!important}
+        .t_pr0{padding-right:0!important}
+}
+@media screen and (max-width:480px),screen and (max-device-width:480px){
+=09=09.m_flnone{float:none!important}
+.m_noDecoration{text-decoration:none!important}
+=09=09.m_flleft{float:left!important}
+=09=09.m_w100p{width:100%!important}
+=09=09.m_flright{float:right!important}
+=09=09.m_w75p{width:75%!important}
+=09=09.m_w80p{width:80%!important}
+=09=09.m_w90p{width:90%!important}
+=09=09.m_w95p{width:95%!important}
+=09=09.m_w33d33p{width:33.33%!important}
+=09=09.m_w33d34p{width:33.34%!important}
+=09=09.m_w25p{width:25%!important}
+=09=09.m_w0p{width:0%!important}=09=09
+=09=09.m_h16px{height:16px!important}
+=09=09.m_w40p{width:40%!important}
+=09=09.m_bxzborderminbox{box-sizing:border-box!important}
+=09=09.m_h0px{height:0!important}=09=09
+=09=09.m_mauto{margin:auto!important}
+=09=09.m_w83p{width:83%!important}
+=09=09.m_pb0px{padding-bottom:0!important}
+=09=09.m_pb40px{padding-bottom:40px!important}
+=09=09.m_pb20p{padding-bottom:20%!important}
+=09=09.m_pb20px{padding-bottom:20px!important}
+=09=09.m_pr20px{padding-right:20px!important}
+=09=09.m_pr0{padding-right:0!important}
+=09=09.m_pl0{padding-left:0!important}
+=09=09.m_pl20px{padding-left:20px!important}
+=09=09.m_pt20px{padding-top:20px!important}
+=09=09.m_pt10px{padding-top:10px!important}
+=09=09.m_lh20px{line-height:20px!important}
+=09=09.m_bdt1pxsolid333333{border-top:1px solid #ffffff!important}
+=09=09.m_bdr1pxsolid333333{border-right:1px solid #ffffff!important}
+=09=09.m_bdb1pxsolid333333{border-bottom:1px solid #ffffff!important}
+=09=09.m_bdl1pxsolid333333{border-left:1px solid #ffffff!important}
+=09=09.m_bgszauto100p{background-size:auto 100%!important}
+=09=09.m_lh14px{line-height:14px!important}
+=09=09.m_dnone{display:none!important}=09
+=09=09.m_lh34px{line-height:34px!important}
+=09=09.m_lato{font-family:Lato,Arial,Helvetica,sans-serif!important}
+=09=09.m_bloc{display:block!important}
+       =20
+}
+
+@media screen and (min-width:640px),(orientation:landscape) and (min-width:=
+640px){.d_center{float:none!important;margin:auto!important}
+.d_left{float:left!important}.d=09_right{float:right!important}
+}
+
+</style>
+</head>
+<body style=3D"background-color:#f5f5f5">
+=09<table cellpadding=3D"0"=09cellspacing=3D"0"=09border=3D"0" width=3D"100=
+%" style=3D"width:100%;margin-top:-1px">
+=09=09<tr class=3D"t_dnone m_dnone">
+=09=09=09<td height=3D"1" style=3D"height:1px;max-height:1px;font-size:1px;=
+line-height:1px"><span style=3D"display:block;width:640px;min-width:640px">=
+=C2=A0</span></td>
+=09=09</tr>
+=09=09<tr>
+=09=09=09<td align=3D"center" style=3D"background-color:#f2f2f2;font-family=
+:Lato,Arial,Helvetica,sans-serif;color:#666666;text-align:center;font-size:=
+.8em;padding-top:10px;padding-bottom:10px;vertical-align:middle;line-height=
+:1.2em">
+=09=09=09Consultez la <a href=3D"https://links.particuliers3.engie.fr/servl=
+et/MailView?ms=3DMzMyODAzMzcS1&r=3DLTExNzczNjQ1MzAzS0&j=3DMzA5MDc3MzkzNAS2&=
+mt=3D1&rt=3D0" name=3D"_MirrorPage_" xt=3D"SPCLICKTOVIEW" style=3D"text-dec=
+oration: underline" >version en ligne</a>.
+=09=09=09</td>
+=09=09</tr>
+=09=09<tr>
+=09=09=09<td style=3D"background-color:#f5f5f5">
+=09=09=09=09<table cellpadding=3D"0" cellspacing=3D"0"=09border=3D"0" width=
+=3D"640"=09align=3D"center" style=3D"margin:auto;background-color:#ffffff" =
+class=3D"d_center t_flnone t_mauto t_w100p m_flnone m_mauto m_w100p">
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"padding-top:30px;padding-bo=
+ttom:40px;text-align:center;backgroud-color:#17255F;">
+=09=09=09=09=09=09=09<a href=3D"https://links.particuliers3.engie.fr/ctt?ms=
+=3DMzMyODAzMzcS1&kn=3D12&r=3DLTExNzczNjQ1MzAzS0&b=3D0&j=3DMzA5MDc3MzkzNAS2&=
+mt=3D1&rt=3D0"
+=09=09=09=09=09=09=09=09 style=3D"color:#009de9;outline:0;border:none;margi=
+n:auto;" class=3D"t_w100p m_w100p"  name=3D"particuliers_engie_fr" >
+=09=09=09=09=09=09=09=09<img align=3D"center"      src=3D"https://media.eng=
+ie.fr/dgp/master/logo/logo140.png" alt=3D"ENGIE" width=3D"140" style=3D"bor=
+der:none;width:140px;" />
+=09=09=09=09=09=09=09</a>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr class=3D"m_dnone">
+=09=09=09=09=09=09<td height=3D"18"=09style=3D"height:20px;font-size:12px;l=
+ine-height:20px;background-color:#ffffff">
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td>
+=09=09=09=09=09=09<header role=3D"banner">
+=09=09=09=09=09=09<!--------Bandeau accroche sans image ---------------->
+=09=09=09=09=09=09=09<table =09cellpadding=3D"0"=09cellspacing=3D"0"=09bord=
+er=3D"0" width=3D"648"=09align=3D"center" style=3D"margin:auto;background-c=
+olor:#ffffff;"  role=3D"presentation"
+=09=09=09=09=09=09=09=09=09class=3D"d_center t_flnone t_mauto t_w100p m_fln=
+one m_mauto m_w100p">
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td>
+=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0" width=3D"648" align=3D"center" class=3D"d_left t_w100p t_flleft =
+m_w100p m_flright"  role=3D"presentation">
+                                            =09<!-- ligne gradiant-->
+=09=09=09=09=09=09=09=09=09=09=09<tr class=3D"m_dnone">
+=09=09=09=09=09=09=09=09=09=09=09=09<td  style=3D"vertical-align:bottom;">
+=09=09=09=09=09=09=09=09=09=09=09=09=09<img align=3D"left"      src=3D"http=
+s://media.engie.fr/dgp/master/bande.png" alt=3D"" height=3D"16" width=3D"45=
+0" style=3D"vertical-align:bottom;display:block;border:none;padding-left:0p=
+x;" class=3D"t_w75p t_h16px m_w0p m_h16px"  role=3D"presentation"/>
+=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09
+                                             <tr>
+=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"vertical-align:middle;marg=
+in:auto;">
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" width=3D"648" align=3D"right"  role=3D"presentation"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D"d_right t_flnone t_mauto=
+ t_w90p m_flright m_w95p">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td width=3D"20"></td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td>=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09 <table width=3D"450" align=
+=3D"left" height=3D"150" class=3D"m_w100p"   role=3D"presentation" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td align=3D"left" he=
+ight=3D"150"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09style=3D"text-alig=
+n:left;vertical-align:middle;padding-left:10px;mso-line-height-rule:exactly=
+;"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D" m_pt10px=
+ m_pb0px m_w100p" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<H1  role=3D"headi=
+ng" aria-level=3D"1"=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09style=3D"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09font-family:Lato,A=
+rial,Helvetica,sans-serif!important;color:#17255f;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09font-size:2em;line=
+-height:1.7em;=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09mso-line-height:15=
+0%!important;mso-line-height-rule:exactly;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09font-weight:700;te=
+xt-align:left;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09margin-top:20px;ma=
+rgin-bottom:0px;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09display:inline-blo=
+ck;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09"><!--[if gte mso =
+9]><p style=3D"line-height:45px;margin-top:20px;"><![endif]-->Votre paiemen=
+t en ligne a bien =C3=A9t=C3=A9 pris en compte.<!--[if gte mso 9]></p><![en=
+dif]-->
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</H1>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr style=3D"background-=
+color:#ffffff">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09   <td style=3D"padding-=
+top:0px;padding-bottom:20px;"><!-- COLUMN / 3ede60bc-db96-4ef6-81eb-7da3600=
+d1d13 -->
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table align=3D"ce=
+nter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"t_w16p m_w1=
+00p" role=3D"presentation" style=3D"width:450px" width=3D"450" ></table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09   </td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09   </tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09 </table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<!--[if gte mso 9]> </td><td alig=
+n=3D"right" width=3D120 style=3D"vertical-align:top;border-collapse:collaps=
+e"><![endif]-->
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09 <table width=3D"120" align=
+=3D"right" class=3D"m_w100p"  role=3D"presentation">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td align=3D"center" =
+class=3D" m_pt10px" style=3D"padding-top:0px;">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<img align=3D"middle"=
+      src=3D"https://media.engie.fr/dgp/master/images_entete/notifications.=
+gif" align=3D"middle" width=3D"130" style=3D"width:130px;height:130px;hspac=
+e=3D20" alt=3D"Notifications">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09 </table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td width=3D"16"></td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09</tr>
+                                           =09<!-- ligne gradiant-->
+=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09<td  style=3D"vertical-align:bottom;">
+=09=09=09=09=09=09=09=09=09=09=09=09=09<img align=3D"left"      src=3D"http=
+s://media.engie.fr/dgp/master/bande.png" alt=3D"" height=3D"16" width=3D"45=
+0" style=3D"vertical-align:bottom;display:block;border:none;padding-left:0p=
+x;" class=3D"t_w75p t_h16px m_w75p m_h16px"  role=3D"presentation"/>
+=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09<!--------FIN Bandeau accroche avec image ------------=
+---->
+=09=09=09=09=09=09</header>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td  align=3D"center" style=3D"padding-bottom:0px;padding=
+-top:20px;">
+=09=09=09=09=09=09=09<main role=3D"main">
+=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+" width=3D"530" align=3D"center" style=3D"font-family:Lato,Arial,Helvetica,=
+sans-serif;margin:auto;background-color:#ffffff;width:530px"  role=3D"prese=
+ntation"
+=09=09=09=09=09=09=09=09=09class=3D"d_center t_flnone t_mauto t_w90p m_flno=
+ne m_mauto m_w90p" >
+=09=09=09=09=09=09=09=09<tr class=3D"t_dnone m_dnone">
+=09=09=09=09=09=09=09=09=09<td height=3D"20"=09style=3D"height:20px;font-si=
+ze:.8empx;line-height:20px">=C2=A0</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"color:#343434;text-align:left;paddi=
+ng-bottom:0px;vertical-align:middle;">
+=09=09=09=09=09=09=09=09=09=09<h2 role=3D"heading" aria-level=3D"2" style=
+=3D"font-family:Lato,Arial,Helvetica,sans-serif;color:#343434;text-align:le=
+ft;font-size:1.2em;line-height:1.2em;font-weight:700;padding:0px;border-bot=
+tom:none;">
+=09=09=09=09=09=09=09=09=09=09 Bonjour MR et MME RICHEFEU, </h2>
+=09=09=09=09=09=09=09=09=09=09
+=09=09=09=09=09=09=09=09=09=09<p style=3D"margin-bottom:20px;margin-top:40p=
+x;font-size:1em;line-height:1.5em">Nous vous informons que votre paiement e=
+n ligne du 21/12/2026 d=E2=80=99un montant de 38.58 =E2=82=AC correspondant=
+ =C3=A0 la transaction n=C2=B0 828577 a bien =C3=A9t=C3=A9 pris en compte. =
+</p>
+=09=09=09=09=09=09=09=09=09=09<p style=3D"margin-bottom:20px;margin-top:0px=
+;font-size:1em;line-height:1.5em">Il sera visible dans votre historique de =
+paiement d=E2=80=99ici 48h, au plus tard. </p>
+=09=09=09=09=09=09=09=09=09=09
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr class=3D"t_dnone m_dnone">
+=09=09=09=09=09=09=09=09=09<td height=3D"30"=09style=3D"height:20px;font-si=
+ze:1em;line-height:2em">=C2=A0</td>
+=09=09=09=09=09=09=09=09</tr>=09
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td class=3D"m_pt20px" style=3D"background-color=
+:#ffffff;font-family:Lato,Arial,Helvetica,sans-serif;color:#343434;text-ali=
+gn:center;font-size:1em;font-weight:700;line-height:20px;vertical-align:bot=
+tom;">
+=09=09=09=09=09=09=09=09=09Merci de votre confiance
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09</main>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr style=3D"background-color:#ffffff;">
+=09=09=09=09=09=09<td style=3D"background-color:#ffffff;vertical-align:top;=
+">
+=09=09=09=09=09=09=09<table cellpadding=3D"0"=20
+=09=09=09=09=09=09=09=09cellspacing=3D"0" border=3D"0" width=3D"640" align=
+=3D"center"
+=09=09=09=09=09=09=09=09style=3D"width:640px;margin:auto;border:none;height=
+:120px;
+=09=09=09=09=09=09=09=09=09background-image:url('https://media.engie.fr/dgp=
+/master/fondblancvert.png');
+=09=09=09=09=09=09=09=09=09background:url('https://media.engie.fr/dgp/maste=
+r/fondblancvert.png') repeat-x left top/640px 130px;
+=09=09=09=09=09=09=09=09=09background-size:640px 130px;background-position:=
+left top;background-repeat:repeat-x;vertical-align:top"
+=09=09=09=09=09=09=09=09class=3D"d_center t_flnone t_mauto t_w100p m_flnone=
+ m_mauto m_w100p">
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td class=3D"t_bgszauto100p m_bgszauto100p" heig=
+ht=3D"120">
+=09=09=09=09=09=09=09=09=09=09<!--[if gte mso 12]>
+=09=09=09=09=09=09=09=09=09=09<v:image xmlns:v=3D"urn:schemas-microsoft-com=
+:vml" style=3D"width:648px;height:130px;" color=3D"#ffffff" src=3D"https://=
+media.engie.fr/dgp/master/fondblancvert.png" />
+=09=09=09=09=09=09=09=09=09=09<v:rect xmlns:v=3D"urn:schemas-microsoft-com:=
+vml" fill=3D"false" stroke=3D"false" style=3D"position:relative;width:640px=
+;height:110px;">
+=09=09=09=09=09=09=09=09=09=09<v:textbox inset=3D"0,0,0,0">
+=09=09=09=09=09=09=09=09=09=09<![endif]-->
+=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0" width=3D"648" align=3D"center" class=3D"d_center t_w100p m_w100p=
+"=09style=3D"width:648px;margin:auto;">
+=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"vertical-align:top" class=
+=3D"t_pr0 t_pl0 m_pr0 m_pl0">
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" width=3D"648" align=3D"center" style=3D"margin:auto" cl=
+ass=3D"d_center t_flnone t_mauto t_w100p m_flnone m_mauto m_w100p" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0"=09=
+cellspacing=3D"0"=09border=3D"0" width=3D"204"=09align=3D"left" class=3D"d_=
+left t_w33d33p t_flleft m_w33d33p m_flleft">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=C2=A0
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<!--[if gte mso 9]> </td><t=
+d width=3D"340" style=3D"vertical-align:top;border-collapse:collapse"><![en=
+dif]-->
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0" width=3D"241" align=3D"left" class=3D"d_left t=
+_w33d33p t_flleft m_w33d33p m_flleft" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" width=3D"241" align=3D"center" style=
+=3D"margin:auto" class=3D"d_center t_flnone t_mauto t_w100p m_flnone m_maut=
+o m_w90p" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D=
+"font-family:Lato,Arial,Helvetica,sans-serif;color:#333333;text-align:cente=
+r;font-size:14px;padding-top:0px;padding-bottom:20px;vertical-align:top;lin=
+e-height:20px"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D"m_p=
+b40px">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09L'=C3=A9q=
+uipe ENGIE
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<!--[if gte mso 9]> </td><t=
+d align=3D"right" width=3D"180" style=3D"vertical-align:top;border-collapse=
+:collapse"><![endif]-->
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0" width=3D"180" align=3D"right" class=3D"d_right=
+ t_w33d34p t_flright m_w33d34p m_flright" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td align=3D"right">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<img align=3D"righ=
+t"      src=3D"https://media.engie.fr/dgp/master/jagisavecengie.png" style=
+=3D"float:right;width:110px;padding-right:10px;"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09alt=3D""width=
+=3D"110" style=3D"display:block;border:none"=09class=3D"m_w80px"/>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09<!--[if gte mso 12]>
+=09=09=09=09=09=09=09=09=09=09</v:textbox>
+=09=09=09=09=09=09=09=09=09=09</v:rect>
+=09=09=09=09=09=09=09=09=09=09<![endif]-->
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td style=3D"background-color:#00817d;background-image:ur=
+l('https://media.engie.fr/dgp/master/imagesfooter/fondvert.png');
+=09=09=09=09=09=09=09=09=09=09=09background:url('https://media.engie.fr/dgp=
+/master/imagesfooter/fondvert.png') repeat;
+=09=09=09=09=09=09=09=09=09=09=09background-repeat:repeat;vertical-align:to=
+p;">
+=09=09=09=09=09=09<!--__DEBUT ENCART QUESTIONS__-->
+=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+" width=3D"648" align=3D"center" style=3D"margin:auto;background-color:#008=
+17d;background-image:url('https://media.engie.fr/dgp/master/imagesfooter/fo=
+ndvert.png');
+=09=09=09=09=09=09=09=09=09background:url('https://media.engie.fr/dgp/maste=
+r/imagesfooter/fondvert.png') repeat;
+=09=09=09=09=09=09=09=09=09background-repeat:repeat; " class=3D"d_center t_=
+flnone t_mauto t_w100p m_flnone m_mauto m_w100p"  role=3D"presentation" >
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"padding-bottom:0px;" role=3D"menu" =
+ >
+=09=09=09=09=09=09=09=09=09<nav  role=3D"menu" aria-label=3D"Menu Aide">
+=09=09=09=09=09=09=09=09=09=09<table cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0" width=3D"600" align=3D"center" style=3D"margin:auto;background-c=
+olor:#00817d;background-image:url('https://media.engie.fr/dgp/master/images=
+footer/fondvert.png');
+=09=09=09=09=09=09=09=09=09=09=09=09background:url('https://media.engie.fr/=
+dgp/master/imagesfooter/fondvert.png') repeat;line-height:25px;" class=3D"d=
+_center t_flnone t_mauto t_w100p m_flnone m_mauto m_w90p"  role=3D"presenta=
+tion"  >
+=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09<td class=3D"t_fz12px m_pr20px m_pb20px=
+ m_pl20px m_lh20px"=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09style=3D"background-color:#00817d;fo=
+nt-family:Lato,Arial,Helvetica,sans-serif;color:#ffffff;text-align:center;f=
+ont-size:1em;
+=09=09=09=09=09=09=09=09=09=09=09=09=09padding-top:0px;padding-bottom:10px;=
+padding-left:70px; padding-right:70px;vertical-align:middle;line-height:16p=
+x">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09  ENGIE r=C3=A9pond =C3=A0 vos=
+ questions et vous accompagne=09dans vos d=C3=A9marches en ligne.
+=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09<td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table  width=3D"198" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0" align=3D"left" class=3D"d_left t_w32p t_=
+flleft m_w100p m_flright"  style=3D"float:left;width:32%;background-color:#=
+00817d;background-image:url('https://media.engie.fr/dgp/master/imagesfooter=
+/fondvert.png');
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09background:url('https://media.=
+engie.fr/dgp/master/imagesfooter/fondvert.png') repeat;"  role=3D"presentat=
+ion" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"background-color:=
+#00817d;font-family:Lato,Arial,Helvetica,sans-serif;text-align:center;font-=
+size:1em;padding-top:10px;padding-bottom:0px;vertical-align:middle;line-hei=
+ght:25px;mso-line-height:25px; mso-line-height-rule:exactly;" class=3D"t_fz=
+12px m_bdt1pxsolid333333 m_bdr1pxsolid333333 m_bdb1pxsolid333333 m_bdl1pxso=
+lid333333 ">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<a href=3D"https://links.pa=
+rticuliers3.engie.fr/ctt?ms=3DMzMyODAzMzcS1&kn=3D7&r=3DLTExNzczNjQ1MzAzS0&b=
+=3D0&j=3DMzA5MDc3MzkzNAS2&mt=3D1&rt=3D0"  role=3D"menuitem"  style=3D"color=
+:#ffffff;line-height:25px;display:block;text-decoration:underline;outline:0=
+" class=3D"m_noDecoration"  name=3D"particuliers_engie_fr_aide_contact_" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09Aides et contact
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</a>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09</table><table width=3D"1" cellpaddi=
+ng=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:1px;height:20px;;flo=
+at:left;" class=3D"m_pb20px"  role=3D"presentation" ><tr><td></td></tr></ta=
+ble>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table  width=3D"200" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0" align=3D"left"=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D"d_left t_w32p t_fllef=
+t m_w100p m_flright"  style=3D"float:left;width:33%;background-color:#00817=
+d;background-image:url('https://media.engie.fr/dgp/master/imagesfooter/fond=
+vert.png');
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09background:url('https://media.=
+engie.fr/dgp/master/imagesfooter/fondvert.png') repeat;"  role=3D"presentat=
+ion" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"background-color:=
+#00817d;font-family:Lato,Arial,Helvetica,sans-serif;text-align:center;font-=
+size:1em;padding-top:10px;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09padding-bottom:10px;vertica=
+l-align:middle;line-height:25px;mso-line-height:25px; mso-line-height-rule:=
+exactly;"=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D"t_fz12px m_bdt1pxs=
+olid333333  m_bdr1pxsolid333333 m_bdb1pxsolid333333 m_bdl1pxsolid333333 m_l=
+h14px">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<a href=3D"https://links=
+.particuliers3.engie.fr/ctt?ms=3DMzMyODAzMzcS1&kn=3D8&r=3DLTExNzczNjQ1MzAzS=
+0&b=3D0&j=3DMzA5MDc3MzkzNAS2&mt=3D1&rt=3D0"  role=3D"menuitem"  style=3D"co=
+lor:#ffffff;line-height:25px;display:block;text-decoration:underline;outlin=
+e:0" class=3D"m_lh14px m_noDecoration"  name=3D"particuliers_engie_fr_assis=
+tance_cl" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09 T=C3=A9l=C3=A9charge=
+r l=E2=80=99application=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</a>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table width=3D"1" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0" style=3D"width:1px;height:20px;;float:left;=
+" class=3D"m_pb20px"  role=3D"presentation" ><tr><td></td></tr></table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table width=3D"170" cellpadding=3D"=
+0" cellspacing=3D"0" border=3D"0" align=3D"left" class=3D"d_right_w29p t_fl=
+left m_w100p m_flright"  style=3D"float:right;width:33%;background-color:#0=
+0817d;background-image:url('https://media.engie.fr/dgp/master/imagesfooter/=
+fondvert.png');
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09background:url('https://media.=
+engie.fr/dgp/master/imagesfooter/fondvert.png') repeat;"  role=3D"presentat=
+ion" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09  <tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td align=3D"center"  class=3D"t_=
+fz12px m_bdt1pxsolid333333  m_bdr1pxsolid333333 m_bdb1pxsolid333333 m_bdl1p=
+xsolid333333 m_lh14px"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09style=3D"display:inline-block;=
+text-align:center;width:100%">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table  cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" align=3D"center"   role=3D"presentation"  >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"background-=
+color:#00817d;text-align:right;padding-top:10px;padding-bottom:0px;vertical=
+-align:top;"=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D"t_fz12px  m_=
+lh14px">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<a href=3D"https://li=
+nks.particuliers3.engie.fr/ctt?ms=3DMzMyODAzMzcS1&kn=3D3&r=3DLTExNzczNjQ1Mz=
+AzS0&b=3D0&j=3DMzA5MDc3MzkzNAS2&mt=3D1&rt=3D0" width=3D"25" style=3D"color:=
+#ffffff;outline:0;border:none;margin:auto;float: left;"  role=3D"menuitem" =
+title=3D"Conseillers en LSF"
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09class=3D"t_w100p m=
+_w100p" name=3D"particuliers_engie_fr_aide_contact__2" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<img         src=
+=3D"https://media.engie.fr/dgp/3191.png" width=3D"25" style=3D"display:bloc=
+k;border:none;padding-right:0px;width:25px;" alt=3D"icon contact sourds et =
+malentendants" />
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</a>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"background-=
+color:#00817d;font-family:Lato,Arial,Helvetica,sans-serif;text-align:left;f=
+ont-size:1em;padding-top:10px;
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09padding-bottom:0px=
+;vertical-align:top;line-height:25px;mso-line-height:25px; mso-line-height-=
+rule:exactly;" class=3D"t_fz12px  m_lh14px">
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=C2=A0<a class=3D"d_c=
+enter t_pb0px m_pb0px m_noDecoration" href=3D"https://links.particuliers3.e=
+ngie.fr/ctt?ms=3DMzMyODAzMzcS1&kn=3D10&r=3DLTExNzczNjQ1MzAzS0&b=3D0&j=3DMzA=
+5MDc3MzkzNAS2&mt=3D1&rt=3D0"  role=3D"menuitem"  style=3D"color:#ffffff;lin=
+e-height:25px;text-decoration:underline;outline:0;padding-bottom:25px;float=
+:left;" name=3D"LINKLSF"  >Conseillers en LSF</a>=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09=09=09
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09 </tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09<tr><td style=3D"font-size:1em;line-height=
+:30px;mso-line-height:30px;mso-line-height-rule:exactly;">=C2=A0</td></tr>
+=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09</nav>
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09<!--__FIN ENCART QUESTIONS__-->
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09
+=09=09=09=09=09<tr>
+=09=09=09=09=09 <td align=3D"center">
+=09=09=09=09=09=09 <table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" =
+width=3D"648" align=3D"center" style=3D"margin:auto;background-color:#f5f5f=
+5;" class=3D"d_center t_flnone t_mauto t_w100p m_flnone m_mauto m_w100p" >=
+=09=09=09=09=09=09=09
+=09=09=09=09=09=09=09=09<tr style=3D"background-color:#f5f5f5;">
+=09=09=09=09=09=09=09=09=09<td style=3D"text-align:left;font-size:4px;">
+=09=09=09=09=09=09=09=09=09=C2=A0
+=09=09=09=09=09=09=09=09 </td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09 </table>
+=09=09=09=09=09 </td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"background-color:#17255F; m=
+argin:auto;" ><!--__RESEAUX SOCIAUX __-->
+=09=09=09=09=09=09=09<table align=3D"center" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" class=3D"d_center t_flnone t_mauto t_w100p m_flnone m_ma=
+uto m_w100p" style=3D"margin:auto;background-color:#F6F8F9;" width=3D"648" =
+ role=3D"presentation" >
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09<td align=3D"center" style=3D"padding-top:10px;">
+=09=09=09=09=09=09=09=09=09<table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" class=3D"t_w100p m_w100p" style=3D"margin:auto;wid=
+th:640px;font-family:Lato,Arial,Helvetica,sans-serif;" width=3D"640"  role=
+=3D"presentation" >
+=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09<td style=3D"color:#333333;text-align:cent=
+er;font-size:1em;padding-bottom:0px;vertical-align:middle;line-height:40px"=
+>Retrouvez-nous aussi sur :</td>
+=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09<td style=3D"text-align:center;padding-top=
+:25px;padding-bottom:10px;vertical-align:middle;line-height:15px">
+=09=09=09=09=09=09=09=09=09=09=09<nav role=3D"menu" aria-label=3D"Menu rese=
+aux sociaux">
+=09=09=09=09=09=09=09=09=09=09=09=09<table align=3D"center" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" class=3D"d_center t_flnone t_mauto m_flno=
+ne m_mauto"  style=3D"margin:auto;width:250px" width=3D"250"  role=3D"prese=
+ntation" >
+=09=09=09=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"text-align:center"><=
+a role=3D"menuitem" href=3D"https://www.facebook.com/EngieFR" name=3D"faceb=
+ook_EngieFR" style=3D"color:#000000;outline:none;border:none" ><img alt=3D"=
+Retrouvez nous sur Facebook"      src=3D"https://media.engie.fr/dgp/master/=
+reseaux/grey/facebook.png"  title=3D"Facebook"  width=3D"44" style=3D"displ=
+ay:block;border:none;width:44px;" class=3D"t_w80p m_w80p" /> </a></td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"text-align:center"><=
+a role=3D"menuitem" href=3D"https://x.com/ENGIEpartFR" name=3D"X_EngieFR" s=
+tyle=3D"color:#000000;outline:none;border:none" ><img alt=3D"Retrouvez nous=
+ sur X"      src=3D"https://media.engie.fr/dgp/master/reseaux/grey/x.png" s=
+tyle=3D"display:block;border:none;width:44px;" title=3D"X" width=3D"44"  cl=
+ass=3D"t_w80p m_w80p" /> </a></td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"text-align:center"><=
+a role=3D"menuitem" href=3D"https://www.instagram.com/engie/" name=3D"insta=
+gram_EngieFR" style=3D"color:#000000;outline:none;border:none" ><img alt=3D=
+"Retrouvez nous sur Instagram"      src=3D"https://media.engie.fr/dgp/maste=
+r/reseaux/grey/instagram.png" style=3D"display:block;border:none;width:44px=
+;" title=3D"instagram" width=3D"44" class=3D"t_w80p m_w80p" /> </a></td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09<td style=3D"text-align:center"><=
+a role=3D"menuitem" href=3D"https://www.youtube.com/channel/UCO_jVHqXp2NzL4=
+raVP16lxw?ybp=3D-gEGZm9vdGVy" name=3D"youtube_EngieFR" style=3D"color:#0000=
+00;outline:none;border:none" ><img alt=3D"Retrouvez nous sur YouTube"      =
+src=3D"https://media.engie.fr/dgp/master/reseaux/grey/youtube.png" style=3D=
+"display:block;border:none;width:44px;" title=3D"YouTube" width=3D"44" clas=
+s=3D"t_w80p m_w80p" /> </a></td>
+=09=09=09=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09=09=09=09</nav>
+=09=09=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09=09=09<td style=3D"color:#333333;text-align:cent=
+er;font-size:1em;padding-top:20px;padding-bottom:25px;vertical-align:middle=
+;line-height:15px">L'=C3=A9nergie est notre avenir, =C3=A9conomisons-la !</=
+td>
+=09=09=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09</table>
+=09=09=09=09=09=09<!--__ FIN RESEAU SOCIAUX __--></td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"background-color:#f5f5f5"><=
+!--__ DEBUT FOOTER __-->
+=09=09=09=09=09=09=09<table align=3D"center" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" class=3D"d_center t_flnone t_mauto t_w90p m_flnone m_mau=
+to m_w90p" style=3D"margin:auto;background-color:#f5f5f5;" width=3D"544"  r=
+ole=3D"presentation" >
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"font-family:Lato,Arial,Helvetica,sa=
+ns-serif;color:#666666;text-align:left;font-size:12px;padding-bottom:10px;p=
+adding-top:20px;vertical-align:middle;line-height:20px">
+=09=09=09=09=09=09=09=09=09=09<footer>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<p style=3D"padding-bottom:0px;paddi=
+ng-top:5px;font-size:1em;">Pour vous informer sur le traitement de vos donn=
+=C3=A9es, ENGIE met =C3=A0 disposition sa politique de protection des donn=
+=C3=A9es =C3=A0 caract=C3=A8re personnel =C3=A0 l=E2=80=99adresse suivante =
+: <a name=3D"mentionLegales"  style=3D"color:#666666"  target=3D"_blank" hr=
+ef=3D"https://links.particuliers3.engie.fr/ctt?ms=3DMzMyODAzMzcS1&kn=3D4&r=
+=3DLTExNzczNjQ1MzAzS0&b=3D0&j=3DMzA5MDc3MzkzNAS2&mt=3D1&rt=3D0" >https://pa=
+rticuliers.engie.fr/mentions-legales.html</a> </p>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<p style=3D"padding-bottom:0px;paddi=
+ng-top:5px;font-size:1em;">Vos donn=C3=A9es ont =C3=A9t=C3=A9 recueillies a=
+upr=C3=A8s de partenaires d=E2=80=99ENGIE. Pour vous informer sur le traite=
+ment de vos donn=C3=A9es, ENGIE met =C3=A0 disposition sa politique de prot=
+ection des donn=C3=A9es =C3=A0 caract=C3=A8re personnel sur son site intern=
+et via ce <a href=3D"https://links.particuliers3.engie.fr/ctt?ms=3DMzMyODAz=
+MzcS1&kn=3D11&r=3DLTExNzczNjQ1MzAzS0&b=3D0&j=3DMzA5MDc3MzkzNAS2&mt=3D1&rt=
+=3D0" style=3D"text-decoration:none;color:#666666;"  name=3D"particuliers_e=
+ngie_fr_politique_de_" >lien</a>.</p>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<p style=3D"padding-bottom:0px;paddi=
+ng-top:5px;font-size:1em;"> Vous pouvez demander l'acc=C3=A8s, une informat=
+ion compl=C3=A9mentaire, la rectification, l'effacement, la limitation ou l=
+a portabilit=C3=A9 de vos donn=C3=A9es trait=C3=A9es par ENGIE, dans les co=
+nditions pr=C3=A9vues par la r=C3=A9glementation,=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09=C3=A0 l'adresse suivante : <a name=
+=3D"rgpd_dgp_contact_particuliers_" href=3D"mailto:rgpd.dgp@contact-particu=
+liers.engie.fr" style=3D"color:#666666;"name=3D"rgpd_dgp_contact_particulie=
+rs_" >rgpd.dgp@contact-particuliers.engie.fr</a> (par courriel)=20
+=09=09=09=09=09=09=09=09=09=09=09=09=09ou ENGIE - Service Client - TSA 8749=
+4 - 76934 ROUEN CEDEX 09  (par courrier).</p>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<p style=3D"padding-bottom:0px;paddi=
+ng-top:5px;font-size:1em;">ENGIE - SA au capital de 2.435.285.011 =E2=82=AC=
+, ayant son si=C3=A8ge social 67, Rue Jules Ferry 92250 La Garenne-Colombes=
+, immatricul=C3=A9e au Registre du Commerce et des Soci=C3=A9t=C3=A9s de Na=
+nterre sous le num=C3=A9ro 542 107 651.</p>
+=09=09=09=09=09=09=09=09=09=09=09=09=09<p style=3D"padding-bottom:0px;paddi=
+ng-top:5px;font-size:1em;">Ce message est envoy=C3=A9 par automate, merci d=
+e ne pas y r=C3=A9pondre  </p>
+=09=09=09=09=09=09=09=09=09=09</footer>
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</table>
+=09=09=09=09=09=09=09<!--__ FIN FOOTER __-->
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09</table>
+=09=09=09</td>
+=09=09</tr>
+=09</table>
+</body>
+</html>
+
+       =20
+
+
+------=_Part_9677029_1597891363.1797862385986--
+

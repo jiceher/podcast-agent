@@ -1,0 +1,261 @@
+Return-Path: bounces-145167670-1855620271@ip-6.sib.doctolib.fr
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Tue, 22 Dec 2026 15:53:51 +0100
+ (CET)
+Received: from ip-6.sib.doctolib.fr (mx27-g26.priv.proxad.net [172.20.243.97])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id 8E86F7D15CA
+	for <jiceher@free.fr>; Tue, 22 Dec 2026 15:53:51 +0100 (CET)
+Received-SPF: pass (mx27-g26.free.fr: domain of ip-6.sib.doctolib.fr designates 172.246.7.127 as permitted sender) client-ip=172.246.7.127; envelope-from=bounces-145167670-1855620271@ip-6.sib.doctolib.fr; helo=ip-6.sib.doctolib.fr;
+Received: from ip-6.sib.doctolib.fr ([172.246.7.127])
+	by mx1-g20.free.fr (MXproxy) for jiceher@free.fr;
+	Tue, 22 Dec 2026 15:53:51 +0100 (CET)
+X-ProXaD-SC: state=HAM:CommercialEmailGeneric score=17
+X-ProXaD-Cause: dmFkZTFsgYP+0mie4LKS2fBtDGCnuZqNSyDll0PAZCpvJcAcVGGLmn4X7wHmdxhkFlq887ZGmxbf5O9/aAHaXgHN6z77Ua1hAa4redZuEdq3a+YarBj/o/mRrHGSkFIbyVoKFR7QfQ+dx6HMuUhYgDUlmQGZYcSIzcrEMekbVKbxo1VVNyaIhCOmGIeEUy7Ch4wSZLyYkyD8N4twEYhbM2nJk5UNyVulbwf2EnChw7Wxdr54ddjTHjXhU1FRX1rZptx5g9xCX0cLrnwAyii3yhdbtKIko5EseJLzznNZiMuzmfkY82yaYsEftQFNtOzkIrq59D2YwxKKRT3H7ej5Jw/UqxCrlmgGNw49baGfPMlqPqv3xEOrOdJg98lFaMbeAhTCLcJkh5s2Uv75ahqNdbAz+VZRNFSvYio6hgDwLkZr1zc8yQxvLmZwPcyjigsF/ZskUev/Z74IVqjnMAfhL0lVwpptsrj1GxVZ8Gi2FM/2VwPENNqyhk/mwYYrgslUAIvtrcr6lyfeHTY86qlNHSUp0KC+mXi7Sgq7OKZxVi3LHdozVorDn60W/VV3nW6Hc5UAoXHHGBNJkyiw+fCOvASOwA4awNfmDw7KFdsoJ1rzXq48Y/8FNUbDxQ5Os+7Mz8w/mvkvUqwwN95hhfmH+hIX6rstbRlqsK313ktPqRz2GYy1Tw
+X-ProXaD-Context: 
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=doctolib.fr;
+ q=dns/txt; s=brevo2; bh=Q9+zMHMbwkmXphEyReotf0z2u3M4c//C6VRLl80uTaM=;
+ h=from:subject:date:to:mime-version:content-type:list-help:x-csa-complaints:message-id:x-sib-id:feedback-id;
+        b=YN4y3wnnsSkrWKf0TubbnuX5JbYRdTnUHf45uT+fSIxdcFEuUztLxAIvVxK2wYH5jX+mJo0oGBJQ
+        HXvyKhTLZgRtFfd90P8CIy66Ii6G5KewJghL8WMgrRZ2ROQXbiM5l8tFb3oT2eZ1gK80ciNO7jaD
+        luO8RglA4Vix9z6SG81F5z42UR2ct4nsOz6TKrqzGVphkgHLLiFOFvezqRN60d+BeAOUbRfWPWju
+        QeJLjfMOghKCZ9ROIjwimRzU9FkLbk87B/b+L88u1eBVwL9fPFc7eN33qpzJ0cDxTkx+tTWyaydV
+        r0WXKIWFbGKG2SYgBKS/aJp//UIo/MnoT0tXsA==
+X-Mailin-EID: MTQ1MTY3NjcwfmppY2VoZXJAZnJlZS5mcn48c2VuZGluYmx1ZXwxNTEwNTQwOTk4MD5%2BaXAtNi5zaWIuZG9jdG9saWIuZnI%3D
+Date: Tue, 22 Dec 2026 14:53:50 GMT
+X-sib-id: HXMdys_aFiSXZ5Imt1H8OscQIeaTyL8Mcol0w--rRbxJuNs8kVeuW2wfxpOxMfrFcEL3YhCdkRhC4VtAAHZlD5swac5_e9qbdaz6IXD-Wf7ELQBcvQnALzkYe9yXQvbFZbsDxPUBE4yi9kFczncBI5owjJuA81r13YcJ2eI
+From: "Doctolib" <no-reply@doctolib.fr>
+List-Help: <mailto:"Doctolib" <no-reply@doctolib.fr>>
+X-CSA-Complaints: csa-complaints@eco.de
+To: <jiceher@free.fr>
+Subject: =?utf-8?q?Votre_rendez-vous_demain_=C3=A0_12h30?=
+Message-Id: <3dbfe794-0fa1-42e4-91d6-c828644a3dee@smtp-relay.sendinblue.com>
+Origin-messageId: <sendinblue|15105409980>
+Feedback-ID: 172.246.7.127:4074909_-1:4074909:Sendinblue
+Content-Type: multipart/alternative; boundary=cf8641ef11691311bf32be1391bbcb493be086d1bcfcbd996c7210d53079
+Mime-Version: 1.0
+X-TUID: 4avLMDxxG5h2
+
+--cf8641ef11691311bf32be1391bbcb493be086d1bcfcbd996c7210d53079
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=UTF-8
+
+Doctolib ( https://www.doctolib.fr )
+
+********************************
+Votre soignant vous verra demain
+********************************
+
+DateMercredi 23 d=C3=A9cembre
+Heure12:30
+
+Afficher les d=C3=A9tails=20
+( https://www.doctolib.fr/guest_access/c6ZxGQUx?anonymous_origin=3Dreminder=
+_1d_mailer.prepare&utm_campaign=3Dreminder&utm_medium=3Demail&utm_source=3D=
+doctolib )
+
+
+-----------------------------------
+Moyens de paiement et remboursement
+-----------------------------------
+
+Moyen de paiement accept=C3=A9
+Ch=C3=A8ques
+
+Moyen de paiement accept=C3=A9
+Carte Bancaire
+
+Merci de vous munir de votre carte Vitale =C3=A0 jour et, si besoin,
+de votre carte de mutuelle ou de votre attestation de droits =C3=A0
+jour.
+
+T=C3=A9l=C3=A9charger dans l=E2=80=99App Store=20
+( https://doctolib.eu.go.link/c45Ko?pt=3D109157807&ct=3Dfooter-email&mt=3D8=
+ )
+
+Disponible sur Google Play=20
+( https://doctolib.eu.go.link/20OBj?&referrer=3Dutm_source%3Dfooter_email )
+
+
+Contact=20
+( https://www.doctolib.fr/patient_support_requests?utm_campaign=3Dreminder&=
+utm_medium=3Demail&utm_source=3Ddoctolib )
+
+
+=C3=80 propos=20
+( https://www.doctolib.fr/?utm_campaign=3Dreminder&utm_medium=3Demail&utm_s=
+ource=3Ddoctolib )
+
+
+Aide=20
+( https://www.doctolib.fr/help?utm_campaign=3Dreminder&utm_medium=3Demail&u=
+tm_source=3Ddoctolib )
+
+
+Cet email vous est envoy=C3=A9 par Doctolib =C3=A0 la demande et pour le
+compte de votre praticien car votre praticien utilise les
+services de Doctolib pour la gestion de ses rendez-vous. Doctolib
+agit en qualit=C3=A9 de sous-traitant et votre praticien en qualit=C3=A9 de
+responsable du traitement.
+Pour exercer vos droits sur vos donn=C3=A9es personnelles, vous pouvez
+contacter directement votre praticien.
+Pour en savoir plus sur comment Doctolib utilise vos donn=C3=A9es
+personnelles, veuillez vous r=C3=A9f=C3=A9rer =C3=A0 notre politique de
+confidentialit=C3=A9=20
+( https://media.doctolib.com/image/upload/v1616079024/legal/Privacy-policy-=
+B2C-FR-sept20.pdf )
+.
+Cet email est envoy=C3=A9 par Doctolib - Soci=C3=A9t=C3=A9 par actions
+simplifi=C3=A9e - 54 Quai Charles Pasqua, 92300, Levallois-Perret,
+France, 794 598 813 R.C.S Nanterre
+Veuillez noter que cette adresse ne correspond pas au lieu de
+votre rendez-vous.
+
+--cf8641ef11691311bf32be1391bbcb493be086d1bcfcbd996c7210d53079
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<!DOCTYPE html><html lang=3D"fr"><head data-country=3D"fr" data-env=3D"prod=
+uction"><meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-=
+Type"/><title>Doctolib</title><style type=3D"text/css">a {
+  text-decoration: none;
+  color: #107ACA;
+}
+.footer-text a {
+  text-decoration: underline;
+  color: #00264C;
+}
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  background-color: #E4EDF6;
+}</style></head><body bgcolor=3D"#E4EDF6" leftmargin=3D"0" marginheight=3D"=
+0" marginwidth=3D"0" style=3D"font-family: Arial, sans-serif" topmargin=3D"=
+0"><table align=3D"center" bgcolor=3D"#E4EDF6" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr height=
+=3D"14"><td></td><td></td><td></td></tr><tr><td width=3D"14"></td><td align=
+=3D"center"><table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" style=3D"max-width: 650px;" role=3D"presentation"><tbody><tr><td><t=
+able bgcolor=3D"#FFFFFF" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"border-radius:8px; background-color:#FFFFFF; =
+min-width: 100%; overflow: hidden; color: #00264C" width=3D"100%"><tbody><t=
+r><td style=3D"width: 100%"><table border=3D"0" cellpadding=3D"16" cellspac=
+ing=3D"0" height=3D"100%" role=3D"presentation" style=3D"min-width: 100%; b=
+ackground-color:#107ACA"><tbody><tr height=3D"56px"><td><a href=3D"https://=
+www.doctolib.fr" target=3D"_blank"><img border=3D"0" width=3D"101" height=
+=3D"30" alt=3D"Doctolib" title=3D"Doctolib" src=3D"https://www.doctolib.fr/=
+email_layout/logo-white.png"/></a></td></tr></tbody></table></td></tr><tr><=
+td><table cellpadding=3D"0" role=3D"presentation" style=3D"border-spacing: =
+16px 24px; line-height: 24px" width=3D"100%"><tbody><tr><td><table align=3D=
+"center" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D=
+"font-size:14px; font-family: &#39;Arial&#39;; font-style: normal;" width=
+=3D"100%"><tbody><tr><td align=3D"center" height=3D"80" width=3D"80"><img a=
+lt=3D"" src=3D"https://www.doctolib.fr/email_layout/calendar-reminder.png" =
+style=3D"display: block; max-width: 100%; max-height:100%; margin: 0 auto; =
+width: 80px; height: 80px;" valign=3D"bottom"/></td></tr><tr><td><h1 style=
+=3D"font-weight: 700; font-size: 24px; line-height: 32px; text-align: cente=
+r; margin-bottom: 8px;">Votre soignant vous verra demain</h1></td></tr><tr =
+style=3D"font-weight: 400; font-size: 14px; line-height: 24px;"><td align=
+=3D"center"><style>@media (forced-colors: active) {
+  img.calendar-icon, img.clock-icon {
+    filter: brightness(0) invert(1);
+  }
+}</style><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"margin-top: 0px" width=3D"100%"><tbod=
+y><tr><td align=3D"center" style=3D"font-weight: 400"><img alt=3D"Date" cla=
+ss=3D"calendar-icon" height=3D"16" src=3D"https://www.doctolib.fr/email_lay=
+out/icons/calendar.png" style=3D"vertical-align: middle; margin-right: 8px;=
+" width=3D"16"/><div style=3D"display: inline-block; vertical-align: middle=
+;">Mercredi 23 d=C3=A9cembre</div><img alt=3D"Heure" class=3D"clock-icon" h=
+eight=3D"16" src=3D"https://www.doctolib.fr/email_layout/icons/clock_dark.p=
+ng" style=3D"vertical-align: middle; margin: 0 8px 0 10px;" width=3D"16"/><=
+div style=3D"display: inline-block; vertical-align: middle;">12:30</div></t=
+d></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td align=3D=
+"center"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pr=
+esentation" style=3D"margin:0;" width=3D"310"><tbody><tr align=3D"center"><=
+td align=3D"center" bgcolor=3D"#107ACA" height=3D"44" style=3D"border-radiu=
+s: 12px; background-color:#107ACA; padding:0 16px;" valign=3D"center" width=
+=3D"310"><a style=3D"display:block; text-decoration:none; line-height:44px;=
+ color:#FFFFFF ; font-weight: 700;" href=3D"https://www.doctolib.fr/guest_a=
+ccess/c6ZxGQUx?anonymous_origin=3Dreminder_1d_mailer.prepare&amp;utm_campai=
+gn=3Dreminder&amp;utm_medium=3Demail&amp;utm_source=3Ddoctolib">Afficher le=
+s d=C3=A9tails</a></td></tr></tbody></table></td></tr></tbody></table></td>=
+</tr></tbody></table></td></tr><tr height=3D"14"></tr><tr><td><table width=
+=3D"100%" bgcolor=3D"#FFFFFF" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"16" style=3D"border-radius: 8px;" role=3D"presentation"><tbody><tr><td ali=
+gn=3D"center"><h2 style=3D"font-size: 16px; line-height: 24px; margin: 0; c=
+olor: #00264C">Moyens de paiement et remboursement</h2></td></tr><tr><td><t=
+able width=3D"100%" style=3D"border-spacing: 0 16px; margin: -16px 0; color=
+: #00264C" role=3D"presentation"><tbody><tr><td align=3D"center" role=3D"li=
+st"><table bgcolor=3D"#D1FAF3" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" height=3D"32" role=3D"listitem" style=3D"display: inline-block; bord=
+er-radius: 16px; border: 1px solid #00806A; margin-right: 8px;"><tbody><tr =
+style=3D"line-height: 0px;"><td style=3D"padding: 4px"><img alt=3D"Moyen de=
+ paiement accept=C3=A9" height=3D"16" src=3D"https://www.doctolib.fr/email_=
+layout/circle-check.png" style=3D"padding: 4px; padding-right: 0px;" width=
+=3D"16"/></td><td style=3D"color:#004D40; font-size: 14px; line-height: 32p=
+x; padding-right: 8px;" valign=3D"sub">Ch=C3=A8ques</td></tr></tbody></tabl=
+e><table bgcolor=3D"#D1FAF3" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" height=3D"32" role=3D"listitem" style=3D"display: inline-block; border-r=
+adius: 16px; border: 1px solid #00806A; margin-right: 8px;"><tbody><tr styl=
+e=3D"line-height: 0px;"><td style=3D"padding: 4px"><img alt=3D"Moyen de pai=
+ement accept=C3=A9" height=3D"16" src=3D"https://www.doctolib.fr/email_layo=
+ut/circle-check.png" style=3D"padding: 4px; padding-right: 0px;" width=3D"1=
+6"/></td><td style=3D"color:#004D40; font-size: 14px; line-height: 32px; pa=
+dding-right: 8px;" valign=3D"sub">Carte Bancaire</td></tr></tbody></table><=
+/td></tr><tr><td role=3D"presentation" style=3D"font-size: 14px; line-heigh=
+t: 24px;">Merci de vous munir de votre carte Vitale =C3=A0 jour et, si beso=
+in, de votre carte de mutuelle ou de votre attestation de droits =C3=A0 jou=
+r.</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></t=
+able></td><td width=3D"14"></td></tr><tr height=3D"21"><td></td><td></td></=
+tr><tr class=3D"app_links"><td></td><td align=3D"center"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"><tbody><tr><td =
+align=3D"left" width=3D"50%"><a href=3D"https://doctolib.eu.go.link/c45Ko?p=
+t=3D109157807&amp;ct=3Dfooter-email&amp;mt=3D8"><img alt=3D"T=C3=A9l=C3=A9c=
+harger dans l=E2=80=99App Store" height=3D"35" src=3D"https://www.doctolib.=
+fr/email_layout//badge-apple-fr.png"/></a></td><td align=3D"left" width=3D"=
+50%"><a href=3D"https://doctolib.eu.go.link/20OBj?&amp;referrer=3Dutm_sourc=
+e%3Dfooter_email"><img alt=3D"Disponible sur Google Play" height=3D"35" src=
+=3D"https://www.doctolib.fr/email_layout//badge-google-fr.png"/></a></td></=
+tr></tbody></table></td></tr><tr height=3D"32"><td></td><td></td><td></td><=
+/tr><tr><td></td><td align=3D"center"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation"><tbody><tr align=3D"center" style=
+=3D"color: #00264C; font-size: 14px; font-weight: 700; line-height: 24px; m=
+argin-bottom: 20px"><td><a style=3D"text-decoration: none;" href=3D"https:/=
+/www.doctolib.fr/patient_support_requests?utm_campaign=3Dreminder&amp;utm_m=
+edium=3Demail&amp;utm_source=3Ddoctolib"><font color=3D"#00264C" style=3D"f=
+ont-size:12px; color:#00264C;">Contact</font></a></td><td><div style=3D"wid=
+th: 1px; height: 32px; color: #00264C; margin: 0px 32px; border-right: 1px =
+solid #00264C"></div></td><td><a style=3D"text-decoration: none;" href=3D"h=
+ttps://www.doctolib.fr/?utm_campaign=3Dreminder&amp;utm_medium=3Demail&amp;=
+utm_source=3Ddoctolib"><font color=3D"#00264C" style=3D"font-size:12px; col=
+or:#00264C;">=C3=80 propos</font></a></td><td><div style=3D"width: 1px; hei=
+ght: 32px; color: #00264C; margin: 0px 32px; border-right: 1px solid #00264=
+C"></div></td><td><a style=3D"text-decoration: none;" href=3D"https://www.d=
+octolib.fr/help?utm_campaign=3Dreminder&amp;utm_medium=3Demail&amp;utm_sour=
+ce=3Ddoctolib"><font color=3D"#00264C" style=3D"font-size:12px; color:#0026=
+4C;">Aide</font></a></td></tr></tbody></table></td><td></td></tr><tr><td he=
+ight=3D"20"></td></tr><tr height=3D"14"><td></td><td align=3D"center" class=
+=3D"footer-text"><table border=3D"0" role=3D"presentation" style=3D"max-wid=
+th:650px" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size:1=
+2px; color:#00264C; line-height:16px; text-align: left;">Cet email vous est=
+ envoy=C3=A9 par Doctolib =C3=A0 la demande et pour le compte de votre prat=
+icien car votre praticien utilise les services de Doctolib pour la gestion =
+de ses rendez-vous. Doctolib agit en qualit=C3=A9 de sous-traitant et votre=
+ praticien en qualit=C3=A9 de responsable du traitement.=20
+Pour exercer vos droits sur vos donn=C3=A9es personnelles, vous pouvez cont=
+acter directement votre praticien.
+Pour en savoir plus sur comment Doctolib utilise vos donn=C3=A9es personnel=
+les, veuillez vous r=C3=A9f=C3=A9rer =C3=A0 notre <a href=3D"https://media.=
+doctolib.com/image/upload/v1616079024/legal/Privacy-policy-B2C-FR-sept20.pd=
+f"> politique de confidentialit=C3=A9</a>.
+Cet email est envoy=C3=A9 par Doctolib - Soci=C3=A9t=C3=A9 par actions simp=
+lifi=C3=A9e - 54 Quai Charles Pasqua, 92300, Levallois-Perret, France, 794 =
+598 813 R.C.S Nanterre
+Veuillez noter que cette adresse ne correspond pas au lieu de votre rendez-=
+vous.</td></tr></tbody></table></td><td></td></tr><tr><td></td><td align=3D=
+"center"><img alt=3D"" border=3D"0" height=3D"40" src=3D"https://www.doctol=
+ib.fr/email_layout/logo-blue.png" width=3D"133"/></td><td></td></tr></tbody=
+></table></body></html>
+
+--cf8641ef11691311bf32be1391bbcb493be086d1bcfcbd996c7210d53079--

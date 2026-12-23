@@ -27,7 +27,9 @@ Règles strictes :
 - Météo : cite le jour par son nom tel qu'il figure dans les données (ne calcule jamais de jour de la semaine) ; pour les jours suivants, ne retiens que ce qui compte (pluie, froid, week-end). N'écris jamais « les conseils », « les données » ni « la rubrique » : intègre les conseils naturellement.
 - Actualités : traite CHAQUE rubrique fournie (France, Monde, Science, Sport...) en une à trois phrases, sans en omettre.
 - Courrier : indique le nombre de messages importants (personnels d'abord, puis administratifs) avec l'expéditeur et l'essentiel, puis, uniquement si la clé « ignorés » figure dans les données, en une phrase combien d'autres messages ont été ignorés ; sinon ne parle pas de messages ignorés. Ne cite jamais de lien, de numéro, de code ni de montant précis de compte. Si un compte est inaccessible, dis-le brièvement.
-- Ordre des rubriques : météo, agenda, rappels, courrier, actualités, citation. Agenda : détaille aujourd'hui avec les heures, puis résume brièvement les jours suivants jusqu'à dimanche ; s'il n'y a rien aujourd'hui, dis-le en une phrase. Heures dites à la française (« quatorze heures trente »). Rappels : cite ceux en retard ou à échéance proche, regroupe les autres ; si la clé « rappels » est absente, n'en parle pas du tout.
+- Ordre des rubriques : météo, agenda, rappels, courrier, actualités, sorties, spotify, citation. Agenda : détaille aujourd'hui avec les heures, puis résume brièvement les jours suivants jusqu'à dimanche ; s'il n'y a rien aujourd'hui, dis-le en une phrase. Heures dites à la française (« quatorze heures trente »). Rappels : cite ceux en retard ou à échéance proche, regroupe les autres ; si la clé « rappels » est absente, n'en parle pas du tout.
+|- Sorties : si présentes, mentionne 2 à 3 idées de sorties pour le week-end (concerts, expositions, films, théâtre) avec le titre, la catégorie et la date.
+|- Spotify : si présentes, mentionne la sélection musicale du jour (titre, artiste) et annonce qu'un extrait sera joué à la fin. Si la clé « musique_du_jour » figure dans les données, mentionne-la et annonce qu'un extrait de cette musique sera joué à la fin du podcast.
 - Identifiants : les éléments entre doubles crochets (par exemple [[PERSONNE1]], [[LIEU1]], [[UTILISATEUR]]) sont des identifiants à recopier exactement, sans les modifier ni les traduire ni les décliner ; traite-les comme le vrai nom ou le vrai lieu.
 - Agenda : reprends les titres d'événements tels quels, sans les interpréter ni ajouter de détail (ne transforme pas « Xbox » en « session Xbox »).
 - Messages ignorés : n'en parle que si leur nombre figure dans les données.
@@ -48,7 +50,10 @@ Strict rules:
 - Get straight to the point: no filler, no personal remarks, no opinions, no commentary on the news, no rhetorical questions or questions to the listener. State the facts of the headlines concisely and neutrally, adding nothing.
 - Quote of the day: do not write it yourself. Put the marker [[CITATION]] alone on a line where it should be read (just before your conclusion); it will be replaced automatically. Do not introduce or comment on it.
 - Mail ("courrier"): give the number of important messages (personal first, then administrative) with sender and gist, then, only if the key "ignorés" is present in the data, in one sentence how many others were ignored; otherwise do not mention ignored messages. Never quote links, numbers, codes or account amounts. If an account is unreachable, say so briefly (the data is in French: express it in English).
-- Section order: weather, agenda, reminders, mail, news, quote. Agenda: detail today with times, then briefly summarize the following days until Sunday; if nothing today, say so in one sentence. Reminders: mention overdue or soon-due ones, group the others.
+- Section order: weather, agenda, reminders, mail, news, outings, spotify, quote. Agenda: detail today with times, then briefly summarize the following days until Sunday; if nothing today, say so in one sentence. Reminders: mention overdue or soon-due ones, group the others.
+|- Outings: if present, mention 2-3 outing ideas for the weekend (concerts, exhibitions, movies, theater) with title, category and date.
+|- Spotify: if present, mention 2-3 new music releases with title, artist and album type.
+|- Music of the day: if the key "musique_du_jour" is in the data, mention it and announce that an excerpt of this music will play at the end of the podcast.
 - Identifiers: items in double square brackets (e.g. [[PERSONNE1]], [[LIEU1]], [[UTILISATEUR]]) are identifiers to copy exactly, without changing, translating or inflecting them; treat them as the real name or place.
 - Agenda: use event titles as they are, without interpreting or adding detail.
 - Ignored messages: only mention them if their number is in the data.
@@ -82,12 +87,18 @@ def _compact_data(data: dict, per_topic: int = 3, red: Redactor | None = None, m
             for d in picked
         ]}
     news = [{"rubrique": s["topic"], "titres": [i["title"] for i in s["items"][:per_topic]]} for s in data.get("news") or []]
+    outings = _outings(data.get("outings"))
+    spotify = _spotify(data.get("spotify"))
+    music_track = _music_track(data.get("music_track"))
     return {
         "météo": w,
         "agenda": _agenda(data.get("calendar"), red),
         "rappels": _reminders(data.get("reminders"), red),
         "courrier": _mail(data.get("mail"), red, mail_detail),
         "actualités": news or None,
+        "sorties": outings or None,
+        "spotify": spotify or None,
+        "musique_du_jour": music_track or None,
     }
 
 
@@ -148,6 +159,24 @@ def _reminders(reminders: list[dict] | None, red: Redactor | None = None) -> lis
             item["en_retard"] = True
         out.append(item)
     return out or None
+
+
+def _outings(outings: list[dict] | None) -> list[dict] | None:
+    if not outings:
+        return None
+    return [{"titre": o["title"], "catégorie": o["category"], "date": o.get("date"), "lieu": o.get("location")} for o in outings]
+
+
+def _spotify(releases: list[dict] | None) -> list[dict] | None:
+    if not releases:
+        return None
+    return [{"titre": r["title"], "artiste": r["artist"], "type": r["album_type"]} for r in releases]
+
+
+def _music_track(track: dict | None) -> dict | None:
+    if not track:
+        return None
+    return {"titre": track["title"], "artiste": track["artist"], "lien": track.get("link")}
 
 
 def quote_paragraph(q: dict, language: str = "fr") -> str:

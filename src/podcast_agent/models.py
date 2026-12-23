@@ -76,3 +76,20 @@ class MailDigest(BaseModel):
     items: list[MailDigestItem]
     ignored: dict[str, int]
     failed_accounts: list[str] = []
+
+
+class Outing(BaseModel):
+    title: str
+    category: str  # concert, exhibition, movie, theater
+    date: str | None = None
+    location: str | None = None
+    description: str = ""
+    link: str | None = None
+
+
+class SpotifyRelease(BaseModel):
+    title: str
+    artist: str
+    album_type: str  # album, single, ep
+    release_date: str
+    link: str | None = None

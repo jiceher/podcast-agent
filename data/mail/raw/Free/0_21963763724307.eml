@@ -1,0 +1,2274 @@
+Return-Path: bounces+57547615-5bf7-jiceher=free.fr@em5633.e.newsweek.com
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Mon, 21 Dec 2026 20:27:43 +0100
+ (CET)
+Received: from o207.ptr8578.e.newsweek.com (mx21-g26.priv.proxad.net [172.20.243.91])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id 75480117E239
+	for <jiceher@free.fr>; Mon, 21 Dec 2026 20:27:42 +0100 (CET)
+Received-SPF: pass (mx21-g26.free.fr: domain of em5633.e.newsweek.com designates 134.128.122.175 as permitted sender) client-ip=134.128.122.175; envelope-from=bounces+57547615-5bf7-jiceher=free.fr@em5633.e.newsweek.com; helo=o207.ptr8578.e.newsweek.com;
+Received: from o207.ptr8578.e.newsweek.com ([134.128.122.175])
+	by mx1-g20.free.fr (MXproxy) with ESMTPS for jiceher@free.fr
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES128-GCM-SHA256 bits=128);
+	Mon, 21 Dec 2026 20:27:43 +0100 (CET)
+X-ProXaD-SC: state=HAM:CommercialEmailGeneric score=17
+X-ProXaD-Cause: dmFkZTESjSnSDgVSYtjti28YMEm2JkjAObUI+NkfGnBaiH9piKcRdjJlD4s7K9Vn/QzcOP5AFQaXTnp+7UN1ZkkmD0BW17flF0n+7NWTPnYnMwUWgcwjYX8MhWeTvz4GYtZ8FTaSnRrv7YQYfaAfO2CRnHib4SQK+GqBdnklVd3ZJDu1ZAfQZHGtjAkhVx/Bg1v3ouHke6YXxrBzU49HmO5zDOJlnxaeJHi5MPaUqnKcrHv2UcLm5Lv0nk/BvCkE2WNeDGi0uUGJKMKKT51Z2tANkKCL5RXBR+r5eW3XcCVXauAWKx+mn4SIjrPaEoTH5DgxJw5pRpjxBxZOQps1au4VpZRSf8Z23xnEJrR+lGQBPxQ9b0m3CcSPCHt2eXCu15QPdHeYC/yOZB05CIVqxTypptSZ51YaVPzXs3gMAuWyDAVizkDswJ2hvQn6NmniI1Qde3HRfOqd2wB7Ee5gyaHH/Dcf/Pp1C5nyFmfppUeMY0RzX8uz+IMmVAxqKC5vUG5OVdc8wV99Zza0OJDjqIllHTsL+aiaIiBFucps6qMRExEupVJ3xr2WzrKE9nKadVRLfHIW0AgmY2MBu7W+YUXtjLFp/g+sqEckFaBIGvxRNk+QWEG2voxNKOi0xEPe33HcvmDPr+yziJvooHlqweqjYQRxVMSeTKdAwaj6XgFmH08YJg
+X-ProXaD-Context: 
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=e.newsweek.com;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=e52; t=1797881259;
+	bh=rVKNle3CsD2REey6HHOGYAwG1HRO/ZgQ3jG0WANrneg=;
+	b=QoCT9DifpdZPebAB9L8yxZ3jl7hSexw3lpblBEwBvgr968Nn/YnILMvrpFfvqDtk2shQ
+	45pmUOxioL6LNCvF+J79VVC2aPpvYbO3bsZAiKEujbwyKWU0KDudUYim8/UiFIbPpGn6zZ
+	wuwIuC0WHWkz7gfWA5zubM9d4twFLiYZwkdAm5saA5MHfginiw5fT4SyALlr1QWxhSEIAM
+	ZJd6hgkKaT7bon7Sev1iwgRmjOpBIWVCuKHpwzKWW1Cz4gRRpD+maFVIzki8QPdWM4v93N
+	fjc1j0IYiguF2BKoDOa1S4/DEaQ3Abc5gTwNwY9rRIp3TmpkZ8+QCdQNMQ7TbpeA==
+Received: by recvd-684ccc4cd6-dmqv8 with SMTP id recvd-684ccc4cd6-dmqv8-1-6B297DA6-24
+	2026-12-21 19:27:34.861517616 +0000 UTC m=+429199.856105232
+Received: from NTc1NDc2MTU (unknown)
+	by geopod-ismtpd-77 (SG) with HTTP
+	id 5EXki92WT8G_U1LMA87Azw
+	Mon, 21 Dec 2026 19:27:34.794 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=553c3add229f7620f8406bde7b3c6b445f6aa42cdd1e40e697af6adbefe3
+Date: Mon, 21 Dec 2026 19:27:39 +0000 (UTC)
+From: Newsweek <newsletter@e.newsweek.com>
+Mime-Version: 1.0
+Message-ID: <5EXki92WT8G_U1LMA87Azw@geopod-ismtpd-77>
+Subject: The Insider: The 2028 problem
+Reply-To: Newsweek <inbox@newsweek.com>
+Feedback-ID: 
+ =?us-ascii?Q?a4d5c641-fdc2-4340-9871-3c132783a453=3Anewsletter=3Aac927c32-2124-?=
+ =?us-ascii?Q?48dc-8af7-d840b318e327=3A36aa947a9663cfd?=
+List-Unsubscribe:
+ <mailto:ac927c32-2124-48dc-8af7-d840b318e327+4b38df45-ae31-4765-8806-83c14bb766cc+a4d5c641-fdc2-4340-9871-3c132783a453+s4b0e2f24f5e38d08824f6ca5@unsub.beehiiv.com>,
+ <https://the-insider.beehiiv.com/unsubscribe/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0b2tlbl90eXBlIjoic3Vic2NyaWJlcl91bnN1YnNjcmliZSIsInN1YnNjcmliZXJfaWQiOiI0YjM4ZGY0NS1hZTMxLTQ3NjUtODgwNi04M2MxNGJiNzY2Y2MiLCJwdWJsaWNhdGlvbl9pZCI6ImFjOTI3YzMyLTIxMjQtNDhkYy04YWY3LWQ4NDBiMzE4ZTMyNyIsInBvc3RfaWQiOiJhNGQ1YzY0MS1mZGMyLTQzNDAtOTg3MS0zYzEzMjc4M2E0NTMiLCJsYXN0X3Jlc291cmNlX2d1aWQiOiJQb3N0OmE0ZDVjNjQxLWZkYzItNDM0MC05ODcxLTNjMTMyNzgzYTQ1MyJ9.N381FMTFHcBB4lTrN19VzV_JK_QrTKokU5pkI7Bk4Rw>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: ac927c32-2124-48dc-8af7-d840b318e327
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fthe-insider=2Ebeehiiv=2Ecom=2F=22=2C=22campaign=5Fi?=
+ =?us-ascii?Q?d=22=3A=22a4d5c641-fdc2-4340-9871-3c132783a45?=
+ =?us-ascii?Q?3=22=2C=22category=22=3A=22newsletter=22=2C=22email=5Fgener?=
+ =?us-ascii?Q?ated=5Fat=22=3A1797881254=2C=22user=5Fid=22=3A=22ac927c32?=
+ =?us-ascii?Q?-2124-48dc-8af7-d840b318e327=22}?=
+x-beehiiv-type: newsletter
+x-list-id: ac927c32-2124-48dc-8af7-d840b318e327
+x-list-owner: <mailto:inbox@newsweek.com>
+x-newsletter: https://the-insider.beehiiv.com/p/the-insider-the-2028-problem
+x-newsletter-id: https://the-insider.beehiiv.com/
+x-newsletter-signup: https://the-insider.beehiiv.com/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EX0kYpMBEa4N7VKLRDCVp4aGNm4WsiTKbEXl=2FC=2FVzYCT52XXVO40XOo2bA?=
+ =?us-ascii?Q?+vzcp0F57d3JrzMOngjWxqe0z6s1ZfR4Lp2ljpb?=
+ =?us-ascii?Q?LB4iqHtGFv1wiHAbnnUqrkAUrepm8nJUw2hmlx5?=
+ =?us-ascii?Q?ax4QbCthb166I0g3U55Edl6=2FR=2Fm77ohn1G2mMC4?=
+ =?us-ascii?Q?cs7PUE9smVwoNafiF536UU1qHFCUbCf=2F77Yd5gy?=
+ =?us-ascii?Q?szUxVhbBhqm3EjN4AzVInD8W6bcnpn9+QojFZAF?= =?us-ascii?Q?KIVc?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gycQDhgsi9b+LRRrOqYVMiB5iWdVrrYKkcm?=
+ =?us-ascii?Q?l3qn4naWcpq=2FhUlxeyHda6bz=2F9f7u3YsOLOqTrA?=
+ =?us-ascii?Q?DVJe9DlN2oEEtgYX2QHlaDizzVsc3CmPdAJV2dR?=
+ =?us-ascii?Q?vRKqDHuykTE7FBjMvieQ9xSoj=2FfEf71+03HNcPk?=
+ =?us-ascii?Q?XYmDmts13JS61sK6svZXF0sqGDJSqg7p=2FeDBbUz?=
+ =?us-ascii?Q?wflMpeF52GSp79s+pImDfMh5VYi4kDVbtDUx2CT?=
+ =?us-ascii?Q?zBU6+1GKlKAUqywy6TLzQCWCFnTgNlwDnsFMRP9?=
+ =?us-ascii?Q?tkbw66tFR5xJZwA0dGgFVfFIoTuF4SuE3HYQzHX?=
+ =?us-ascii?Q?7NDesLSVnSaH173qiljaIukxZh83MAKr5Poe1ZD?=
+ =?us-ascii?Q?73zxIbWPuNoLZlLRgMBkju5lwj8ZbQdlK9e=2FcYe?=
+ =?us-ascii?Q?Vu1sd=2Fzl9y=2Fnbo+isHFz+sbzVMXf2fifUBEwnUt?=
+ =?us-ascii?Q?WBaajrob5hwD1JmN9orJg5+mIT?=
+To: "jiceher@free.fr" <jiceher@free.fr>
+X-Entity-ID: u001.Wk156osaVMnO0c54Sop2RA==
+X-TUID: KgzgC4/Funac
+
+--553c3add229f7620f8406bde7b3c6b445f6aa42cdd1e40e697af6adbefe3
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+----------
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/8d74a7b4-6bc2-4=
+0fe-97e5-48477039f51f/NW_Logotype.png?t=3D1762446381)
+Caption:=20
+
+# The Insider
+
+**December 21, 2026 **
+
+
+----------
+
+----------
+Dear Member,=20
+
+Good afternoon, and happy Monday.
+
+Is JD Vance the future of the Republican Party, or is his political moment =
+fading? After a bruising midterm defeat and criticism from fellow Republica=
+ns and activists, the vice president faces a complicated road to 2028.=20
+
+The question at hand - how does Vance emerge from Trump=E2=80=99s shadow wi=
+thout alienating the voters who put the president in power?
+
+_Senior Reporter Alice Gibbs takes a closer look=E2=80=94_
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+
+
+----------
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/8c7a0af7-f072-4=
+048-8d8a-66eaa7c8112f/Alice-Gibbs-dec403_copy.png?t=3D1797869142)
+Caption:=20
+
+
+
+After Republicans lost control of both chambers of Congress in November's m=
+idterm elections, questions are mounting over whether Vance can successfull=
+y position himself as Trump's successor.
+
+
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+Growing criticism from within the conservative movement, [underscored by bo=
+os](https://www.newsweek.com/jd-vance-confronts-protesters-who-interrupt-tu=
+rning-point-speech-12843140) during a recent Turning Point USA appearance, =
+highlights the challenges he could face in securing the Republican nominati=
+on ahead of 2028.
+
+The vice president now faces two potentially competing political demands: w=
+inning the Republican nomination by appealing to Trump's loyal supporters; =
+and winning a general election by convincing voters dissatisfied with the a=
+dministration that he can offer a different direction.
+
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/95b19541-8a6b-4=
+ec3-a3a9-fe51d3c863ed/image.png?t=3D1797868911)
+Follow image link: (https://www.newsweek.com/case-against-jd-vance-running-=
+president-2028-12845469)
+Caption:=20
+
+On December 9, Vance told Fox News host Sean Hannity that he would seriousl=
+y consider a presidential campaign in the new year and would make his decis=
+ion then.
+
+The full story (https://www.newsweek.com/case-against-jd-vance-running-pres=
+ident-2028-12845469)
+
+
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+----------
+**Reader question today:**
+
+* Should Vice President JD Vance run for president in 2028? Why or why not?
+
+**Let us know your=C2=A0**[_**thoughts here**_](mailto:subscriber.feedback@=
+newsweek.com?subject=3DSubscriber Feedback Vance)**<=E2=80=94we=E2=80=99ll =
+feature your comments in the next edition.**
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+----------
+### Related Coverage
+
+
+--------------------
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/edd61803-3cca-4=
+25a-9a3c-e98621e24cc7/image.png?t=3D1797869767)
+Follow image link: (https://www.newsweek.com/poll-republican-party-radicali=
+zed-jd-vance-12845384)
+Caption:=20
+
+
+
+**Poll of the Day: Could the Republican Party Become Too Radicalized?**
+
+Is the =E2=80=9CNever Vance=E2=80=9D sentiment a product of general dislike=
+ for the vice president, or could it represent a move toward something more=
+ radical?
+
+[**Vote now**](https://www.newsweek.com/poll-republican-party-radicalized-j=
+d-vance-12845384)**.**
+
+
+
+--------------------
+### Reader Mail** =F0=9F=93=AC **
+
+
+----------
+
+----------
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/88c8bb58-3e99-4=
+86b-80c7-679045377c22/image.png?t=3D1797869902)
+Follow image link: (https://www.newsweek.com/how-unitedhealthcare-has-chang=
+ed-since-luigi-mangione-killed-its-ceo-12838781)
+Caption:=20
+
+
+
+**In the last edition we asked: **
+
+* What's one change [U.S. health insurers](https://www.newsweek.com/how-uni=
+tedhealthcare-has-changed-since-luigi-mangione-killed-its-ceo-12838781) cou=
+ld make to better serve patients?
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+**Here's what some of you had to say **(edited for length and clarity):
+
+**Amy says, =E2=80=9C**Go back to fifty years ago and make all insurance co=
+mpanies and hospitals non-profit. United Healthcare posts quarterly profits=
+ in the billions. That's money paid to them by individuals and the companie=
+s they work for that is not being used for providing healthcare. Yet rates =
+keep skyrocketing, and the insurance companies blame healthcare costs.=E2=
+=80=9D
+
+**Richard says, **=E2=80=9CThere is no one change. Unhealthy (pun intended)=
+ purely economic alliances have reduced American healthcare to the shambles=
+ it is.=C2=A0 Hospital =E2=80=98networks=E2=80=99 are strictly reimbursemen=
+t driven; they used to be patient driven, but of course back then the docto=
+rs=E2=80=99 opinions were respected and physicians were the principal purve=
+yors.=C2=A0 Now of course hospital networks cry poor, even while in the mid=
+st of exponential growth, matched only by the salaries of its C-level execu=
+tives. I am angry.=C2=A0 I do not apologize for my cynicism.=C2=A0 I=E2=80=
+=99m old enough to remember when the patient was the center of the therapeu=
+tic universe. =E2=80=98Sic transit gloria mundi.=E2=80=99=E2=80=9D
+
+**Green says, =E2=80=9C**Eliminate health care insurance companies by imple=
+menting Medicare for All or some sort of Universal Health Care Plan.=E2=80=
+=9D
+
+**Michael says, =E2=80=9C**All US healthcare providers should use the same =
+forms for billing and care management.=E2=80=9D
+
+**Jo Ellen says, **=E2=80=9CStop changing the drug formulary during the ins=
+urance term. Quite a few times, I have received a letter from my health ins=
+urer that one of my=C2=A0 medications suddenly requires a pre-authorization=
+. The target medication is always a low-cost generic that works well for me=
+. I fail to understand how making that change saves the insurance company m=
+oney under the current plan. And there have been times where I was forced o=
+nto a medication that they say is =E2=80=9Cequivalent=E2=80=9D to my existi=
+ng medication, but does not work the same way for my body.=E2=80=9D
+
+**David says,** =E2=80=9CIf U.S. health insurers could make one high-impact=
+ change to better serve patients, it would be replacing retroactive, opaque=
+ billing with guaranteed, upfront bundled pricing for shoppable care. Even =
+when a patient uses an insurer's price-estimator tool before scheduling a p=
+rocedure like an MRI or knee surgery, they often only receive a rough estim=
+ate. Weeks later, separate bills arrive from the facility, the surgeon, the=
+ anesthesiologist, or an out-of-network radiologist they never chose.=E2=80=
+=9D
+
+**Dr. Katherine says,** =E2=80=9CA government oversight agency to insure th=
+at insurance companies actually pay for the healthcare costs that premiums =
+cover.=E2=80=9D
+
+**Sam says,** =E2=80=9CToo many times American families are declined legiti=
+mate claims, causing them to file appeals that use verbiage more suited to =
+attorneys.=E2=80=9D
+
+**Nicki says, **=E2=80=9CInsurers need to be unshackled from government man=
+dates and the ACA, and allowed to write the policies and coverage that indi=
+viduals require and want=E2=80=94not one-size-fits-all.=E2=80=9D
+
+
+
+**Thank you for writing in. **
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+
+
+**We also ran a poll: **
+
+Are you worried about AI advancements in 2027?
+
+=F0=9F=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9 Ye=
+s  =20
+=E2=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=8F=E2=
+=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=8F No =20
+
+
+
+The majority of you said** yes.**
+
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+
+
+**We have a new poll today: **
+
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/0bb06992-7bf6-4=
+348-97e6-d0a6a06483b9/image.png?t=3D1797870650)
+Follow image link: (https://www.newsweek.com/new-bipartisan-bill-would-ban-=
+ai-making-health-insurance-denials-12845132)
+Caption:=20
+
+
+
+A new [bipartisan bill in Congress](https://www.newsweek.com/new-bipartisan=
+-bill-would-ban-ai-making-health-insurance-denials-12845132) would prohibit=
+ health insurers from using artificial intelligence to deny coverage when m=
+edical judgment is required. The legislation would require licensed healthc=
+are professionals to make decisions, including appeals. Insurers would also=
+ have to disclose AI's role in reviewing claims.
+
+
+
+
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+
+
+
+**In today's edition:=C2=A0 **A cinematic plot twist in Beijing. =F0=9F=8E=
+=A5
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+**Read this =E2=80=93 and more below.**
+
+
+
+
+--------------------
+### Commentary
+
+
+--------------------
+### China=E2=80=99s =E2=80=98Dune=E2=80=99 Tantrum Proves It Isn=E2=80=99t =
+Ready To Rule the World
+
+
+--------------------
+View image: (https://assets.newsweek.com/wp-content/uploads/2026/12/AP26348=
+249347593.jpg)
+Follow image link: (https://www.newsweek.com/chinas-dune-tantrum-proves-it-=
+isnt-ready-to-rule-the-world-12845739)
+Caption:=20
+
+
+--------------------
+Hollywood has found itself in Beijing=E2=80=99s bad books again, this time =
+over an inspired costume idea that has led China to cancel the premiere of =
+_Dune: Part Three_. Now it=E2=80=99s holding the movie=E2=80=99s theatrical=
+ release over a barrel too.
+
+China=E2=80=99s Film Bureau abruptly pulled the Beijing premiere, originall=
+y scheduled for Monday with an appearance by director Denis Villeneuve, aft=
+er a recent _W_ magazine [interview](https://www.wmagazine.com/culture/dune=
+-part-three-costumes-jacqueline-west-interview-photos) with costumer design=
+er Jacqueline West became a hotly debated topic on the Chinese internet.
+
+West offended the Chinese screen police when she said the clothes worn by T=
+imoth=C3=A9e Chalamet=E2=80=99s Paul Atreides were inspired by the robes of=
+ the Dalai Lama, the exiled spiritual leader of Tibetan Buddhism, who the C=
+hinese government considers a separatist.
+
+The fallout, which began with the sudden cancelation of advanced screenings=
+ for paying fans over the weekend, was consistent with China=E2=80=99s _mod=
+us operandi_ of dramatically overreacting to the smallest of perceived slig=
+hts. From soccer players like Real Madrid star Kylian Mbapp=C3=A9 to video =
+games like _GTA VI_, none is beyond reproach.
+
+A rising China may be coming for America=E2=80=99s position as the leader o=
+f international** **cultural relevance, but its hysterics are a sign of ins=
+ecurity, not strength, and will have the opposite effect. Each tantrum will=
+ only make the Chinese market less investable, while its coercion will buy =
+less compliance from those exposed to its reach.
+
+Villeneuve=E2=80=99s movie is another reminder to the entertainment industr=
+y that, in China, art and politics don=E2=80=99t mix, and that China=E2=80=
+=99s leaders will need much thicker skin if they want to rule the world.
+
+**A Recipe for Anger**
+
+=E2=80=9CI wanted to give him a sadness and make him almost kind of a Dalai=
+ Lama figure=E2=80=94somebody who=E2=80=99s very contemplative and yet carr=
+ying the weight of the world on his shoulders. These robes weigh him down a=
+nd are symbolic of the burden he=E2=80=99s carrying mentally,=E2=80=9D West=
+ [said](https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-at=
+reides-1236966324/) of Paul=E2=80=99s costume, in a separate interview with=
+ _Variety_.
+
+_Dune_ might have got away with it had West only referenced Tibet=E2=80=99s=
+ traditional dress without explicitly mentioning the Dalai Lama, who has op=
+posed China=E2=80=99s occupation of his Himalayan homeland for more than 75=
+ years, since he was 15 years old.
+
+The Dalai Lama, 91, escaped to northern India in 1959 and transferred his p=
+olitical authority to the Tibetan government-in-exile in 2011. China, apart=
+ from trying to erase his memory from public discourse, eagerly awaits his =
+death so it can install a handpicked successor who will legitimize its rule=
+ in Lhasa.
+
+Beijing=E2=80=99s reaction this week is part of its long-running culture wa=
+r on global entertainment, which uses the lure of the Chinese market to com=
+pel the world to accept its definition of political correctness. That inclu=
+des Chinese leader Xi Jinping=E2=80=99s view of an otherwise culturally div=
+erse society as homogenous and Chinese first.
+
+China has long argued that Western brands hoping to profit from Chinese cus=
+tomers should follow its rules, written and unspoken.
+
+=E2=80=9CCasually using such a highly politicized symbol representing separ=
+atist forces to adorn the =E2=80=98spiritual aura=E2=80=99 of a sci-fi movi=
+e character has crossed the line of art and stepped directly onto China's p=
+olitical red line,=E2=80=9D the Global Times, a state-run nationalist tablo=
+id, said in an op-ed on Sunday.
+
+=E2=80=9CWestern cultural influence is waning, and a single-centered cultur=
+al narrative can no longer dominate the global market. Those who treat igno=
+rance as individuality, offense as art, and crossing others' red lines as =
+=E2=80=98creative freedom=E2=80=99 will naturally be taught a lesson by the=
+ market,=E2=80=9D the paper said.
+
+Dune is on its way to being among the top-grossing movies of the year. And =
+while there has been no Chinese equity in Dune producer Legendary Entertain=
+ment since 2024, rumors of an apology by Legendary East, the company=E2=80=
+=99s Chinese arm, speak to a familiar desire to minimize losses.
+
+China was the No. 1 foreign market outside North America for Dune: Part One=
+ and sequel Dune: Part Two. The combined box office of about $88.5 million =
+there means Chinese moviegoers were responsible for over 7 percent of ticke=
+ts sold worldwide.
+
+Beijing may or may not expect an apology from West and others involved in t=
+he production, but it will be a test for Hollywood nonetheless after a seri=
+es of Marvel superhero movies were denied a Chinese release in recent years=
+ over similar offenses.
+
+=E2=80=9CHollywood has done all it can to avoid crossing China=E2=80=99s re=
+d lines. Yet now, a comment about drawing clothing inspiration from the Dal=
+ai Lama risks getting a movie banned. You never know what might set off the=
+ [Chinese Communist Party], so better stop self-censoring altogether,=E2=80=
+=9D Yaqiu Wang, a China researcher at New York-based Human Rights Watch, sa=
+id on X.
+
+Chinese authorities have yet to confirm whether Dune=E2=80=99s wider releas=
+e on December 31 will go ahead as planned, but the country=E2=80=99s state =
+media aren=E2=80=99t letting this one go after kicking up a big fuss.
+
+=E2=80=9CThey should harbor no illusions that such behavior will go without=
+ consequences,=E2=80=9D the Global Times said in a separate editorial. =E2=
+=80=9CIf Dune: Part Three's production team values the Chinese market and C=
+hinese moviegoers, turning a deaf ear and pretending nothing happened will =
+not get them off the hook.=E2=80=9D
+
+**Confident Superpower?**
+
+Xi=E2=80=99s diplomatic endeavors this year=E2=80=94including a record four=
+ summits with President Donald Trump=E2=80=94were enough for the People=E2=
+=80=99s Daily, the Communist Party=E2=80=99s official newspaper, to declare=
+ on Sunday that China was now a major power standing =E2=80=9Cconfidently a=
+t the center of the world stage.=E2=80=9D
+
+But its hypersensitivity to unfavorable public discourse gives the lie to t=
+he claim and might make it the most fragile modern superpower the world has=
+ ever seen.
+
+What=E2=80=99s more, the Chinese backlash to West=E2=80=99s anodyne comment=
+s proved that officials overseeing censorship in China didn=E2=80=99t under=
+stand the source material. Had they bothered to study Frank Herbert=E2=80=
+=99s _Dune_ novels, they might have noticed his clear warnings against plac=
+ing blind trust in powerful religious or political figures.
+
+A smart regime might have used that message to its advantage, especially on=
+e with the Communist Party=E2=80=99s allergy to the collective influence of=
+ faith=E2=80=94unless, of course, it was more worried about the symbolism o=
+f an oppressed people=E2=80=99s successful uprising against their rulers.
+
+=E2=80=9CBecause in an interview, a costume designer said that she was insp=
+ired by the clothing of the Dalai Lama. That is all it took to shut down hu=
+ndreds of screens across China. Is this the sign of a great power=E2=80=94o=
+r a fragile power?=E2=80=9D Theresa Fallon of the Brussels-based Center for=
+ Russia Europe Asia Studies [said](https://x.com/TheresaAFallon/status/2134=
+319986281734228) on X.
+
+The Chinese economy is hurting amid a decline in domestic spending, and the=
+ long arm of government censorship isn=E2=80=99t helping. Chinese fans hopi=
+ng to contribute to _Dune_=E2=80=99s success this holiday season may still =
+get the chance, but Beijing has already gifted the movie priceless free pre=
+ss.
+
+=E2=80=9CThe more the CCP censors, the louder it gets,=E2=80=9D [said](http=
+s://x.com/ZhouFengSuo/status/2134886252184797549) an X post by Zhou Fengsuo=
+, a former student leader in Beijing during the Tiananmen Square protests o=
+f 1989 who went on to co-found the California-based nonprofit Humanitarian =
+China.
+
+Like many who accidentally hurt China=E2=80=99s feelings, five-time Oscar-n=
+ominated West, who worked on all three _Dune_ movies, might have been surpr=
+ised to learn of her crime.
+
+On Monday, China=E2=80=99s Foreign Ministry spokesperson couldn=E2=80=99t c=
+omment on whether _Dune_ would receive a theatrical release. It wasn=E2=80=
+=99t the right question for him anyway.
+
+But that leaves a question for Hollywood: since when did it let any governm=
+ent tell it how to make movies anyway?
+
+_Do you agree with our take? Send us a note _[_**here**_](mailto:subscriber=
+.feedback@newsweek.com?subject=3DSubscriber Feedback)_._
+
+
+--------------------
+View image: (https://assets.newsweek.com/wp-content/uploads/2026/02/John-Fe=
+ng-headshot.png)
+Caption:=20
+
+
+
+**John Feng** is _Newsweek_'s China Editor based in Taichung, Taiwan.
+
+
+
+----------
+
+----------
+### The Best of _Newsweek_
+
+
+----------
+
+----------
+View image: (https://assets.newsweek.com/wp-content/uploads/2026/12/GettyIm=
+ages-2236980033.jpg)
+Follow image link: (https://www.newsweek.com/uzbekistans-special-envoy-a-ne=
+w-era-in-u-s-relations-opinion-12839335)
+Caption:=20
+
+
+
+**Uzbekistan=E2=80=99s Special Envoy: A New Era in U.S. Relations | Opinion=
+**
+
+As we head into 2027, the global economy will undoubtedly continue to under=
+go tectonic shifts as supply chains realign and demand for critical mineral=
+s and energy surges, making our country=E2=80=99s resources even more valua=
+ble.
+
+[**Read more.**](https://www.newsweek.com/uzbekistans-special-envoy-a-new-e=
+ra-in-u-s-relations-opinion-12839335)
+
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+----------
+View image: (https://assets.newsweek.com/wp-content/uploads/2026/12/GettyIm=
+ages-2309083246-90e542.jpg)
+Follow image link: (https://www.newsweek.com/israel-is-offering-the-us-an-o=
+live-branch-congress-should-take-it-opinion-12840405)
+Caption:=20
+
+
+
+**Israel Is Offering the US an Olive Branch. Congress Should Take It | Opin=
+ion**
+
+Israel's new foreign minister, Yair Lapid, sent the world a message last we=
+ek. I hope my former colleagues in Congress were listening.
+
+[**Read more.**](https://www.newsweek.com/israel-is-offering-the-us-an-oliv=
+e-branch-congress-should-take-it-opinion-12840405)
+
+
+
+**Also=C2=BB **[American Muslim Politics Needs a Future Beyond Gaza](https:=
+//www.newsweek.com/american-muslim-politics-gaza-israel-political-influence=
+-12846688)
+
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+----------
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/024e8c32-6c50-4=
+fbb-97b2-20cfe250b14d/image.png?t=3D1797878236)
+Follow image link: (https://www.newsweek.com/putins-russia-plans-to-make-uk=
+raines-success-a-state-secret-12846669)
+Caption:=20
+
+
+
+**Putin=E2=80=99s Russia Plans To Make Ukraine=E2=80=99s Success a State Se=
+cret**
+
+At his annual end-of-year Q&A this month, Vladimir Putin invited his countr=
+ymen to judge his success by the amount of Ukrainian territory his forces h=
+ad captured.
+
+[**Read more**](https://www.newsweek.com/putins-russia-plans-to-make-ukrain=
+es-success-a-state-secret-12846669)**.**
+
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+----------
+View image: (https://assets.newsweek.com/wp-content/uploads/2026/12/GettyIm=
+ages-2286703438-e1797868707686.jpg)
+Follow image link: (https://www.newsweek.com/ai-ruining-everything-gym-save=
+-12846369)
+Caption:=20
+
+
+
+**Terrified of AI Ruining Everything? Only the Gym Can Save You**
+
+In October, I started going to the gym for the first time. It was my birthd=
+ay, and, determined to mark the beginning of a new year, I decided to force=
+ myself to make a weekly commitment in an attempt to "glow up."
+
+[**Read more.**](https://www.newsweek.com/ai-ruining-everything-gym-save-12=
+846369)
+
+
+
+**Also=C2=BB **[Gen Z Are Bullying People Out of Eating Disorders=E2=80=94I=
+s It Working?](https://www.newsweek.com/gen-z-bullying-eating-disorders-128=
+40877)
+
+
+
+----------=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94
+
+----------
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/1503264e-d1f9-4=
+0b4-8393-5b49ffd9e55a/Trust_Project.png?t=3D1762873708)
+Caption:=20
+
+Newsweek is part of the Trust Project, which focuses on honesty, accuracy a=
+nd fairness in journalism. [Read more about our best practices](https://the=
+trustproject.org/). To get in touch with our newsroom with suggestions on h=
+ow to point out possible errors, please contact us at [support@newsweek.com=
+](mailto:support@newsweek.com).
+
+
+----------
+
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://the-insider.beehiiv.com/p/the-insider-the-2028-problem
+
+--553c3add229f7620f8406bde7b3c6b445f6aa42cdd1e40e697af6adbefe3
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>The Insider: The 2028 problem</title><!--[if mso]><xml><o:OfficeDocumentS=
+ettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumen=
+tSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#E91D0c; }
+  .c  { background-color:#FFFCF2; }
+ =20
+ =20
+ =20
+ =20
+ =20
+ =20
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Georgia','Times New Roman',serif;font-weight:400;font-s=
+ize:42px;color:#2A2A2A;line-height:0.9;padding-bottom:5px;padding-top:5px;m=
+so-margin-top-alt:5px;mso-margin-bottom-alt:5px }
+ =20
+  h3 { font-family:'Georgia','Times New Roman',serif;font-weight:400;font-s=
+ize:22px;color:#2A2A2A;line-height:1.2;padding-bottom:6px;padding-top:6px;m=
+so-margin-top-alt:6px;mso-margin-bottom-alt:6px }
+ =20
+ =20
+ =20
+  p { font-family:'Georgia','Times New Roman',serif;font-weight:400;color:#=
+2D2D2D;font-size:16px;line-height:1.3;padding-bottom:8px;padding-top:8px;ms=
+o-margin-top-alt:8px;mso-margin-bottom-alt:8px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+2D2D2d !important;text-decoration:underline;text-decoration-color:#2D2D2d; =
+}
+  p a span, .e a span, ul a span, li a span { color: inherit }
+ =20
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:1px solid #CECECD; }
+ =20
+ =20
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Georgia','Times New Roman',serif;margin:0px 0px 0px 25p=
+x !important;padding:0px !important;color:#2D2D2D;line-height:24px;list-sty=
+le-type:disc !important;font-size:16px; }
+  ul > li { font-family:'Georgia','Times New Roman',serif;margin:10px 0px 0=
+px 0px !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+ =20
+  li > p, li p { font-family:'Georgia','Times New Roman',serif;font-size:16=
+px;font-weight:normal;line-height:24px;padding:0px;mso-margin-top-alt:0px;m=
+so-margin-bottom-alt:0px; }
+  li.listItem p { word-break:break-word; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Georgia','Times New Roman',serif;font-size:16px;colo=
+r:#2D2D2D;line-height:24px; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+ =20
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb, .bb td { max-width: 100% !important; }
+    .bb img { max-width: 100% !important; height: auto !important; }
+    .dd { overflow-wrap: break-word !important; }
+   =20
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+   =20
+   =20
+   =20
+   =20
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+   =20
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+  }
+    .mob-stack {
+padding-left: 0px !important;
+padding-right: 0px !important;
+}
+
+.mob-stack[width=3D"10%"] {
+width: 4% !important;
+}
+
+.mob-stack[width=3D"57%"] > table > tbody > tr > td > p {
+padding-top: 0px !important;
+padding-bottom: 8px !important;
+}
+
+.mob-stack > p {
+  padding: 0px !important;
+}
+
+.mob-w-full > tbody > tr > td > table > tbody > tr > .dd > .j {
+ border-top: 1px solid #F72110;
+}
+
+.mob-w-full > tbody > tr > td > table > tbody > tr > td {
+ padding: 0px !important;
+}
+
+.mob-w-full > tbody > tr > td > table > tbody > tr > td > table > tbody > t=
+r > td {
+width: 100% !important;
+}
+
+.b > table > tbody > tr > td {
+padding-top: 0px !important;
+}
+
+.mob-w-full > tbody > tr > td > table  > tbody > tr > td > p {
+ padding-bottom: 0px !important;
+}
+
+.mob-w-full h3 {
+ padding: 0px !important;
+ line-height: 1 !important;
+}
+
+.mob-w-full > tbody > tr > td[width=3D"10%"] {
+width: 5% !important;
+}
+
+.rss_row > td > table {border-bottom: 1px #CECECD solid !important;}
+
+.rss_row > td > table > tbody > tr > td {
+vertical-align: top !important;
+}
+
+.rss_item h2 {
+padding-top: 0px !important;
+font-size: 16px !important;
+font-weight: bold !important;
+line-height: 1 !important;
+}
+
+.rss_item img {
+padding-bottom: 16px !important;
+}
+
+.w p { padding-bottom: 5px !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    li.listItem p { mso-line-height-alt:130.0%; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> Plus,=
+ China&#39;s Dune controversy and Congress takes on AI health insurance den=
+ials. &#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204; </div><table role=3D"none" width=3D"100%" b=
+order=3D"0" cellspacing=3D"0" align=3D"center" cellpadding=3D"0" class=3D"g=
+g"><tr><td align=3D"center" valign=3D"top"><table role=3D"none" width=3D"67=
+0" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"aa" style=3D"w=
+idth:670px;table-layout:fixed;"><tr><td class=3D"bodyWrapper" align=3D"cent=
+er" valign=3D"top" style=3D"padding:10px 55px 10px 55px;"><table role=3D"no=
+ne" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td align=3D"center" valign=3D"top" style=3D"border-width:1=
+px 1px 0px 1px;border-style: solid; border-color: #E7E0C9;border-radius:0px=
+ 0px 0px 0px;background-color:#FFFCF2;" class=3D"c"><table role=3D"none" wi=
+dth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er"><tr id=3D"header"><td style=3D"padding:0;"><div style=3D"padding:0;"><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center"><tr><td style=3D"line-height:0;"><div data-open-tr=
+acking=3D"true"> <img src=3D"https://elinka5c.e.newsweek.com/ss/o/u001.Y58w=
+qvWDXteKbkvbWVzjYA/4wr/npasAkarR4ayk_w80x4jPQ/ho.gif" alt=3D"" width=3D"1" =
+height=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !importa=
+nt;border-width:0 !important;margin-top:0 !important;margin-bottom:0 !impor=
+tant;margin-right:0 !important;margin-left:0 !important;padding-top:0 !impo=
+rtant;padding-bottom:0 !important;padding-right:0 !important;padding-left:0=
+ !important;"/> </div></td></tr></table></div></td></tr><tr id=3D"content-b=
+locks"><td class=3D"email-card-body" align=3D"center" valign=3D"top" style=
+=3D"padding-bottom:0px;"><table role=3D"none" width=3D"100%" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td><table role=3D"=
+none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=
+=3D""><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0"><tr><td width=3D"36.0px" style=3D"line-height:1px;=
+font-size:1px;width:36.0px;"> &nbsp; </td><td bgcolor=3D"transparent" style=
+=3D"background-color:transparent;border-bottom-width:22px;border-color:#d63=
+725;border-left-width:0px;border-right-width:0px;border-style:solid;border-=
+top-width:0px;padding:15.0px 0px 0.0px 0px;box-sizing:border-box;"><table r=
+ole=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0=
+" style=3D"table-layout:fixed;"><tr><td align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom:10px;padding-left:0px;padding-right:0px;padding-top:10=
+px; " class=3D"dd"><table role=3D"none" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" class=3D"bb" style=3D"margin:0 auto 0 auto;"><tr><td align=3D=
+"center" valign=3D"top" class=3D"bb" style=3D"width:195px;"><img src=3D"htt=
+ps://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=
+=3Dredirect,quality=3D80,width=3D1920,height=3D3840/uploads/asset/file/8d74=
+a7b4-6bc2-40fe-97e5-48477039f51f/NW_Logotype.png?t=3D1762446381" alt=3D"" h=
+eight=3D"auto" width=3D"195" style=3D"display:block;width:100%;" border=3D"=
+0"/></td></tr></table></td></tr><tr><td class=3D"dd" align=3D"center" valig=
+n=3D"top" style=3D"color:#2A2A2A;font-weight:400;padding:0px 0px;text-align=
+:center;"><h1 style=3D"color:#2A2A2A;font-weight:400;mso-line-height-alt:90=
+.0%;">The Insider</h1></td></tr><tr><td class=3D"dd" align=3D"center" style=
+=3D"padding:0px 0px;text-align:center;word-break:break-word;"><p style=3D"m=
+so-line-height-alt:130.0%;"><b>December 21, 2026 </b></p></td></tr></table>=
+</td><td width=3D"36.0px" style=3D"line-height:1px;font-size:1px;width:36.0=
+px;"> &nbsp; </td></tr></table></td></tr><tr><td height=3D"10.0px" style=3D=
+"line-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></=
+td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-a=
+lign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;">=
+</p></td></tr><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" style=3D""><tr><td bgcolor=3D"transparent" =
+style=3D"background-color:transparent;padding:0.0px 0px 0.0px 0px;box-sizin=
+g:border-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"27"=
+ style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td><td><tabl=
+e role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" style=3D"table-layout:fixed;"><tr><td class=3D"dd" align=3D"left" st=
+yle=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"=
+mso-line-height-alt:130.0%;"> Dear Member, </p></td></tr><tr><td class=3D"d=
+d" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break=
+-word;"><p style=3D"mso-line-height-alt:130.0%;"> Good afternoon, and happy=
+ Monday. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding=
+:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-heigh=
+t-alt:130.0%;"> Is JD Vance the future of the Republican Party, or is his p=
+olitical moment fading? After a bruising midterm defeat and criticism from =
+fellow Republicans and activists, the vice president faces a complicated ro=
+ad to 2028. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-he=
+ight-alt:130.0%;"> The question at hand - how does Vance emerge from Trump=
+=E2=80=99s shadow without alienating the voters who put the president in po=
+wer? </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px=
+ 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:130.0%;"><i>Senior Reporter Alice Gibbs takes a closer look=E2=80=94</i><=
+/p></td></tr></table></td><td width=3D"27" style=3D"line-height:1px;font-si=
+ze:1px;width:27px;"> &nbsp; </td></tr></table></td></tr><tr><td height=3D"1=
+0.0px" style=3D"line-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td>=
+</tr></table></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"fon=
+t-size:0px;line-height:0px;padding:10px 0px 10px;" class=3D"dd"><table clas=
+s=3D"j" role=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr>=
+<td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></t=
+r><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D""><tr><td bgcolor=3D"transparent" style=3D"bac=
+kground-color:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:border-box=
+;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellp=
+adding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"27" style=3D"li=
+ne-height:1px;font-size:1px;width:27px;"> &nbsp; </td><td><table role=3D"no=
+ne" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=
+=3D"table-layout:fixed;"><tr><td width=3D"100%"><table role=3D"none" width=
+=3D"100%" class=3D"mob-w-full" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0"><tr><td width=3D"25%" style=3D"vertical-align:top;" class=3D""><tabl=
+e role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0"><tbody><tr><td align=3D"center" valign=3D"top" style=3D"padding-bott=
+om:10px;padding-left:0px;padding-right:0px;padding-top:10px; " class=3D"dd"=
+><table role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" clas=
+s=3D"bb" style=3D"margin:0 auto 0 auto; width:99.6%;"><tr><td align=3D"cent=
+er" valign=3D"top" class=3D"bb" style=3D"width:100%;"><img src=3D"https://m=
+edia.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dred=
+irect,quality=3D80,width=3D1920,height=3D3840/uploads/asset/file/8c7a0af7-f=
+072-4048-8d8a-66eaa7c8112f/Alice-Gibbs-dec403_copy.png?t=3D1797869142" alt=
+=3D"" height=3D"auto" width=3D"126" style=3D"display:block;width:100%;" bor=
+der=3D"0"/></td></tr></table></td></tr></tbody></table></td><td width=3D"10=
+%" style=3D"vertical-align:top;" class=3D""><table role=3D"none" width=3D"1=
+00%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr></tbody=
+></table></td><td width=3D"74%" style=3D"vertical-align:top;" class=3D""><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px=
+;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:13=
+0.0%;"> After Republicans lost control of both chambers of Congress in Nove=
+mber&#39;s midterm elections, questions are mounting over whether Vance can=
+ successfully position himself as Trump&#39;s successor. </p></td></tr></tb=
+ody></table></td></tr></table></td></tr><tr><td class=3D"dd" align=3D"left"=
+ style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:130.0%;"></p></td></tr><tr><td align=3D"center" val=
+ign=3D"top" style=3D"font-size:0px;line-height:0px;padding:10px 0px 10px;" =
+class=3D"dd"><table class=3D"j" role=3D"none" width=3D"84%" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></t=
+r></table></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0p=
+x 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-a=
+lt:130.0%;"> Growing criticism from within the conservative movement, <a hr=
+ef=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEd=
+vgnWVpkleTMC5NETGhKtHSd1h1yFoAqkPEkKDJNlpTS2z58ApZ-zKg3wzW8GIxVs6TQrzUoLk4n=
+aS7-JbLm8D_P1lsP69hXsqQksR_RI7fbj08dspTy2LaWoEvGZL5v-PxA0HdcyTkQSILRD2k0tRD=
+oyHV5SlWkqNmCyh6Xf1m-pEUwK9OFyBN7JoGCnS2p1vUMuahLLL2ctgrl5qNcuQF9g0eN3jwv2Y=
+QvlIHW9IUP3yMX_-JUMumdZOMIDe5exbFY-vf6XKjq8-_Np6GuDyc3WNCTFKCuKTik5YGTOVjZF=
+y5iBiBGWMp0RSDLJ8q5Lo6IIuGZwa07fpbYDYLlJ4Ss3u3rQakmqIkNpc/4wr/npasAkarR4ayk=
+_w80x4jPQ/h0/h001.iYGegGPTpKKKdj53io1IOYG8NQ2QNnmGEbrUMQPY_ZY">underscored =
+by boos</a> during a recent Turning Point USA appearance, highlights the ch=
+allenges he could face in securing the Republican nomination ahead of 2028.=
+ </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px=
+;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:13=
+0.0%;"> The vice president now faces two potentially competing political de=
+mands: winning the Republican nomination by appealing to Trump&#39;s loyal =
+supporters; and winning a general election by convincing voters dissatisfie=
+d with the administration that he can offer a different direction. </p></td=
+></tr><tr><td align=3D"center" valign=3D"top" style=3D"padding-bottom:10px;=
+padding-left:0px;padding-right:0px;padding-top:10px; " class=3D"dd"><table =
+role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"bb"=
+ style=3D"margin:0 auto 0 auto;"><tr><td align=3D"center" valign=3D"top" cl=
+ass=3D"bb" style=3D"width:506px;"><a href=3D"https://elinka5c.e.newsweek.co=
+m/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NESKw4Cvk-xcUCPq8qqK83K=
+fOcq1f2t7QJ15gzPsYNQqoZy5-OJXRtkTZnQzMCfAkl59uxiGEeE5J_iuDJw4nvKHsznwQL3vj4=
+jhWotAXjIX4mVwvEeo_bOmmpj98UPQSYWUPDNz8CjPphlc_eoG2vu0r0D2nDrixLdOTB4MLZO7S=
+9T2k2PG-Kj1EnfJbVyU5PkUxVjbeWgRHjp34deYPpUH_5hxRNqjmkIV9oXNbyEus8FD1PBktCl_=
+18UPO2NyMHNR0Zvmv9Qg0I5VaRoUsQxnGnxJpH810NPRU9tWSfG_dIJU298J6q2wBN18nI66PYY=
+/4wr/npasAkarR4ayk_w80x4jPQ/h1/h001.9Q62DrNIpzm5LANpDjqi_nvJk_yI_DdFVjVjFBp=
+JdF4" rel=3D"noopener noreferrer nofollow" style=3D"text-decoration:none;" =
+target=3D"_blank"><img src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=
+=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80,width=3D1920,he=
+ight=3D3840/uploads/asset/file/95b19541-8a6b-4ec3-a3a9-fe51d3c863ed/image.p=
+ng?t=3D1797868911" alt=3D"" height=3D"auto" width=3D"506" style=3D"display:=
+block;width:100%;border-radius:20px;" border=3D"0"/></a></td></tr></table><=
+/td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-=
+align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"=
+> On December 9, Vance told Fox News host Sean Hannity that he would seriou=
+sly consider a presidential campaign in the new year and would make his dec=
+ision then. </p></td></tr><tr class=3D"btn_row"><td valign=3D"top" style=3D=
+"padding-bottom:12px;padding-left:0px;padding-right:0px;padding-top:12px;te=
+xt-align:center;width:100%;word-break:break-word;" class=3D"dd"><table widt=
+h=3D"100%" role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" s=
+tyle=3D"margin:0px auto 0px auto;"><tr><td align=3D"center" valign=3D"middl=
+e"><table role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><t=
+r><td style=3D"background-color:#000000;border-radius:4px;mso-padding-alt:1=
+2px 20px;text-align:center;" class=3D"btn"><a href=3D"https://elinka5c.e.ne=
+wsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NESKw4Cvk-xcUC=
+Pq8qqK83KfOcq1f2t7QJ15gzPsYNQqoZy5-OJXRtkTZnQzMCfAkl59uxiGEeE5J_iuDJw4nvKHs=
+znwQL3vj4jhWotAXjIX4mVwvEeo_bOmmpj98UPQSYWUPDNz8CjPphlc_eoG2vu0r0D2nDrixLdO=
+TB4MLZO7S9T2k2PG-Kj1EnfJbVyU5PkUxVjbeWgRHjp34deYPpUH_5hxRNqjmkIV9oXNbyEus8F=
+D1PBktCl_18UPO2NyMHMYsOEwTTLGOYXFpgKGq3rs6vXiYV11PmW_prr1TAgOibjWZo8Xx9tuRZ=
+5j0B_m5UY/4wr/npasAkarR4ayk_w80x4jPQ/h2/h001.Jz5zJ6temFh7VsNvG5VDWEMQCeu1El=
+3dSid9nj8Crzc" target=3D"_blank" rel=3D"noopener noreferrer nofollow" style=
+=3D"background-color:#000000;border-radius:4px;color:#FFFFFF;display:inline=
+-block;font-family:'Arial',Helvetica,sans-serif;font-size:13px;font-weight:=
+700;line-height:15px;padding:12px 20px;text-align:center;text-decoration:no=
+ne;"> The full story </a></td></tr></table></td></tr></table></td></tr><tr>=
+<td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></t=
+r></table></td><td width=3D"27" style=3D"line-height:1px;font-size:1px;widt=
+h:27px;"> &nbsp; </td></tr></table></td></tr><tr><td height=3D"10.0px" styl=
+e=3D"line-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></tabl=
+e></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;=
+line-height:0px;padding:10px 0px 10px;" class=3D"dd"><table class=3D"j" rol=
+e=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td><table =
+role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"=
+0" style=3D""><tr><td bgcolor=3D"transparent" style=3D"background-color:tra=
+nsparent;padding:0.0px 0px 0.0px 0px;box-sizing:border-box;"><table role=3D=
+"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"table-layout:fixed;"><tr><td width=3D"27" style=3D"line-height:1px;fon=
+t-size:1px;width:27px;"> &nbsp; </td><td><table role=3D"none" width=3D"100%=
+" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fi=
+xed;"><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-ali=
+gn:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><b=
+>Reader question today:</b></p></td></tr><tr><td style=3D"padding:12px 12px=
+ 12px 22px;" class=3D"ee"><div style=3D"margin-left:0;" class=3D"edm_outloo=
+klist"><ul style=3D"font-weight:normal;list-style-type:disc;margin-bottom:1=
+2px !important;margin-top:12px !important;padding:0;"><li class=3D"listItem=
+ ultext"><p style=3D"text-align:left;"> Should Vice President JD Vance run =
+for president in 2028? Why or why not? </p></li></ul></div></td></tr><tr><t=
+d class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word=
+-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><b>Let us know=
+ your=C2=A0</b><a href=3D"mailto:subscriber.feedback@newsweek.com?subject=
+=3DSubscriber Feedback Vance" clicktracking=3D"off" style=3D"text-decoratio=
+n-color: #0068a5;"><span style=3D"color: #0068a5;"><span style=3D"text-deco=
+ration:underline;"><b>thoughts here</b></span></span></a><b>&lt;=E2=80=94we=
+=E2=80=99ll feature your comments in the next edition.</b></p></td></tr></t=
+able></td><td width=3D"27" style=3D"line-height:1px;font-size:1px;width:27p=
+x;"> &nbsp; </td></tr></table></td></tr><tr><td height=3D"10.0px" style=3D"=
+line-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></t=
+d></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;line-=
+height:0px;padding:10px 0px 10px;" class=3D"dd"><table class=3D"j" role=3D"=
+none" width=3D"84%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" s=
+tyle=3D""><tr><td height=3D"20.0px" style=3D"line-height:1px;font-size:1px;=
+height:20.0px;"> &nbsp; </td></tr><tr><td bgcolor=3D"#f2ebd8" style=3D"back=
+ground-color:#f2ebd8;border-bottom-width:0px;border-color:#f72210;border-le=
+ft-width:10px;border-right-width:0px;border-style:solid;border-top-width:0p=
+x;padding:4.0px 0px 4.0px 0px;box-sizing:border-box;"><table role=3D"none" =
+width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"ta=
+ble-layout:fixed;"><tr><td width=3D"23" style=3D"line-height:1px;font-size:=
+1px;width:23px;"> &nbsp; </td><td><table role=3D"none" width=3D"100%" borde=
+r=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><=
+tr><td class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;fo=
+nt-weight:400;padding:0px 0px;text-align:left;"><h3 style=3D"color:#2A2A2A;=
+font-weight:400;mso-line-height-alt:120.0%;">Related Coverage</h3></td></tr=
+></table></td></tr></table></td></tr><tr><td height=3D"10.0px" style=3D"lin=
+e-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></td><=
+/tr><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D""><tr><td height=3D"10.0px" style=3D"line-he=
+ight:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr><tr><td bgcolor=3D=
+"transparent" style=3D"background-color:transparent;padding:0.0px 0px 0.0px=
+ 0px;box-sizing:border-box;"><table role=3D"none" width=3D"100%" border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><t=
+d width=3D"27" style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; =
+</td><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"100%"><ta=
+ble role=3D"none" width=3D"100%" class=3D"mob-w-full" border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0"><tr><td width=3D"40%" style=3D"vertical-align:t=
+op;" class=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0"><tbody><tr><td align=3D"center" valign=3D"top" st=
+yle=3D"padding-bottom:10px;padding-left:0px;padding-right:0px;padding-top:1=
+0px; " class=3D"dd"><table role=3D"none" border=3D"0" cellspacing=3D"0" cel=
+lpadding=3D"0" class=3D"bb" style=3D"margin:0 auto 0 auto; width:99.8%;"><t=
+r><td align=3D"center" valign=3D"top" class=3D"bb" style=3D"width:100%;"><a=
+ href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKX=
+fEdvgnWVpkleTMC5NES7SJAQ8CArOBovGI7Aw82DLJU3XNoTP15DnZ-3PnHx8o9hVmBT6qBJLkD=
+h5JT4S4-xRm3EPGCHGW3B3ul9YtF7vy6AQ9YAp-5deDXFkLCEAd49_g4sw7lUA7EY2L60tIkxx3=
+aRDNydAwz7icx4-6X6D9E9SoSN9u3LEqurMTZ3qYpPSMG_iVj5gj3HyjlgJrNZ-4b2t99Yv240n=
+6fsh4mw5FO2hvdXm6CJE9vl61NeB5kg-0BnA4qGh8iFYrPYFnFbF6-EtbGgbVOhNkO72u4iuGNO=
+pKiUCuHyN633IMe56C7x52tjjW7CTRfT2J17lNk/4wr/npasAkarR4ayk_w80x4jPQ/h3/h001.=
+CDzQ1JtWB8Wl2eqzDq7fFOqqtk3KzOOYewenS1TmToE" rel=3D"noopener noreferrer nof=
+ollow" style=3D"text-decoration:none;" target=3D"_blank"><img src=3D"https:=
+//media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3D=
+redirect,quality=3D80,width=3D1920,height=3D3840/uploads/asset/file/edd6180=
+3-3cca-425a-9a3c-e98621e24cc7/image.png?t=3D1797869767" alt=3D"" height=3D"=
+auto" width=3D"202" style=3D"display:block;width:100%;border-radius:20px;" =
+border=3D"0"/></a></td></tr></table></td></tr></tbody></table></td><td widt=
+h=3D"10%" style=3D"vertical-align:top;" class=3D""><table role=3D"none" wid=
+th=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td=
+ class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-=
+break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr><=
+/tbody></table></td><td width=3D"57%" style=3D"vertical-align:top;" class=
+=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" style=3D"padding=
+:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-heigh=
+t-alt:130.0%;"><b>Poll of the Day: Could the Republican Party Become Too Ra=
+dicalized?</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pa=
+dding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:130.0%;"> Is the =E2=80=9CNever Vance=E2=80=9D sentiment a produ=
+ct of general dislike for the vice president, or could it represent a move =
+toward something more radical? </p></td></tr><tr><td class=3D"dd" align=3D"=
+left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p s=
+tyle=3D"mso-line-height-alt:130.0%;"><a href=3D"https://elinka5c.e.newsweek=
+.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NES7SJAQ8CArOBovGI7A=
+w82DLJU3XNoTP15DnZ-3PnHx8o9hVmBT6qBJLkDh5JT4S4-xRm3EPGCHGW3B3ul9YtF7vy6AQ9Y=
+Ap-5deDXFkLCEAd49_g4sw7lUA7EY2L60tIkxx3aRDNydAwz7icx4-6X6D9E9SoSN9u3LEqurMT=
+Z3qYpPSMG_iVj5gj3HyjlgJrNZ-4b2t99Yv240n6fsh4mw5FO2hvdXm6CJE9vl61NeB5lNlVGLR=
+wBBBWaFscRpDSXww3g_kIRTXEOM9nsfuiJmWgJkTfHCnBg38ieRgb95dWQd15jQwUiRJ38-a4K_=
+QVI/4wr/npasAkarR4ayk_w80x4jPQ/h4/h001.7a04rXM7WfFu8YB4OSlqDM118xeoFB7I_QT3=
+YN_s68k"><b>Vote now</b></a><b>.</b></p></td></tr></tbody></table></td></tr=
+></table></td></tr></table></td><td width=3D"27" style=3D"line-height:1px;f=
+ont-size:1px;width:27px;"> &nbsp; </td></tr></table></td></tr><tr><td heigh=
+t=3D"10.0px" style=3D"line-height:1px;font-size:1px;height:10.0px;"> &nbsp;=
+ </td></tr></table></td></tr><tr><td><table role=3D"none" width=3D"100%" bo=
+rder=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D""><tr><td height=3D=
+"20.0px" style=3D"line-height:1px;font-size:1px;height:20.0px;"> &nbsp; </t=
+d></tr><tr><td bgcolor=3D"#f2ebd8" style=3D"background-color:#f2ebd8;border=
+-bottom-width:0px;border-color:#f72210;border-left-width:10px;border-right-=
+width:0px;border-style:solid;border-top-width:0px;padding:4.0px 0px 4.0px 0=
+px;box-sizing:border-box;"><table role=3D"none" width=3D"100%" border=3D"0"=
+ cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td =
+width=3D"23" style=3D"line-height:1px;font-size:1px;width:23px;"> &nbsp; </=
+td><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td class=3D"dd" align=
+=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:400;padding:0px=
+ 0px;text-align:left;"><h3 style=3D"color:#2A2A2A;font-weight:400;mso-line-=
+height-alt:120.0%;"><span style=3D"font-weight:400;">Reader Mail</span><b> =
+=F0=9F=93=AC </b></h3></td></tr></table></td></tr></table></td></tr><tr><td=
+ height=3D"10.0px" style=3D"line-height:1px;font-size:1px;height:10.0px;"> =
+&nbsp; </td></tr></table></td></tr><tr><td class=3D"dd" align=3D"left" styl=
+e=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:130.0%;"></p></td></tr><tr><td><table role=3D"none" width=
+=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D""><tr><=
+td height=3D"10.0px" style=3D"line-height:1px;font-size:1px;height:10.0px;"=
+> &nbsp; </td></tr><tr><td bgcolor=3D"transparent" style=3D"background-colo=
+r:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:border-box;"><table ro=
+le=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ style=3D"table-layout:fixed;"><tr><td width=3D"27" style=3D"line-height:1p=
+x;font-size:1px;width:27px;"> &nbsp; </td><td><table role=3D"none" width=3D=
+"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layo=
+ut:fixed;"><tr><td width=3D"100%"><table role=3D"none" width=3D"100%" class=
+=3D"mob-w-full" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tr><td wi=
+dth=3D"49%" style=3D"vertical-align:top;" class=3D""><table role=3D"none" w=
+idth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><=
+td align=3D"center" valign=3D"top" style=3D"padding-bottom:10px;padding-lef=
+t:0px;padding-right:0px;padding-top:10px; " class=3D"dd"><table role=3D"non=
+e" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"bb" style=3D"m=
+argin:0 auto 0 auto; width:99.62%;"><tr><td align=3D"center" valign=3D"top"=
+ class=3D"bb" style=3D"width:100%;"><a href=3D"https://elinka5c.e.newsweek.=
+com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NETayThy_F6h8Nxm91AyB=
+bnqiE-4O2UbtTWADID2djH02Kr3-cHGxoGLQJpZZLCc_jLQbSHPn3JfS9YLNlwmy8s5SJi76rcl=
+YD2Zo-aLvOYndvU09tmWnOuqRl8SwHb4V6Rhyo1v82-txYzVCY2fJBi8oylswHKeU7FxKrYezDq=
+WaPVI5kB2qaI3L_DrKlihwpjZd4WifMwghblcmklegdVWUiK3S_aBKDPxKyHe3oJp-Jq-Er7OOS=
+LrDyqQzHG5OuYu9Tqd535Tjnps-lyqR86DI3UMwZmC71ZncCHKRcpPyGgwcNB58h2wlQvpamE-g=
+TJcfDCAkaFMEFcBhTXhtd3HmpQgk3wwQeG1ScdvcBnMJg/4wr/npasAkarR4ayk_w80x4jPQ/h5=
+/h001.oGfsQsFSnCy1hzG-u2l7oHrbEtmZcUOehhXPYFlcaZA" rel=3D"noopener noreferr=
+er nofollow" style=3D"text-decoration:none;" target=3D"_blank"><img src=3D"=
+https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,oner=
+ror=3Dredirect,quality=3D80,width=3D1920,height=3D3840/uploads/asset/file/8=
+8c8bb58-3e99-486b-80c7-679045377c22/image.png?t=3D1797869902" alt=3D"" heig=
+ht=3D"auto" width=3D"247" style=3D"display:block;width:100%;border-radius:2=
+0px;" border=3D"0"/></a></td></tr></table></td></tr></tbody></table></td><t=
+d width=3D"10%" style=3D"vertical-align:top;" class=3D""><table role=3D"non=
+e" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><=
+tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left=
+;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td>=
+</tr></tbody></table></td><td width=3D"49%" style=3D"vertical-align:top;" c=
+lass=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-h=
+eight-alt:130.0%;"><b>In the last edition we asked: </b></p></td></tr><tr><=
+td style=3D"padding:12px 12px 12px 22px;" class=3D"ee"><div style=3D"margin=
+-left:0;" class=3D"edm_outlooklist"><ul style=3D"font-weight:normal;list-st=
+yle-type:disc;margin-bottom:12px !important;margin-top:12px !important;padd=
+ing:0;"><li class=3D"listItem ultext"><p style=3D"text-align:left;"> What&#=
+39;s one change <a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTwvA=
+Wc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NETayThy_F6h8Nxm91AyBbnqiE-4O2UbtTWADID2d=
+jH02Kr3-cHGxoGLQJpZZLCc_jLQbSHPn3JfS9YLNlwmy8s5SJi76rclYD2Zo-aLvOYndvU09tmW=
+nOuqRl8SwHb4V6Rhyo1v82-txYzVCY2fJBi8oylswHKeU7FxKrYezDqWaPVI5kB2qaI3L_DrKli=
+hwpjZd4WifMwghblcmklegdVWUiK3S_aBKDPxKyHe3oJp-Jq-Er7OOSLrDyqQzHG5OuYu9Tqd53=
+5Tjnps-lyqR86DzE-T5cyjaN8aq--l8FB4NnY3amoVUyQsVVC2OSGqiBQYz8mEjta3_iP1EUAE2=
+bWKzTZpl72kO0qZM1fA95LZpA/4wr/npasAkarR4ayk_w80x4jPQ/h6/h001.cvNdgj8znKRF58=
+5UxAkVXELscyOt6EeI6uUsSDDwI-A">U.S. health insurers</a> could make to bette=
+r serve patients? </p></li></ul></div></td></tr></tbody></table></td></tr><=
+/table></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size=
+:0px;line-height:0px;padding:10px 0px 10px;" class=3D"dd"><table class=3D"j=
+" role=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td cl=
+ass=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-bre=
+ak:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><b>Here&#39;s what=
+ some of you had to say </b>(edited for length and clarity): </p></td></tr>=
+<tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:lef=
+t;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><b>Amy s=
+ays, =E2=80=9C</b>Go back to fifty years ago and make all insurance compani=
+es and hospitals non-profit. United Healthcare posts quarterly profits in t=
+he billions. That&#39;s money paid to them by individuals and the companies=
+ they work for that is not being used for providing healthcare. Yet rates k=
+eep skyrocketing, and the insurance companies blame healthcare costs.=E2=80=
+=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt=
+:130.0%;"><b>Richard says, </b>=E2=80=9CThere is no one change. Unhealthy (=
+pun intended) purely economic alliances have reduced American healthcare to=
+ the shambles it is.=C2=A0 Hospital =E2=80=98networks=E2=80=99 are strictly=
+ reimbursement driven; they used to be patient driven, but of course back t=
+hen the doctors=E2=80=99 opinions were respected and physicians were the pr=
+incipal purveyors.=C2=A0 Now of course hospital networks cry poor, even whi=
+le in the midst of exponential growth, matched only by the salaries of its =
+C-level executives. I am angry.=C2=A0 I do not apologize for my cynicism.=
+=C2=A0 I=E2=80=99m old enough to remember when the patient was the center o=
+f the therapeutic universe. =E2=80=98Sic transit gloria mundi.=E2=80=99=E2=
+=80=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0=
+px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-=
+alt:130.0%;"><b>Green says, =E2=80=9C</b>Eliminate health care insurance co=
+mpanies by implementing Medicare for All or some sort of Universal Health C=
+are Plan.=E2=80=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso=
+-line-height-alt:130.0%;"><b>Michael says, =E2=80=9C</b>All US healthcare p=
+roviders should use the same forms for billing and care management.=E2=80=
+=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt=
+:130.0%;"><b>Jo Ellen says, </b>=E2=80=9CStop changing the drug formulary d=
+uring the insurance term. Quite a few times, I have received a letter from =
+my health insurer that one of my=C2=A0 medications suddenly requires a pre-=
+authorization. The target medication is always a low-cost generic that work=
+s well for me. I fail to understand how making that change saves the insura=
+nce company money under the current plan. And there have been times where I=
+ was forced onto a medication that they say is =E2=80=9Cequivalent=E2=80=9D=
+ to my existing medication, but does not work the same way for my body.=E2=
+=80=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0=
+px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-=
+alt:130.0%;"><b>David says,</b> =E2=80=9CIf U.S. health insurers could make=
+ one high-impact change to better serve patients, it would be replacing ret=
+roactive, opaque billing with guaranteed, upfront bundled pricing for shopp=
+able care. Even when a patient uses an insurer&#39;s price-estimator tool b=
+efore scheduling a procedure like an MRI or knee surgery, they often only r=
+eceive a rough estimate. Weeks later, separate bills arrive from the facili=
+ty, the surgeon, the anesthesiologist, or an out-of-network radiologist the=
+y never chose.=E2=80=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" s=
+tyle=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D=
+"mso-line-height-alt:130.0%;"><b>Dr. Katherine says,</b> =E2=80=9CA governm=
+ent oversight agency to insure that insurance companies actually pay for th=
+e healthcare costs that premiums cover.=E2=80=9D </p></td></tr><tr><td clas=
+s=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break=
+:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><b>Sam says,</b> =E2=
+=80=9CToo many times American families are declined legitimate claims, caus=
+ing them to file appeals that use verbiage more suited to attorneys.=E2=80=
+=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt=
+:130.0%;"><b>Nicki says, </b>=E2=80=9CInsurers need to be unshackled from g=
+overnment mandates and the ACA, and allowed to write the policies and cover=
+age that individuals require and want=E2=80=94not one-size-fits-all.=E2=80=
+=9D </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt=
+:130.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"paddin=
+g:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-heig=
+ht-alt:130.0%;"><span style=3D"font-weight:400;"><b>Thank you for writing i=
+n. </b></span></p></td></tr><tr><td align=3D"center" valign=3D"top" style=
+=3D"font-size:0px;line-height:0px;padding:10px 0px 10px;" class=3D"dd"><tab=
+le class=3D"j" role=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p><=
+/td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-=
+align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"=
+><span style=3D"font-weight:400;"><b>We also ran a poll: </b></span></p></t=
+d></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-al=
+ign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> =
+Are you worried about AI advancements in 2027? </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"> =F0=9F=9F=A9=F0=9F=
+=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9=F0=9F=9F=A9 Yes <br>=E2=AC=9C=EF=
+=B8=8F=E2=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=8F=E2=AC=9C=EF=B8=
+=8F=E2=AC=9C=EF=B8=8F No </p></td></tr><tr><td class=3D"dd" align=3D"left" =
+style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:130.0%;"></p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;">=
+<p style=3D"mso-line-height-alt:130.0%;"><span style=3D"font-weight:400;">T=
+he majority of you said</span><span style=3D"font-weight:400;"><b> yes.</b>=
+</span></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0=
+px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-=
+alt:130.0%;"></p></td></tr><tr><td align=3D"center" valign=3D"top" style=3D=
+"font-size:0px;line-height:0px;padding:10px 0px 10px;" class=3D"dd"><table =
+class=3D"j" role=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr>=
+<tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:lef=
+t;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td=
+></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-ali=
+gn:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><s=
+pan style=3D"font-weight:400;"><b>We have a new poll today: </b></span></p>=
+</td></tr><tr><td width=3D"100%"><table role=3D"none" width=3D"100%" class=
+=3D"mob-w-full" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tr><td wi=
+dth=3D"49%" style=3D"vertical-align:top;" class=3D""><table role=3D"none" w=
+idth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><=
+td align=3D"center" valign=3D"top" style=3D"padding-bottom:10px;padding-lef=
+t:0px;padding-right:0px;padding-top:10px; " class=3D"dd"><table role=3D"non=
+e" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"bb" style=3D"m=
+argin:0 auto 0 auto; width:99.62%;"><tr><td align=3D"center" valign=3D"top"=
+ class=3D"bb" style=3D"width:100%;"><a href=3D"https://elinka5c.e.newsweek.=
+com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NETJtTLiB7788UuORLgII=
+xszBbF6_AqCZVMp5jwEn3iGpa1W2uoDDYiT2VtCUt_CZkRCtzSaRvbohElXB4fQUwH0vMUfjfvr=
+0wMjEbbUOCu0oG39lNSZZ8UoMcZr8cFiXHuDqDM2CK9O8bkR1Ae5Gb1Qu0lK_9HfS_qdcAEwg1c=
+V2kXjce0j2nqgV3xNhGFqUSM97kxC8pUMV4_BEaMT8sxqZ3Afn4I9Bd6fLdknvsQdCYe6Xo8KQT=
+KQV0nJV-NHP4GAoh18wFlOOPkP__gf3qTAu2O0LXUwYADcRfgUjb7793MAMppO9_Ed2nkCf3K_S=
+PnrF-SAKF8wf0Y1OJO6c8M1/4wr/npasAkarR4ayk_w80x4jPQ/h7/h001.XGRLQkYzAugHQS_-=
+386HlARjnn91ghqYjJQIuBW_J8c" rel=3D"noopener noreferrer nofollow" style=3D"=
+text-decoration:none;" target=3D"_blank"><img src=3D"https://media.beehiiv.=
+com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=
+=3D80,width=3D1920,height=3D3840/uploads/asset/file/0bb06992-7bf6-4348-97e6=
+-d0a6a06483b9/image.png?t=3D1797870650" alt=3D"" height=3D"auto" width=3D"2=
+47" style=3D"display:block;width:100%;" border=3D"0"/></a></td></tr></table=
+></td></tr></tbody></table></td><td width=3D"10%" style=3D"vertical-align:t=
+op;" class=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso=
+-line-height-alt:130.0%;"></p></td></tr></tbody></table></td><td width=3D"4=
+9%" style=3D"vertical-align:top;" class=3D""><table role=3D"none" width=3D"=
+100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"> A new <a href=3D"htt=
+ps://elinka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkle=
+TMC5NETJtTLiB7788UuORLgIIxszBbF6_AqCZVMp5jwEn3iGpa1W2uoDDYiT2VtCUt_CZkRCtzS=
+aRvbohElXB4fQUwH0vMUfjfvr0wMjEbbUOCu0oG39lNSZZ8UoMcZr8cFiXHuDqDM2CK9O8bkR1A=
+e5Gb1Qu0lK_9HfS_qdcAEwg1cV2kXjce0j2nqgV3xNhGFqUSM97kxC8pUMV4_BEaMT8sxqZ3Afn=
+4I9Bd6fLdknvsQdCYe6Xo8KQTKQV0nJV-NHP4GAoh18wFlOOPkP__gf3qTAzheUAohpKRJ6I1Ky=
+hbbxojQwg275YZSa0Q7AITH4FI-QAuTqsI57eDUyWv6GbU84/4wr/npasAkarR4ayk_w80x4jPQ=
+/h8/h001._qLqOx2QG-Dfu8Fo7Jt5d7_2H1IdhETq8tTK_fLX8n8">bipartisan bill in Co=
+ngress</a> would prohibit health insurers from using artificial intelligenc=
+e to deny coverage when medical judgment is required. The legislation would=
+ require licensed healthcare professionals to make decisions, including app=
+eals. Insurers would also have to disclose AI&#39;s role in reviewing claim=
+s. </p></td></tr></tbody></table></td></tr></table></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr><tr><td=
+ class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-=
+break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr><=
+tr><td class=3D"e" align=3D"left" valign=3D"top" style=3D"padding:0px 0px 8=
+px;"><h3 style=3D"">Should AI be allowed to make health insurance coverage =
+decisions?</h3></td></tr><tr><td class=3D"ee e " style=3D"padding:0px 0px 0=
+px;"><div style=3D"margin-left:0px;" class=3D"edm_outlooklist"><table role=
+=3D"none" border=3D"0" cellspacing=3D"4" cellpadding=3D"0" align=3D"left" s=
+tyle=3D"min-width:300px;"><tr><td style=3D"width:100%;border:1px solid rgba=
+(50, 50, 50, 0.17);padding:6px 12px; border-radius:4px;"><a style=3D"font-s=
+tyle:normal;text-decoration:none;" href=3D"https://elinka5c.e.newsweek.com/=
+ss/c/u001.Kbs81GICSScJValN5qxYwPF9sLUDkgo-KqqW6wngewZ9g1M0ALaA2owGv1NHTufsm=
+6gvQ8deX08OUM4dUwhbaekNkuSFvolFYQF47RHX75cGBjkcyJhl5ZhVrxr1zggv9fZOmB4YKi3B=
+sO3pX_lXSykcFXRXLfiaEVctbQbbDzWfpaLLmSpQHGUyENxzBsVjAfoynRnW_GjDIKuEznxdQXl=
+Tf8NalG4z7M-R_lmIzVGjX3bRQJEP2AwpNjzuBC5wz1jxbB1ETJcisdC_zNwZu9u0VhxsonBCnZ=
+qwsQ-sSp0kF-D8T_XALEIPsPj7lGB5h8TaFyuFiO9stA3eczTPpA6JR4n2ZXN9yLydHXwwVtSXo=
+0moa5c9CUIXkJhEjBOht3qLkA2qKcoq_cK7LkLeG_Wq6eS2MvpzrFIO_jCppnLkvO2YdgX2m7vG=
+XBPHZQTPiZ00bRA4iJl2CH8mtMRln9zOSHx89Onodjhg4yOAVJ1zgyQdevZT-8VPnkVVzaUmUfh=
+3N0K5TLrb3OTgUvHMT4QRgWRRuvUBy03ToONtfTZG_MGqFuJrVpBJEb7KIkZMufdImFj9fI9GbU=
+k379QS8hMzj2dA2P9yostpIAz737crBugmLpiWmyUE83wRQxjqNsULd3lORb6ALyQ5NPU7cNIdn=
+10NL4lsjXHumrzlbl_MGeLdqjsR0-asQyg_Op6OEakEVinLqDurKDXEBlTKucK6qHXYgMscdO0k=
+Ywdap3qg_W9D7qgphSCOkWXLr-y6njFJuIq9EnBmT_CyH1P3tE_m3pgrV92Vv4C2DBiyic3jl3O=
+6-W0GOAXC_smiuSMI4GkW-Hy4S4-tAiqILEZ5I9aJv0aHqYpisJj3He1K0h0RIAQIquugTzV1UD=
+af46-p-SGicqVHtF-ScWmIADxlg2NAkGj8JDC5n-VIKSQ_sHVQk5Mjol-6vvwt_N_X9RL7J0S2z=
+_65FgPV_mdCrohaxPONmpj8dwNSqqImSDUllSjXrRLy09ToGQwFj7K1udCl_JYxW3wi0syAi1UT=
+YaebMfUc4fzoaAH2p94Ev6cGTz7TsGF8AsrRAeoD_feqUZvke7E49_XkuEsZeAnfba6RFg/4wr/=
+npasAkarR4ayk_w80x4jPQ/h9/h001.ZmrQpZsngN4WbMWlU_zTJbeMZ8w12KGZND-bGxTXm0o"=
+><p style=3D"font-size:14px;color:inherit;"> Yes </p></a></td></tr><tr><td =
+style=3D"width:100%;border:1px solid rgba(50, 50, 50, 0.17);padding:6px 12p=
+x; border-radius:4px;"><a style=3D"font-style:normal;text-decoration:none;"=
+ href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.Kbs81GICSScJValN5qxYwPF9=
+sLUDkgo-KqqW6wngewZ9g1M0ALaA2owGv1NHTufsm6gvQ8deX08OUM4dUwhbaekNkuSFvolFYQF=
+47RHX75cGBjkcyJhl5ZhVrxr1zggvP4e6nHAN2Wxb3loS3aUMlPNhyOebRDHaaK8zQorNowMrrS=
+b0-jyFkuVuo-uOqIS4yZbHMCj1-QE99WrBFf5HtLhtZzNqJfGtzcLLtZuiuHHYSlURyYP1T8qzp=
+rnlNkB83ZBw6tVlR0enk8YvcfwMMo0D7vqYNWPhltRJSXMfsE8tv-sGPAcwl8dyymIGe0tHVi4L=
+Aw4XobExu46mHbrFrEiv39532qz_yrMIlkaamW1Dy2_Ff5hR2kSGA80Q7byxaG0TpUCo12w1rBW=
+uVLqQTOS2qMtjuBuHXPwXLKgAcFof-3MwD_gZa-LwkfaL5ehB1DL2MLw_oCz-xBwAZ34qvBenpw=
+TRUO_7GopPZJAX3Ef4pEsDrHB68BHmjKSa3So-6rwGGMoWeidDUWP2wpXddTCFTvGnAeL5WE7xu=
+MjEVv4eRMfXKxRmolwMwNugPoVIz5LU8RXhBLcEKoYQD9OCaRUBNHn-54sZSe8p0ml1zhmXmyC0=
+euDEu5pblBg-t27qfdFuakkyuWXlnucdQp0z9roZZT5ingisgH0OTlg5oMIQNI4Y2_ljsf-hQcD=
+yftnRN0UppIm40xyvCuET_5ObPwCwTfWMUKHht1scsEilWavkEn0KLyhd27lKNIapAM8egGZxE-=
+UMtTi9pMwnJ4rY-OkdilA4PI-GH88zGJA9xGXzjm_T9rL8U6UjIMw3pgQOl21sfD1JgnViWyQcd=
+VHaf5hvcMjBP0mTOjaizD0Zgf-_e03nT4JKR2OhJKWBWq71fHiHLDQGfotZO1grWj9jkAIDYBBv=
+dx665yg21f3gHgnd6Pr2mB4oAi0_wux1zk6TkAyGg8mRMDKQkEg4N6xn8W8rQ302jjzSOUPN8d3=
+qvlRqBt-SXJy89SQn_1JEEcpGrzZuEwYfzr34Gsd_rxogI_mxV3et8tuG5OyKOJ4yQ4AK8XXFqD=
+blMCqC4lR_OLubKYpf10XppWlSMPvHmu3H2w/4wr/npasAkarR4ayk_w80x4jPQ/h10/h001.hQ=
+9qLewFsNgtWUxYt0M5W00DZMLKW_5Ol7Zbhnid_gU"><p style=3D"font-size:14px;color=
+:inherit;"> No </p></a></td></tr></table></div></td></tr><tr><td align=3D"c=
+enter" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:10px 0=
+px 10px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"84%" borde=
+r=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp=
+; </td></tr></table></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"=
+padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-lin=
+e-height-alt:130.0%;"><br></p></td></tr><tr><td class=3D"dd" align=3D"left"=
+ style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:130.0%;"><span style=3D"font-weight:400;"><b>In tod=
+ay&#39;s edition:=C2=A0 </b></span><span style=3D"font-weight:400;">A cinem=
+atic plot twist in Beijing. </span>=F0=9F=8E=A5 </p></td></tr><tr><td align=
+=3D"center" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:1=
+0px 0px 10px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"84%" =
+border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> =
+&nbsp; </td></tr></table></td></tr><tr><td class=3D"dd" align=3D"left" styl=
+e=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:130.0%;"><span style=3D"font-weight:400;"><b>Read this =
+=E2=80=93 and more below.</b></span></p></td></tr><tr><td class=3D"dd" alig=
+n=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr></table></td><td wi=
+dth=3D"27" style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td=
+></tr></table></td></tr><tr><td height=3D"10.0px" style=3D"line-height:1px;=
+font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></td></tr><tr><td><=
+table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" style=3D""><tr><td height=3D"20.0px" style=3D"line-height:1px;font=
+-size:1px;height:20.0px;"> &nbsp; </td></tr><tr><td bgcolor=3D"#f2ebd8" sty=
+le=3D"background-color:#f2ebd8;border-bottom-width:0px;border-color:#f72210=
+;border-left-width:10px;border-right-width:0px;border-style:solid;border-to=
+p-width:0px;padding:4.0px 0px 4.0px 0px;box-sizing:border-box;"><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" s=
+tyle=3D"table-layout:fixed;"><tr><td width=3D"23" style=3D"line-height:1px;=
+font-size:1px;width:23px;"> &nbsp; </td><td><table role=3D"none" width=3D"1=
+00%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout=
+:fixed;"><tr><td class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:=
+#2A2A2A;font-weight:400;padding:0px 0px;text-align:left;"><h3 style=3D"colo=
+r:#2A2A2A;font-weight:400;mso-line-height-alt:120.0%;">Commentary</h3></td>=
+</tr></table></td></tr></table></td></tr><tr><td height=3D"10.0px" style=3D=
+"line-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></=
+td></tr><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0" style=3D""><tr><td bgcolor=3D"transparent" style=
+=3D"background-color:transparent;padding:15.0px 0px 0.0px 0px;box-sizing:bo=
+rder-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"=
+0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"27" sty=
+le=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td><td><table ro=
+le=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ style=3D"table-layout:fixed;"><tr><td class=3D"dd" align=3D"center" valign=
+=3D"top" style=3D"color:#2A2A2A;font-weight:400;padding:0px 0px;text-align:=
+center;"><h3 style=3D"color:#2A2A2A;font-weight:400;mso-line-height-alt:120=
+.0%;">China=E2=80=99s =E2=80=98Dune=E2=80=99 Tantrum Proves It Isn=E2=80=99=
+t Ready To Rule the World</h3></td></tr></table></td><td width=3D"27" style=
+=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td></tr></table></=
+td></tr><tr><td height=3D"10.0px" style=3D"line-height:1px;font-size:1px;he=
+ight:10.0px;"> &nbsp; </td></tr></table></td></tr><tr><td><table role=3D"no=
+ne" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=
+=3D""><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0"><tr><td width=3D"27.0px" style=3D"line-height:1px;=
+font-size:1px;width:27.0px;"> &nbsp; </td><td bgcolor=3D"transparent" style=
+=3D"background-color:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:bor=
+der-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td align=3D"center" =
+valign=3D"top" style=3D"padding-bottom:10px;padding-left:0px;padding-right:=
+0px;padding-top:10px; " class=3D"dd"><table role=3D"none" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" class=3D"bb" style=3D"margin:0 auto 0 auto;=
+"><tr><td align=3D"center" valign=3D"top" class=3D"bb" style=3D"width:506px=
+;"><a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmB=
+TQFKXfEdvgnWVpkleTMC5NET2HBKmMpY0ONOskXDELj5RM-9IaC_4gScn4CruQ9okQNiJ7R0hha=
+ldS78MGyg5pBlCNO0UxqxLMqDZZu9Zo8cM09rCuO1EyTrza0uppHaAkwh63qRQvHC3aKYNxuU8q=
+aTZ6ZPhRdRl6pqnmoOfdjdyKbPBtq6WmJ3IgKHeJVmnC-j6GTfPYdZSzdgQGf_AfFTn4WNebz3o=
+Ynf-yq12LE7fSHTbLzW5JZXKYxXMGFJRXpHsz4_3BClqPd1guENUCO6spZKyRJgOdyON1-RM8sL=
+ZZQaiIxS-qK6z1BDGV1lzAonVzOY9eU5QM5K2ZARJKKCaU4bp931N7wngDqEoTZ8Y/4wr/npasA=
+karR4ayk_w80x4jPQ/h11/h001.Lqxg_7XJHKvHOeDuPCgyNJFhiItlceIsXBId95UA08E" rel=
+=3D"noopener noreferrer nofollow" style=3D"text-decoration:none;" target=3D=
+"_blank"><img src=3D"https://assets.newsweek.com/wp-content/uploads/2026/12=
+/AP26348249347593.jpg" alt=3D"" height=3D"auto" width=3D"506" style=3D"disp=
+lay:block;width:100%;border-radius:20px;" border=3D"0"/></a></td></tr></tab=
+le></td></tr></table></td><td width=3D"27.0px" style=3D"line-height:1px;fon=
+t-size:1px;width:27.0px;"> &nbsp; </td></tr></table></td></tr></table></td>=
+</tr><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" style=3D""><tr><td bgcolor=3D"transparent" style=
+=3D"background-color:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:bor=
+der-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"27" styl=
+e=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td><td><table rol=
+e=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+style=3D"table-layout:fixed;"><tr><td class=3D"dd" align=3D"left" style=3D"=
+padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-lin=
+e-height-alt:130.0%;"> Hollywood has found itself in Beijing=E2=80=99s bad =
+books again, this time over an inspired costume idea that has led China to =
+cancel the premiere of <i>Dune: Part Three</i>. Now it=E2=80=99s holding th=
+e movie=E2=80=99s theatrical release over a barrel too. </p></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;wor=
+d-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> China=E2=80=
+=99s Film Bureau abruptly pulled the Beijing premiere, originally scheduled=
+ for Monday with an appearance by director Denis Villeneuve, after a recent=
+ <i>W</i> magazine <a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJT=
+wvAWc1-wiLgjFpmBTQAnvq3i4lrhxGlC5eNtvhIDo6p8cw8oSzQ_g6JEq0TZpzBggsRnFy8FP0R=
+SkL3iMJT-zlY0hMztrXJ_V8mBLwXEgOFI4E7zQpYv21iPtdCaxGlYexMAD2FRlTTKUqXQ-QO9XZ=
+eaW2ZDEGYk5PKCB7tt5c_FqpWxV5fpWQyPNXPjvYF7sZYzLYsPFHS4N52FRWT3UyEk4sqbnG7mj=
+-ums5sFbMlCj7_JsWc0wcfHoTIZpCSqUd1HOnV_e1a6g_XLfWiQ22yxsyfAqtlA2BmG2jetCDuD=
+CFPRoFZiVCR0QN23LOAMHvIM06myQtRd0lmbnd114w6suoHGoctVmEUVRb0viNEM8AD4YDQz7ja=
+HnicRF/4wr/npasAkarR4ayk_w80x4jPQ/h12/h001.0v5bMk4KHQDX-WbPWkjKpz-fHtQ2meti=
+02M-N2DGoyc">interview</a> with costumer designer Jacqueline West became a =
+hotly debated topic on the Chinese internet. </p></td></tr><tr><td class=3D=
+"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:bre=
+ak-word;"><p style=3D"mso-line-height-alt:130.0%;"> West offended the Chine=
+se screen police when she said the clothes worn by Timoth=C3=A9e Chalamet=
+=E2=80=99s Paul Atreides were inspired by the robes of the Dalai Lama, the =
+exiled spiritual leader of Tibetan Buddhism, who the Chinese government con=
+siders a separatist. </p></td></tr><tr><td class=3D"dd" align=3D"left" styl=
+e=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:130.0%;"> The fallout, which began with the sudden cancel=
+ation of advanced screenings for paying fans over the weekend, was consiste=
+nt with China=E2=80=99s <i>modus operandi</i> of dramatically overreacting =
+to the smallest of perceived slights. From soccer players like Real Madrid =
+star Kylian Mbapp=C3=A9 to video games like <i>GTA VI</i>, none is beyond r=
+eproach. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding=
+:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-heigh=
+t-alt:130.0%;"> A rising China may be coming for America=E2=80=99s position=
+ as the leader of international<b>=C2=A0</b>cultural relevance, but its hys=
+terics are a sign of insecurity, not strength, and will have the opposite e=
+ffect. Each tantrum will only make the Chinese market less investable, whil=
+e its coercion will buy less compliance from those exposed to its reach. </=
+p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;te=
+xt-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0=
+%;"> Villeneuve=E2=80=99s movie is another reminder to the entertainment in=
+dustry that, in China, art and politics don=E2=80=99t mix, and that China=
+=E2=80=99s leaders will need much thicker skin if they want to rule the wor=
+ld. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt=
+:130.0%;"><b>A Recipe for Anger</b></p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;">=
+<p style=3D"mso-line-height-alt:130.0%;"> =E2=80=9CI wanted to give him a s=
+adness and make him almost kind of a Dalai Lama figure=E2=80=94somebody who=
+=E2=80=99s very contemplative and yet carrying the weight of the world on h=
+is shoulders. These robes weigh him down and are symbolic of the burden he=
+=E2=80=99s carrying mentally,=E2=80=9D West <a href=3D"https://elinka5c.e.n=
+ewsweek.com/ss/c/u001.WlIWQisi120LAYI52KyaBAzh7JkXpzOADHQm3Y-5m05_YYU4VOyTp=
+fjXI3SKpeaPn4sUyOAI1KE0YfbAG_GUsnUVn7bHLLUOXoM2CeZdXQGTvDI7uGC_0OtjZYfHJI5D=
+hhYnBwSgZtuWkVkuv0O_ugvrTJ_xZtqG59xXV8NHLzHSNvYxbKxzgIlXFv6lYmqx-LuOo2JfQRx=
+XfNhzn0CmG8HWIyHG_DuKfMZNk40aBrPhL4OudVspzbfATdmlga6vGmxSihtuIl91WCc_tMAXDE=
+vmg36tt2HHlA-OEDFQv9Gf4mW7atlOIFBzKMlnw9YNZh2sr2VaDu3rSvlSuC-PsOp_LA_PeD5Mm=
+_z7AZSY4pE/4wr/npasAkarR4ayk_w80x4jPQ/h13/h001.Ht4TV7b2TP-J_WfE0mpYXo5WRkV0=
+Y9ls0ZtKwaLLAgw">said</a> of Paul=E2=80=99s costume, in a separate intervie=
+w with <i>Variety</i>. </p></td></tr><tr><td class=3D"dd" align=3D"left" st=
+yle=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"=
+mso-line-height-alt:130.0%;"><i>Dune</i> might have got away with it had We=
+st only referenced Tibet=E2=80=99s traditional dress without explicitly men=
+tioning the Dalai Lama, who has opposed China=E2=80=99s occupation of his H=
+imalayan homeland for more than 75 years, since he was 15 years old. </p></=
+td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-a=
+lign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;">=
+ The Dalai Lama, 91, escaped to northern India in 1959 and transferred his =
+political authority to the Tibetan government-in-exile in 2011. China, apar=
+t from trying to erase his memory from public discourse, eagerly awaits his=
+ death so it can install a handpicked successor who will legitimize its rul=
+e in Lhasa. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-he=
+ight-alt:130.0%;"> Beijing=E2=80=99s reaction this week is part of its long=
+-running culture war on global entertainment, which uses the lure of the Ch=
+inese market to compel the world to accept its definition of political corr=
+ectness. That includes Chinese leader Xi Jinping=E2=80=99s view of an other=
+wise culturally diverse society as homogenous and Chinese first. </p></td><=
+/tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align=
+:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> Chi=
+na has long argued that Western brands hoping to profit from Chinese custom=
+ers should follow its rules, written and unspoken. </p></td></tr><tr><td cl=
+ass=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-bre=
+ak:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> =E2=80=9CCasually=
+ using such a highly politicized symbol representing separatist forces to a=
+dorn the =E2=80=98spiritual aura=E2=80=99 of a sci-fi movie character has c=
+rossed the line of art and stepped directly onto China&#39;s political red =
+line,=E2=80=9D the Global Times, a state-run nationalist tabloid, said in a=
+n op-ed on Sunday. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso=
+-line-height-alt:130.0%;"> =E2=80=9CWestern cultural influence is waning, a=
+nd a single-centered cultural narrative can no longer dominate the global m=
+arket. Those who treat ignorance as individuality, offense as art, and cros=
+sing others&#39; red lines as =E2=80=98creative freedom=E2=80=99 will natur=
+ally be taught a lesson by the market,=E2=80=9D the paper said. </p></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> Dune=
+ is on its way to being among the top-grossing movies of the year. And whil=
+e there has been no Chinese equity in Dune producer Legendary Entertainment=
+ since 2024, rumors of an apology by Legendary East, the company=E2=80=99s =
+Chinese arm, speak to a familiar desire to minimize losses. </p></td></tr><=
+tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left=
+;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> China wa=
+s the No. 1 foreign market outside North America for Dune: Part One and seq=
+uel Dune: Part Two. The combined box office of about $88.5 million there me=
+ans Chinese moviegoers were responsible for over 7 percent of tickets sold =
+worldwide. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"paddi=
+ng:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-hei=
+ght-alt:130.0%;"> Beijing may or may not expect an apology from West and ot=
+hers involved in the production, but it will be a test for Hollywood noneth=
+eless after a series of Marvel superhero movies were denied a Chinese relea=
+se in recent years over similar offenses. </p></td></tr><tr><td class=3D"dd=
+" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-=
+word;"><p style=3D"mso-line-height-alt:130.0%;"> =E2=80=9CHollywood has don=
+e all it can to avoid crossing China=E2=80=99s red lines. Yet now, a commen=
+t about drawing clothing inspiration from the Dalai Lama risks getting a mo=
+vie banned. You never know what might set off the [Chinese Communist Party]=
+, so better stop self-censoring altogether,=E2=80=9D Yaqiu Wang, a China re=
+searcher at New York-based Human Rights Watch, said on X. </p></td></tr><tr=
+><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;w=
+ord-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> Chinese au=
+thorities have yet to confirm whether Dune=E2=80=99s wider release on Decem=
+ber 31 will go ahead as planned, but the country=E2=80=99s state media aren=
+=E2=80=99t letting this one go after kicking up a big fuss. </p></td></tr><=
+tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left=
+;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> =E2=80=
+=9CThey should harbor no illusions that such behavior will go without conse=
+quences,=E2=80=9D the Global Times said in a separate editorial. =E2=80=9CI=
+f Dune: Part Three&#39;s production team values the Chinese market and Chin=
+ese moviegoers, turning a deaf ear and pretending nothing happened will not=
+ get them off the hook.=E2=80=9D </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;">=
+<p style=3D"mso-line-height-alt:130.0%;"><b>Confident Superpower?</b></p></=
+td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-a=
+lign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;">=
+ Xi=E2=80=99s diplomatic endeavors this year=E2=80=94including a record fou=
+r summits with President Donald Trump=E2=80=94were enough for the People=E2=
+=80=99s Daily, the Communist Party=E2=80=99s official newspaper, to declare=
+ on Sunday that China was now a major power standing =E2=80=9Cconfidently a=
+t the center of the world stage.=E2=80=9D </p></td></tr><tr><td class=3D"dd=
+" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-=
+word;"><p style=3D"mso-line-height-alt:130.0%;"> But its hypersensitivity t=
+o unfavorable public discourse gives the lie to the claim and might make it=
+ the most fragile modern superpower the world has ever seen. </p></td></tr>=
+<tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:lef=
+t;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> What=E2=
+=80=99s more, the Chinese backlash to West=E2=80=99s anodyne comments prove=
+d that officials overseeing censorship in China didn=E2=80=99t understand t=
+he source material. Had they bothered to study Frank Herbert=E2=80=99s <i>D=
+une</i> novels, they might have noticed his clear warnings against placing =
+blind trust in powerful religious or political figures. </p></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;wor=
+d-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> A smart regi=
+me might have used that message to its advantage, especially one with the C=
+ommunist Party=E2=80=99s allergy to the collective influence of faith=E2=80=
+=94unless, of course, it was more worried about the symbolism of an oppress=
+ed people=E2=80=99s successful uprising against their rulers. </p></td></tr=
+><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:le=
+ft;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> =E2=80=
+=9CBecause in an interview, a costume designer said that she was inspired b=
+y the clothing of the Dalai Lama. That is all it took to shut down hundreds=
+ of screens across China. Is this the sign of a great power=E2=80=94or a fr=
+agile power?=E2=80=9D Theresa Fallon of the Brussels-based Center for Russi=
+a Europe Asia Studies <a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.=
+smDd9EuAXzATpydaykXAz8ZGxClW8pNM6AgcUJzcw7O_i6iOG22VIHHpikRrlh4dapnmi14zM5q=
+DcdsYoD8bKpfjE6LgPmVcRX5lthBPppA6i23SZY-pCZnunOgBPsQ2oG_R1PYDywVhQiWGQF9UZE=
+gJFSlGT6uq_79n7yi2xTqbXQvWYVsJaTLjTa8XqqiCf8EMsBLUyXV7cjqMwe3RYprgFiNoLVAyj=
+VHF-U31zkcA1XohMQRsu6_vTy7JUAqcvrQFN9kUJR7Vg6tynPkPiR-fM8vAboW7eLym4NzZVpIN=
+c-vL6FSqAPi1CE7eu_8euVH9cJyvGspBWtHv2tciFQ/4wr/npasAkarR4ayk_w80x4jPQ/h14/h=
+001.TYlg40jMpk9n9kjP8khZUFe66ghvejKvQeUq_gzeKHs">said</a> on X. </p></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> The =
+Chinese economy is hurting amid a decline in domestic spending, and the lon=
+g arm of government censorship isn=E2=80=99t helping. Chinese fans hoping t=
+o contribute to <i>Dune</i>=E2=80=99s success this holiday season may still=
+ get the chance, but Beijing has already gifted the movie priceless free pr=
+ess. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px=
+ 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:130.0%;"> =E2=80=9CThe more the CCP censors, the louder it gets,=E2=80=9D=
+ <a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.smDd9EuAXzATpydaykXAz=
+7bolDsyR2X2Xlweul6gUH1Ub5HmzeOYBQh1OEVbEBhUjgIJ8uz6_XLl7JMeJ5QPbGPcFO-PzL-t=
+F79icyWgbvV3ATnVN0QGafkAj5SyS4A679k0hOH5YqWFicTRtawMQOoevvrBtGz40kGOD-hntnn=
+ixCH_dDf5TG0txRkWrQTOR1hcv3ZAoA7XJW2pkS8CMnBGhgJQRh5Zh3gscIeWkNm9ILKpsFq937=
+f-enMmL3z9L7zaUQL7_9CknMu5PCBYIETIVAUt0ZmTGCJ2p3TuM0a2kTdXvGgTxtTe6ZDBCw-Q/=
+4wr/npasAkarR4ayk_w80x4jPQ/h15/h001.dB5fFGHR4Iaqe249tR2_BTIeFKk0Gdh6ljYtQOs=
+qGE0">said</a> an X post by Zhou Fengsuo, a former student leader in Beijin=
+g during the Tiananmen Square protests of 1989 who went on to co-found the =
+California-based nonprofit Humanitarian China. </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"> Like many who accide=
+ntally hurt China=E2=80=99s feelings, five-time Oscar-nominated West, who w=
+orked on all three <i>Dune</i> movies, might have been surprised to learn o=
+f her crime. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-h=
+eight-alt:130.0%;"> On Monday, China=E2=80=99s Foreign Ministry spokesperso=
+n couldn=E2=80=99t comment on whether <i>Dune</i> would receive a theatrica=
+l release. It wasn=E2=80=99t the right question for him anyway. </p></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> But =
+that leaves a question for Hollywood: since when did it let any government =
+tell it how to make movies anyway? </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;">=
+<p style=3D"mso-line-height-alt:130.0%;"><span style=3D"font-weight:400;"><=
+i>Do you agree with our take? Send us a note </i></span><a href=3D"mailto:s=
+ubscriber.feedback@newsweek.com?subject=3DSubscriber Feedback" clicktrackin=
+g=3D"off"><span style=3D"font-weight:400;"><i><b>here</b></i></span></a><sp=
+an style=3D"font-weight:400;"><i>.</i></span></p></td></tr></table></td><td=
+ width=3D"27" style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; <=
+/td></tr></table></td></tr><tr><td height=3D"10.0px" style=3D"line-height:1=
+px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></td></tr><tr><t=
+d><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" style=3D""><tr><td height=3D"10.0px" style=3D"line-height:1px;f=
+ont-size:1px;height:10.0px;"> &nbsp; </td></tr><tr><td><table role=3D"none"=
+ width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tr><td wi=
+dth=3D"27.0px" style=3D"line-height:1px;font-size:1px;width:27.0px;"> &nbsp=
+; </td><td bgcolor=3D"transparent" style=3D"background-color:transparent;bo=
+rder-bottom-width:0px;border-color:#e7e0c9;border-left-width:0px;border-rig=
+ht-width:0px;border-style:solid;border-top-width:1px;padding:16.0px 0px 16.=
+0px 0px;box-sizing:border-box;"><table role=3D"none" width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><t=
+r><td width=3D"100%"><table role=3D"none" width=3D"100%" class=3D"mob-w-ful=
+l" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tr><td width=3D"24%" s=
+tyle=3D"vertical-align:middle;" class=3D""><table role=3D"none" width=3D"10=
+0%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td align=
+=3D"center" valign=3D"top" style=3D"padding-bottom:10px;padding-left:0px;pa=
+dding-right:0px;padding-top:10px; " class=3D"dd"><table role=3D"none" borde=
+r=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"bb" style=3D"margin:0 =
+auto 0 auto; width:99.64%;"><tr><td align=3D"center" valign=3D"top" class=
+=3D"bb" style=3D"width:100%;"><img src=3D"https://assets.newsweek.com/wp-co=
+ntent/uploads/2026/02/John-Feng-headshot.png" alt=3D"" height=3D"auto" widt=
+h=3D"121" style=3D"display:block;width:100%;border-radius:0px 0px 0px 0px;b=
+order-style:solid;border-width:0px 0px 0px 0px;box-sizing:border-box;border=
+-color:#E5E7EB;" border=3D"0"/></td></tr></table></td></tr></tbody></table>=
+</td><td width=3D"10%" style=3D"vertical-align:top;" class=3D""><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><=
+tbody><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-ali=
+gn:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></=
+p></td></tr></tbody></table></td><td width=3D"71%" style=3D"vertical-align:=
+middle;" class=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" st=
+yle=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"=
+mso-line-height-alt:130.0%;"><b>John Feng</b> is <i>Newsweek</i>&#39;s Chin=
+a Editor based in Taichung, Taiwan. </p></td></tr></tbody></table></td></tr=
+></table></td></tr></table></td><td width=3D"27.0px" style=3D"line-height:1=
+px;font-size:1px;width:27.0px;"> &nbsp; </td></tr></table></td></tr></table=
+></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;tex=
+t-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%=
+;"></p></td></tr><tr><td><table role=3D"none" width=3D"100%" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" style=3D""><tr><td height=3D"20.0px" sty=
+le=3D"line-height:1px;font-size:1px;height:20.0px;"> &nbsp; </td></tr><tr><=
+td bgcolor=3D"#f2ebd8" style=3D"background-color:#f2ebd8;border-bottom-widt=
+h:0px;border-color:#f72210;border-left-width:10px;border-right-width:0px;bo=
+rder-style:solid;border-top-width:0px;padding:4.0px 0px 4.0px 0px;box-sizin=
+g:border-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"23"=
+ style=3D"line-height:1px;font-size:1px;width:23px;"> &nbsp; </td><td><tabl=
+e role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" style=3D"table-layout:fixed;"><tr><td class=3D"dd" align=3D"left" va=
+lign=3D"top" style=3D"color:#2A2A2A;font-weight:400;padding:0px 0px;text-al=
+ign:left;"><h3 style=3D"color:#2A2A2A;font-weight:400;mso-line-height-alt:1=
+20.0%;">The Best of <i>Newsweek</i></h3></td></tr></table></td></tr></table=
+></td></tr><tr><td height=3D"10.0px" style=3D"line-height:1px;font-size:1px=
+;height:10.0px;"> &nbsp; </td></tr></table></td></tr><tr><td class=3D"dd" a=
+lign=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-wor=
+d;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr><tr><td><table r=
+ole=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0=
+" style=3D""><tr><td height=3D"10.0px" style=3D"line-height:1px;font-size:1=
+px;height:10.0px;"> &nbsp; </td></tr><tr><td bgcolor=3D"transparent" style=
+=3D"background-color:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:bor=
+der-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"27" styl=
+e=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td><td><table rol=
+e=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+style=3D"table-layout:fixed;"><tr><td width=3D"100%"><table role=3D"none" w=
+idth=3D"100%" class=3D"mob-w-full" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0"><tr><td width=3D"40%" style=3D"vertical-align:top;" class=3D""><ta=
+ble role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0"><tbody><tr><td align=3D"center" valign=3D"top" style=3D"padding-bott=
+om:10px;padding-left:0px;padding-right:0px;padding-top:10px; " class=3D"dd"=
+><table role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" clas=
+s=3D"bb" style=3D"margin:0 auto 0 auto; width:99.8%;"><tr><td align=3D"cent=
+er" valign=3D"top" class=3D"bb" style=3D"width:100%;"><a href=3D"https://el=
+inka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NES=
+E0vTtHvuYceYrypBPLo090R0vaQULtQ6T1RVCF7rFvuSEd5aMh8Kxki9-qKddgH8EJxBDtxL-FR=
+UafY4rQQ6aqelerEKTVGkN4QFxU4HvfPk49FoCUAa9XxX9hcL_HqZNno8bpLywmNtaltZWefSAa=
+n6G-zRNMdyqAt3a5XnETmKsvnbDmOxfFFKFkP4lUQoLqud2qcFV301ZXXAzv1mOeiOhHOdFmKi6=
+sok_R4uoFoieRtIo--HHIAy9TFcKczVRnz-5peors22lP8k7sPYszhmbalNNGWiwGbsPRhT1DDx=
+BgD7VtWK3wj0BLNoeOOr6lbjqipoBkoNVEArRcvxb/4wr/npasAkarR4ayk_w80x4jPQ/h16/h0=
+01.93SDDEjSlOV0cJ1P1cGTrWRi2A4kG4se1xPcYB1bb7s" rel=3D"noopener noreferrer =
+nofollow" style=3D"text-decoration:none;" target=3D"_blank"><img src=3D"htt=
+ps://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2236980033.=
+jpg" alt=3D"" height=3D"auto" width=3D"202" style=3D"display:block;width:10=
+0%;border-radius:20px 20px 20px 20px;border-style:solid;border-width:0px 0p=
+x 0px 0px;box-sizing:border-box;border-color:#E5E7EB;" border=3D"0"/></a></=
+td></tr></table></td></tr></tbody></table></td><td width=3D"10%" style=3D"v=
+ertical-align:top;" class=3D""><table role=3D"none" width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td class=3D"dd" alig=
+n=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:130.0%;"></p></td></tr></tbody></table></t=
+d><td width=3D"57%" style=3D"vertical-align:top;" class=3D""><table role=3D=
+"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbo=
+dy><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><b>Uz=
+bekistan=E2=80=99s Special Envoy: A New Era in U.S. Relations | Opinion</b>=
+</p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;=
+text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130=
+.0%;"> As we head into 2027, the global economy will undoubtedly continue t=
+o undergo tectonic shifts as supply chains realign and demand for critical =
+minerals and energy surges, making our country=E2=80=99s resources even mor=
+e valuable. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-he=
+ight-alt:130.0%;"><a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTw=
+vAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NESE0vTtHvuYceYrypBPLo090R0vaQULtQ6T1RV=
+CF7rFvuSEd5aMh8Kxki9-qKddgH8EJxBDtxL-FRUafY4rQQ6aqelerEKTVGkN4QFxU4HvfPk49F=
+oCUAa9XxX9hcL_HqZNno8bpLywmNtaltZWefSAan6G-zRNMdyqAt3a5XnETmKsvnbDmOxfFFKFk=
+P4lUQoLqud2qcFV301ZXXAzv1mOeiOhHOdFmKi6sok_R4uoFoieRtIo--HHIAy9TFcKczVRnz-5=
+peors22lP8k7sPYsEPEPBX6xv_7Hz_v9aZv4O1mtUBZx1uDSIXJFG9rAwfRr7rl5GlQkQzoKFNE=
+O78x1/4wr/npasAkarR4ayk_w80x4jPQ/h17/h001.sXFQkXGTp9c0xeoGlsMWhRojyHRUf806b=
+hZntpDtz_Y"><b>Read more.</b></a></p></td></tr></tbody></table></td></tr></=
+table></td></tr></table></td><td width=3D"27" style=3D"line-height:1px;font=
+-size:1px;width:27px;"> &nbsp; </td></tr></table></td></tr><tr><td height=
+=3D"10.0px" style=3D"line-height:1px;font-size:1px;height:10.0px;"> &nbsp; =
+</td></tr></table></td></tr><tr><td align=3D"center" valign=3D"top" style=
+=3D"font-size:0px;line-height:0px;padding:10px 0px 10px;" class=3D"dd"><tab=
+le class=3D"j" role=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></=
+tr><tr><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"=
+0" cellpadding=3D"0" style=3D""><tr><td height=3D"10.0px" style=3D"line-hei=
+ght:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr><tr><td bgcolor=3D"=
+transparent" style=3D"background-color:transparent;padding:0.0px 0px 0.0px =
+0px;box-sizing:border-box;"><table role=3D"none" width=3D"100%" border=3D"0=
+" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td=
+ width=3D"27" style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; <=
+/td><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"100%"><tab=
+le role=3D"none" width=3D"100%" class=3D"mob-w-full" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0"><tr><td width=3D"40%" style=3D"vertical-align:to=
+p;" class=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0"><tbody><tr><td align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom:10px;padding-left:0px;padding-right:0px;padding-top:10=
+px; " class=3D"dd"><table role=3D"none" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" class=3D"bb" style=3D"margin:0 auto 0 auto; width:99.8%;"><tr=
+><td align=3D"center" valign=3D"top" class=3D"bb" style=3D"width:100%;"><a =
+href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXf=
+EdvgnWVpkleTMC5NEQvblcOTmEeR6whsGjk0KvRvVY0S1R2I2kl417fxDC9qemDNbYoGF9Crtmt=
+smO3XAVK7W50jzGDEsFsaKesvA_i1wavZrf2iv8F6IQ0nv2X8PccZSw7hfwsiKTX2Hafduid1y8=
+f9KwnADJj93Tg1JV3paGVPgj58eUeOEcRSQfEz9PJ58qPdEymUFfWDdakERkg59EGkDfP3ONPzw=
+2ruFbz7__zAZ9AVihZw5NcJx2Smn6OozUpDRwXl2pcicHG1vxT1_f-lvbnjydlbg2cZ_ns58ztv=
+9XKbrcjCWr0luOLhqRbqj600dwDDlkrsVyIRVb9cdFdLtD4MerpwtcNeZHpg-HRSW1uBSTV_oq0=
+sEhnSQ/4wr/npasAkarR4ayk_w80x4jPQ/h18/h001.XMy9yf0Umwc371oDeEafDoVFpI20Xn8k=
+SbGopzaCJyg" rel=3D"noopener noreferrer nofollow" style=3D"text-decoration:=
+none;" target=3D"_blank"><img src=3D"https://assets.newsweek.com/wp-content=
+/uploads/2026/12/GettyImages-2309083246-90e542.jpg" alt=3D"" height=3D"auto=
+" width=3D"202" style=3D"display:block;width:100%;border-radius:20px 20px 2=
+0px 20px;border-style:solid;border-width:0px 0px 0px 0px;box-sizing:border-=
+box;border-color:#E5E7EB;" border=3D"0"/></a></td></tr></table></td></tr></=
+tbody></table></td><td width=3D"10%" style=3D"vertical-align:top;" class=3D=
+""><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellp=
+adding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" style=3D"padding:0p=
+x 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-a=
+lt:130.0%;"></p></td></tr></tbody></table></td><td width=3D"57%" style=3D"v=
+ertical-align:top;" class=3D""><table role=3D"none" width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td class=3D"dd" alig=
+n=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:130.0%;"><b>Israel Is Offering the US an O=
+live Branch. Congress Should Take It | Opinion</b></p></td></tr><tr><td cla=
+ss=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-brea=
+k:break-word;"><p style=3D"mso-line-height-alt:130.0%;"> Israel&#39;s new f=
+oreign minister, Yair Lapid, sent the world a message last week. I hope my =
+former colleagues in Congress were listening. </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"><a href=3D"https://el=
+inka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NEQ=
+vblcOTmEeR6whsGjk0KvRvVY0S1R2I2kl417fxDC9qemDNbYoGF9CrtmtsmO3XAVK7W50jzGDEs=
+FsaKesvA_i1wavZrf2iv8F6IQ0nv2X8PccZSw7hfwsiKTX2Hafduid1y8f9KwnADJj93Tg1JV3p=
+aGVPgj58eUeOEcRSQfEz9PJ58qPdEymUFfWDdakERkg59EGkDfP3ONPzw2ruFbz7__zAZ9AVihZ=
+w5NcJx2Smn6OozUpDRwXl2pcicHG1vxT1_f-lvbnjydlbg2cZ_nsFtqf1Pwk9UP18EVCqGWf1ET=
+_XFTSFPWtRftHJqa7D5brACpEVK4MrZcdWnymol7ggC0U879tFx2AXI_T1x4UXQ/4wr/npasAka=
+rR4ayk_w80x4jPQ/h19/h001.aEhXVMZYVjhHO-LYGqYX-CbkmPnZ-VIX6fvJ9XNl8qs"><b>Re=
+ad more.</b></a></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"=
+padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-lin=
+e-height-alt:130.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left" sty=
+le=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"m=
+so-line-height-alt:130.0%;"><b>Also=C2=BB </b><a href=3D"https://elinka5c.e=
+.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NEQJRAb_9m6=
+ENk_TJ6FsQFsiMn215uW0jSF8EbI-DIk4k0eZWtucricaUN6b4pfq3fdas6U6OwohG-Y4EuPbGI=
+42hwTDCqNMyOeTSzflyEM9cpMbEbyy05i0EbNH_kEyElwTaPCwo8HwRRUg2bCTuYoyjn7XfdDmT=
+y6PhFwoXrMCe-G6ij_A6ROSXbFp8CdYVjQlQl_D9bPUOMZt_JMNuhUwqXfPpjZYAxKEn-aS2Qcc=
+XI_b5We1DYTqaR5f2F9PZR1GJaQ3WUc57BKmU3Dy13yBHzJCKbUwdRL9-IFZc3cVcFHbAIY9EEO=
+ncMqWyDomuo29X7E7R8h5WG3SXNNTvgNP/4wr/npasAkarR4ayk_w80x4jPQ/h20/h001.O0QZj=
+KYhwyyTPGnLba1czHOxPmKIbHmR1IClEQdhTH8">American Muslim Politics Needs a Fu=
+ture Beyond Gaza</a></p></td></tr></tbody></table></td></tr></table></td></=
+tr></table></td><td width=3D"27" style=3D"line-height:1px;font-size:1px;wid=
+th:27px;"> &nbsp; </td></tr></table></td></tr><tr><td height=3D"10.0px" sty=
+le=3D"line-height:1px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></tab=
+le></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px=
+;line-height:0px;padding:10px 0px 10px;" class=3D"dd"><table class=3D"j" ro=
+le=3D"none" width=3D"84%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+align=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td><table=
+ role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" style=3D""><tr><td height=3D"10.0px" style=3D"line-height:1px;font-size=
+:1px;height:10.0px;"> &nbsp; </td></tr><tr><td bgcolor=3D"transparent" styl=
+e=3D"background-color:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:bo=
+rder-box;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"=
+0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td width=3D"27" sty=
+le=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td><td><table ro=
+le=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ style=3D"table-layout:fixed;"><tr><td width=3D"100%"><table role=3D"none" =
+width=3D"100%" class=3D"mob-w-full" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0"><tr><td width=3D"40%" style=3D"vertical-align:top;" class=3D""><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0"><tbody><tr><td align=3D"center" valign=3D"top" style=3D"padding-bot=
+tom:10px;padding-left:0px;padding-right:0px;padding-top:10px; " class=3D"dd=
+"><table role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" cla=
+ss=3D"bb" style=3D"margin:0 auto 0 auto; width:99.8%;"><tr><td align=3D"cen=
+ter" valign=3D"top" class=3D"bb" style=3D"width:100%;"><a href=3D"https://e=
+linka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NE=
+RsHISLfNUzdsht0YqQHOzrXZsDXNklOMwdnUgLU1ZlYzTczqPcX74ckI6UXHwk20aj9XmQXaEN3=
+Q87E2lANIFEVDJPvvB4amHz0gSgiaQi-2iDCEw48eBEBuobvrZtsh9yks88PcgRhRD7Fd2YZdWo=
+GArnTV9fynwb2oLAoMR_TthyTk30boFF-rllaibw1JSVfXlvEFYXAOUhobbePtv0gJWf_u1hrpi=
+KBQDV9CETZKeew_jcqE3NcUa2UFvipEIgq2U50UcZYFjIH4FGmjv4NvGiqptcumMp2VJmZ9NKKf=
+n6aSp58HbYBNrqAFq-mnFD7jfBRut_58VxzfT3vUqj/4wr/npasAkarR4ayk_w80x4jPQ/h21/h=
+001.zHkDmtwNxJ3Jex0qEi7OAewmMypvpPV5CLm3-1Pv4Gw" rel=3D"noopener noreferrer=
+ nofollow" style=3D"text-decoration:none;" target=3D"_blank"><img src=3D"ht=
+tps://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerro=
+r=3Dredirect,quality=3D80,width=3D1920,height=3D3840/uploads/asset/file/024=
+e8c32-6c50-4fbb-97b2-20cfe250b14d/image.png?t=3D1797878236" alt=3D"" height=
+=3D"auto" width=3D"202" style=3D"display:block;width:100%;border-radius:20p=
+x;" border=3D"0"/></a></td></tr></table></td></tr></tbody></table></td><td =
+width=3D"10%" style=3D"vertical-align:top;" class=3D""><table role=3D"none"=
+ width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr=
+><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;w=
+ord-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"></p></td></=
+tr></tbody></table></td><td width=3D"57%" style=3D"vertical-align:top;" cla=
+ss=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" style=3D"paddi=
+ng:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-hei=
+ght-alt:130.0%;"><b>Putin=E2=80=99s Russia Plans To Make Ukraine=E2=80=99s =
+Success a State Secret</b></p></td></tr><tr><td class=3D"dd" align=3D"left"=
+ style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:130.0%;"> At his annual end-of-year Q&A this month,=
+ Vladimir Putin invited his countrymen to judge his success by the amount o=
+f Ukrainian territory his forces had captured. </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-align:left;word-break:=
+break-word;"><p style=3D"mso-line-height-alt:130.0%;"><a href=3D"https://el=
+inka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NER=
+sHISLfNUzdsht0YqQHOzrXZsDXNklOMwdnUgLU1ZlYzTczqPcX74ckI6UXHwk20aj9XmQXaEN3Q=
+87E2lANIFEVDJPvvB4amHz0gSgiaQi-2iDCEw48eBEBuobvrZtsh9yks88PcgRhRD7Fd2YZdWoG=
+ArnTV9fynwb2oLAoMR_TthyTk30boFF-rllaibw1JSVfXlvEFYXAOUhobbePtv0gJWf_u1hrpiK=
+BQDV9CETZKeew_jcqE3NcUa2UFvipEJMcr-hHLOHUPNOr-le2Jc2XRsthC36e_e6RiYxeKpMkEZ=
+Ax9qBZZENstRAbWaLEAy8okhU-4eBsihJmxc5y_e1/4wr/npasAkarR4ayk_w80x4jPQ/h22/h0=
+01.wYjPCJlvgRTcnyxU9ruFFQnXBwlrX66dnchECN_4MNQ"><b>Read more</b></a><b>.</b=
+></p></td></tr></tbody></table></td></tr></table></td></tr></table></td><td=
+ width=3D"27" style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; <=
+/td></tr></table></td></tr><tr><td height=3D"10.0px" style=3D"line-height:1=
+px;font-size:1px;height:10.0px;"> &nbsp; </td></tr></table></td></tr><tr><t=
+d align=3D"center" valign=3D"top" style=3D"font-size:0px;line-height:0px;pa=
+dding:10px 0px 10px;" class=3D"dd"><table class=3D"j" role=3D"none" width=
+=3D"84%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">=
+<tr><td> &nbsp; </td></tr></table></td></tr><tr><td><table role=3D"none" wi=
+dth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D""><t=
+r><td height=3D"10.0px" style=3D"line-height:1px;font-size:1px;height:10.0p=
+x;"> &nbsp; </td></tr><tr><td bgcolor=3D"transparent" style=3D"background-c=
+olor:transparent;padding:0.0px 0px 0.0px 0px;box-sizing:border-box;"><table=
+ role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" style=3D"table-layout:fixed;"><tr><td width=3D"27" style=3D"line-height=
+:1px;font-size:1px;width:27px;"> &nbsp; </td><td><table role=3D"none" width=
+=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"table-l=
+ayout:fixed;"><tr><td width=3D"100%"><table role=3D"none" width=3D"100%" cl=
+ass=3D"mob-w-full" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tr><td=
+ width=3D"40%" style=3D"vertical-align:top;" class=3D""><table role=3D"none=
+" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><t=
+r><td align=3D"center" valign=3D"top" style=3D"padding-bottom:10px;padding-=
+left:0px;padding-right:0px;padding-top:10px; " class=3D"dd"><table role=3D"=
+none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"bb" style=
+=3D"margin:0 auto 0 auto; width:99.8%;"><tr><td align=3D"center" valign=3D"=
+top" class=3D"bb" style=3D"width:100%;"><a href=3D"https://elinka5c.e.newsw=
+eek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NESAmIJEd36Z_T9h9=
+Yp45wv3UguAq0KkLZFTczOJ__XJCd1RMrM8kuUfGr2NvwmQ95T1fwYL6821jduwsMuqOqsxhAhq=
+xcrA1TdXDdBmUd6GiwSwUNiKLFz3olvqwMCpoFYN2fMv3K62i5jkGOKm0NTZ059H6r5WyLVdHsK=
+9Q7FZJ1jY_KandZ37EgUgWqmV-qVVSeW0of3nCPbQAmik_vxsD4yymA9CTwrIjdHEl1SEbl6He0=
+U4EjHyTBh9O7nHuO5lh2m1DRvZlvNifDR8rD4miolt0BEf9Ad3YCGG-TJVyw/4wr/npasAkarR4=
+ayk_w80x4jPQ/h23/h001.90Pug30j5CtFEfrmIfXYK4dQnUp4J07HYjkI4T8RpD8" rel=3D"n=
+oopener noreferrer nofollow" style=3D"text-decoration:none;" target=3D"_bla=
+nk"><img src=3D"https://assets.newsweek.com/wp-content/uploads/2026/12/Gett=
+yImages-2286703438-e1797868707686.jpg" alt=3D"" height=3D"auto" width=3D"20=
+2" style=3D"display:block;width:100%;border-radius:20px 20px 20px 20px;bord=
+er-style:solid;border-width:0px 0px 0px 0px;box-sizing:border-box;border-co=
+lor:#E5E7EB;" border=3D"0"/></a></td></tr></table></td></tr></tbody></table=
+></td><td width=3D"10%" style=3D"vertical-align:top;" class=3D""><table rol=
+e=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">=
+<tbody><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-al=
+ign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;"><=
+/p></td></tr></tbody></table></td><td width=3D"57%" style=3D"vertical-align=
+:top;" class=3D""><table role=3D"none" width=3D"100%" border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0"><tbody><tr><td class=3D"dd" align=3D"left" styl=
+e=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:130.0%;"><b>Terrified of AI Ruining Everything? Only the =
+Gym Can Save You</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso=
+-line-height-alt:130.0%;"> In October, I started going to the gym for the f=
+irst time. It was my birthday, and, determined to mark the beginning of a n=
+ew year, I decided to force myself to make a weekly commitment in an attemp=
+t to &quot;glow up.&quot; </p></td></tr><tr><td class=3D"dd" align=3D"left"=
+ style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:130.0%;"><a href=3D"https://elinka5c.e.newsweek.com=
+/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NESAmIJEd36Z_T9h9Yp45wv3=
+UguAq0KkLZFTczOJ__XJCd1RMrM8kuUfGr2NvwmQ95T1fwYL6821jduwsMuqOqsxhAhqxcrA1Td=
+XDdBmUd6GiwSwUNiKLFz3olvqwMCpoFYN2fMv3K62i5jkGOKm0NTZ059H6r5WyLVdHsK9Q7FZJ1=
+jY_KandZ37EgUgWqmV-qVVSeW0of3nCPbQAmik_vxsD4yymA9CTwrIjdHEl1SEbmFdOOYdyRAkj=
+OruBRl0WwtPHwQthrOLsvJ3OjwrjW7uE8Skdf-uVgQ_aVCbiEdDsw/4wr/npasAkarR4ayk_w80=
+x4jPQ/h24/h001.MU6OCNVNafjFF5SXpp9foLKA-flyhoPgh_O_wHsDnxc"><b>Read more.</=
+b></a></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0p=
+x 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-a=
+lt:130.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 0px;text-align:left;word-break:break-word;"><p style=3D"mso-line-he=
+ight-alt:130.0%;"><b>Also=C2=BB </b><a href=3D"https://elinka5c.e.newsweek.=
+com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFKXfEdvgnWVpkleTMC5NEQV-MXZQbVlN8mkoCKgl=
+of2qLFRDPL6bDgmoPoHb5zUEn5uTgta9jsio76dLOozuwHtfAzTuq37CgIo50F4ZvUhFG8WkD14=
+ZhNoIgLOPlWxsaHhNqsvdv-Xn6h5M4Y6l0sLD3RzURWtUNR0MY0lHV5kPFywQufGzJgulYJr71b=
+WwLUbrCnuzNFXTGSe0MGcTTVdh8W2-0rAQZXAzLAl9NJ5OlLDqtVgdWg_v5dzVXMDVtZDF_orZq=
+uzwgafoXbLlgv3dEpQwXAUQRrSJlnAvjbccnttLMOPv2XGb-_CH6EH1w/4wr/npasAkarR4ayk_=
+w80x4jPQ/h25/h001.czy8e70I14fsnlIZqQ5cR__0WwDvqcAKLf25Lq5iSEU">Gen Z Are Bu=
+llying People Out of Eating Disorders=E2=80=94Is It Working?</a></p></td></=
+tr></tbody></table></td></tr></table></td></tr></table></td><td width=3D"27=
+" style=3D"line-height:1px;font-size:1px;width:27px;"> &nbsp; </td></tr></t=
+able></td></tr><tr><td height=3D"10.0px" style=3D"line-height:1px;font-size=
+:1px;height:10.0px;"> &nbsp; </td></tr></table></td></tr><tr><td align=3D"c=
+enter" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:10px 0=
+px 10px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"84%" borde=
+r=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp=
+; </td></tr></table></td></tr><tr><td><table role=3D"none" width=3D"100%" b=
+order=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D""><tr><td bgcolor=
+=3D"#FFFFFF" style=3D"background-color:#FFFFFF;padding:24.0px 0px 24.0px 0p=
+x;box-sizing:border-box;"><table role=3D"none" width=3D"100%" border=3D"0" =
+cellspacing=3D"0" cellpadding=3D"0" style=3D"table-layout:fixed;"><tr><td w=
+idth=3D"48" style=3D"line-height:1px;font-size:1px;width:48px;"> &nbsp; </t=
+d><td><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" style=3D"table-layout:fixed;"><tr><td align=3D"left" valign=
+=3D"top" style=3D"padding-bottom:10px;padding-left:0px;padding-right:0px;pa=
+dding-top:10px; " class=3D"dd"><table role=3D"none" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0" class=3D"bb" style=3D"margin:0 auto 0 0;"><tr><td=
+ align=3D"center" valign=3D"top" class=3D"bb" style=3D"width:194px;"><img s=
+rc=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Daut=
+o,onerror=3Dredirect,quality=3D80,width=3D1920,height=3D3840/uploads/asset/=
+file/1503264e-d1f9-40b4-8393-5b49ffd9e55a/Trust_Project.png?t=3D1762873708"=
+ alt=3D"" height=3D"auto" width=3D"194" style=3D"display:block;width:100%;"=
+ border=3D"0"/></td></tr></table></td></tr><tr><td class=3D"dd" align=3D"le=
+ft" style=3D"padding:0px 0px;text-align:left;word-break:break-word;"><p sty=
+le=3D"mso-line-height-alt:130.0%;"><span style=3D"font-family:Arial,Helveti=
+ca,sans-serif;font-size:0.8rem;">Newsweek is part of the Trust Project, whi=
+ch focuses on honesty, accuracy and fairness in journalism. </span><a href=
+=3D"https://elinka5c.e.newsweek.com/ss/c/u001.Kbs81GICSScJValN5qxYwCC4kf9BC=
+q2Iacux0CKQjvM_9r7hasYdNt_TM9eFyeqn2cGBNVCqDOQm0TA38kexG6hTMnWIP_LrZk8u_Qs9=
+6gntkk5kM1RTzKo1xHXkQnba8axZhJlAM31s9XFvMS6GaP3HmfsEK7aqNd-kMLAkqHLTBdxtrc3=
+jlzvJR-eMBi7BFDfknn13cQkbQI-Ne7R4vSYQzBiZ1l1sirbizAlQmpzwY-7cv39N4cOJfGCcoN=
+W3Bb2Y3yOYTOYH2GendhT3R8bFnZ5nHkI2ybTAeGtfm_4/4wr/npasAkarR4ayk_w80x4jPQ/h2=
+6/h001.nxlY6OUPvo9jnysvBTh6jYeUIpn2rLGXuPlRSXUvPTg"><span style=3D"font-fam=
+ily:Arial,Helvetica,sans-serif;font-size:0.8rem;">Read more about our best =
+practices</span></a><span style=3D"font-family:Arial,Helvetica,sans-serif;f=
+ont-size:0.8rem;">. To get in touch with our newsroom with suggestions on h=
+ow to point out possible errors, please contact us at </span><a href=3D"mai=
+lto:support@newsweek.com" clicktracking=3D"off"><span style=3D"font-family:=
+Arial,Helvetica,sans-serif;font-size:0.8rem;">support@newsweek.com</span></=
+a><span style=3D"font-family:Arial,Helvetica,sans-serif;font-size:0.8rem;">=
+.</span></p></td></tr></table></td><td width=3D"48" style=3D"line-height:1p=
+x;font-size:1px;width:48px;"> &nbsp; </td></tr></table></td></tr></table></=
+td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 0px;text-a=
+lign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:130.0%;">=
+</p></td></tr></table></td></tr></table></td></tr><tr><td align=3D"center" =
+valign=3D"top"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center"><tr><td class=3D"b" align=3D"cent=
+er" valign=3D"top" bgcolor=3D"#E91D0c" style=3D"padding:0px 0px 0px 0px;bor=
+der-style:solid;border-width: 0px 1px 1px 1px;border-color: #E7E0C9;border-=
+bottom-left-radius:0px;border-bottom-right-radius:0px;"><table role=3D"none=
+" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"=
+center"><tr><td style=3D"padding:4px 0px;"><table class=3D"row row-20" alig=
+n=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+"><tbody><tr><td><table class=3D"row-content stack" align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"background-color:#E91D0=
+C;border-radius:0;color:#000;width:100%;margin:0 auto" width=3D"100%"><tbod=
+y><tr><td class=3D"column column-1" width=3D"100%" style=3D"font-weight:400=
+;text-align:left;/*padding-bottom:36px;*/padding-left:36px;padding-right:36=
+px;padding-top:32px;vertical-align:top"><table class=3D"image_block block-1=
+" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tbody><t=
+r><td class=3D"pad" align=3D"center" style=3D"padding-bottom:40px;width:100=
+%;padding-right:0;padding-left:0"><div class=3D"alignment"><div style=3D"ma=
+x-width:170.985px"><img src=3D"https://beehiiv-images-production.s3.amazona=
+ws.com/uploads/asset/file/4d487c09-d537-42a9-ae9d-7499bf668b75/NW_Logotype_=
+1.png?t=3D1762454179" style=3D"display:block;height:auto;border:0;width:100=
+%" width=3D"170.985" alt=3D"" title=3D"" height=3D"auto"></div></div></td><=
+/tr></tbody></table><table class=3D"social_block block-2" width=3D"100%" bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"pad"=
+ style=3D"text-align:center;padding-right:0;padding-left:0"><div class=3D"a=
+lignment"><table class=3D"social-table" width=3D"144px" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" style=3D"display:inline-block"><tbody><tr><td=
+ style=3D"padding:0 2px 0 2px"><a href=3D"https://elinka5c.e.newsweek.com/s=
+s/c/u001.sJTwvAWc1-wiLgjFpmBTQBgGKTwn9OA3LqrDfDOsoPznaHbw2jDraL84Nffh8goiyl=
+8-FV9cK_wuMmF43qbVjbfIrj-16GDFC0pjUE3z8XA2wO_uxrb8nl_7kfXcRfMbgQwkmzUFNi6Gb=
+6a56oCCTl4ObqcXbZ9tZeP4kyo0FIrRiin6V_UuwMTZV3aLPksdjsxgRnngNwP948sUGb-mnqZq=
+TQRx5bVN1cabOPRlBuk0KQ06nYixYkY7mIADd5aAFwt5Rha4zuPfGA5jgD4MRIfTf4XRgJQ6PoG=
+6Ru38KDQ/4wr/npasAkarR4ayk_w80x4jPQ/h27/h001.WvkdaKEeOHRk9URA2r-ZFNQNo8VPjj=
+Xtg8kT6C5EZFM"><img src=3D"https://beehiiv-images-production.s3.amazonaws.c=
+om/uploads/asset/file/b1b75b49-f924-4ad9-852d-65bab349068c/facebook_2x.png?=
+t=3D1762454188" width=3D"32" height=3D"auto" alt=3D"Facebook" title=3D"Face=
+book" style=3D"display:block;height:auto;border:0"></a></td><td style=3D"pa=
+dding:0 2px 0 2px"><a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.smD=
+d9EuAXzATpydaykXAz8hZlEmmUFKCelrbRlRgGKbd-At9Om9bv1o-BxCLbCAJ-V3ARJeUVQusIl=
+IOqO7WIbAyTqS9Je9n0VpREeZrNYdOZRRiRcEEp-U6GLRCY3mEcM3_--m423meA9mizxZAN_KtM=
+VqcakRvekR_tT-7V9DWPpZT2ceIDpzHB7M3RjuZWymGlOdA91ui_aWpmFxahqD6GIlHNEQF0-eR=
+FkKpybz5sqZyWD9evJy1EWliFEk49z2L3RZDqYL-gIEGsDh-g5D9Df4Tt_Q2YMffk3exPcA/4wr=
+/npasAkarR4ayk_w80x4jPQ/h28/h001.hKZnAfcoZEvBHSnhqessdi9san-bSAPd0VrKGvvoPj=
+0"><img src=3D"https://beehiiv-images-production.s3.amazonaws.com/uploads/a=
+sset/file/ca92ab4d-b816-45fc-b78c-82ecc0f0d572/twitter_2x.png?t=3D176245419=
+6" width=3D"32" height=3D"auto" alt=3D"X" title=3D"X" style=3D"display:bloc=
+k;height:auto;border:0"></a></td><td style=3D"padding:0 8px 0 8px"><a href=
+=3D"https://elinka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQFbMgG9rz=
+JXFmb5ItUR1Ekq0dEQOJFxQA-SgDUObZP3sYvxhyYwScJr56wxDRLJiyqCKclgPzK1z_c9GgzVM=
+mx2zANFvWcYkBoZZ3TrkPpnkVq_RiH0BTZZFaZW0q5QolrQhVtXJsWvU3gIMfNOyBGmW8WTyzsP=
+ZEVGqNuq59tjmJEfv6T0dDOt1TN3ijST8j9p3IiCNJUJW6yt_NXEaJ7wKBxyLjuZdLoLZefm8YR=
+G7beUd7h1IYOAfVVi9HKNex1qSjAARXzEj6L1l3MjnmFgYeP7TvfpxTxPkU0r5MrFK/4wr/npas=
+AkarR4ayk_w80x4jPQ/h29/h001._FmvSRRT_uVzkz5uXGN3s3XGy3DZj8oDffmNJtCHi_E"><i=
+mg src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=
+=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/57af804a-8f5e-49=
+5e-aace-ab006e6dcb86/linkedin.png?t=3D1763568084" width=3D"20" height=3D"au=
+to" alt=3D"LinkedIn" title=3D"LinkedIn" style=3D"display:block;height:auto;=
+border:0"></a></td><td style=3D"padding:0 2px 0 2px"><a href=3D"https://eli=
+nka5c.e.newsweek.com/ss/c/u001.sJTwvAWc1-wiLgjFpmBTQAaiYvUiiYDXLnGnF_Ss5O6u=
+NOmxCnptjU2KRqYQHufxNZLonlO92ZPT4a6kzpKtLzMpQ3CIChkLMJNEkmWscscaEuChu_Q3JzK=
+MJmS82Jev3WQfD-PZx37RqJ_dQk2Ov5Ehsq6us9h1TG87MRu_RwiwNsZZO3936LjILavZE_Q1ok=
+52noOfYlvZmNC4x64OuKLQzAgBQnsJy-sdv8J7iRHLBJqAIyAKFZTcvkZbrLOZCmUzQqAqo7BtL=
+0-7u0cAa1wGy57-OVl7ZOV1s-8A_14/4wr/npasAkarR4ayk_w80x4jPQ/h30/h001.y3C2RGd9=
+quh-qtQX0a4AqTn_GqmpU0ZvCE5eYCS2wCc"><img src=3D"https://beehiiv-images-pro=
+duction.s3.amazonaws.com/uploads/asset/file/3b6ced83-1e5a-4f4a-9e23-cb6befb=
+9e631/instagram_2x.png?t=3D1762454213" width=3D"32" height=3D"auto" alt=3D"=
+Instagram" title=3D"Instagram" style=3D"display:block;height:auto;border:0"=
+></a></td></tr></tbody></table></div></td></tr></tbody></table></td></tr></=
+tbody></table></td></tr></tbody></table></td></tr><tr><td class=3D"w" align=
+=3D"center" valign=3D"top" style=3D"padding:15px 15px 0px 15px;"><table rol=
+e=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+align=3D"center"><tr><td align=3D"center" valign=3D"top"><p style=3D"font-f=
+amily:'Georgia','Times New Roman',serif;color:#FFFFFF!important;"> Update y=
+our <a href=3D"https://elinka5c.e.newsweek.com/ss/c/u001.Kbs81GICSScJValN5q=
+xYwPF9sLUDkgo-KqqW6wngewYBAedN6EjaKrb2yqp_EWPNb0Oe4HbOZd-6sOj0DqedELdG6MC2q=
+vZAmhsF8ZQ6ab13WSnA-hdixqbOXJ7lWPoASmzNfAhwgDnbDk8MNScS1drg1XWRxiHDU2McthkN=
+3Piy43OCiWnfyjtAFmnK_nnUvQnpa65t9zu-zbXXgewu1XGzDge6ZTd0ZS9n52HpJtsAhkx5Sjf=
+yKzspIKuqKha6P3gg-mZLiJqAFzpZLt6zDrhNmk0waTYAzA4woNuC3pb4UjDIY3b7Ktuyh-VwQ-=
+Q-gxDM-JAO5Ax33fY2nmzKR_tSXWY1FPbG_6M7iSeTt_br6zuKgHm8uGLfVhWoDoFU2DXzFVEIA=
+b3WUdVfsvpZjMz7EH0RCsitZUJpUnqoBmwkJtQVS_X1YYMIiHNPo9M_UNTJJ6dX2OrHcQKlBs_k=
+TJ_bNdiX01fsq90hlhQt9DVjKEpS-hJeEuj6_12vwRkrMf9RJztLhkZTFJ1oEyeMRm24bkxnftK=
+NEziMXMAG9t79zpQJeBYDtsKkWv-yUzHxP2DKym0kWFe5my5gZmhbdwhHE1BaBscXGPRXgd3nle=
+FMzJ3r9J4DhPsN0d5TFpT4jEodDypvoAXU71GLAuS5FV1Co_1fiN7uXWHP-vSDOGEyMRZCA7d4u=
+vo2VgMGCdzl2My5exyON97fDL673fEwtvP35f9wYfpacF8u9Fhl3RUmoqc-fcrMp6Chjn18lZrT=
+6SK5TC9PdEhLdYr58YY7Jf2kf6PueOzqfx4YtQzn7UKj4YDdIfNFyiF3t8P3JWQsBpwkT-VPlbk=
+EXppzH3E9xtCUBQGDQV-oUDRnlHhlWtqSlXcJP9xGEuoy4-oG4Q-UJp-bAl65jqkpq_QgaV6GYS=
+74fyibmLYH9nrEWIr-CHjvLKUvH8hMtGNvoDUcBDJ2ovKkkFNeNBqkaLzRI7dRDq-mrZnQJJKST=
+-Jq4iX1TlNlhX2rFNEMHMFSBAv2hkcjz9gnwwZN1mT-FDD9SsjobQayxkJSuVPQFzF_ONIF4Ada=
+eKE4Pevs2AFTxCESHGPY/4wr/npasAkarR4ayk_w80x4jPQ/h31/h001.Q-iEnN006Ms5dLtmeb=
+g1fwWTFexWxFfjaJQlE2TPW_g" style=3D"text-decoration:underline;text-decorati=
+on-color:#FFFFFF!important;color:#FFFFFF!important;">email preferences</a> =
+or unsubscribe <a class=3D"link" href=3D"https://elinka5c.e.newsweek.com/ss=
+/c/u001.Kbs81GICSScJValN5qxYwPF9sLUDkgo-KqqW6wngewYBAedN6EjaKrb2yqp_EWPNb0O=
+e4HbOZd-6sOj0DqedELdG6MC2qvZAmhsF8ZQ6ab13WSnA-hdixqbOXJ7lWPoASmzNfAhwgDnbDk=
+8MNScS1drg1XWRxiHDU2McthkN3Piy43OCiWnfyjtAFmnK_nnUvQnpa65t9zu-zbXXgewu1XGzD=
+ge6ZTd0ZS9n52HpJtsAhkx5SjfyKzspIKuqKha6P3gg-mZLiJqAFzpZLt6zDrhNmk0waTYAzA4w=
+oNuC3pb4UjDIY3b7Ktuyh-VwQ-Q-gxDM-JAO5Ax33fY2nmzKR_tSXWY1FPbG_6M7iSeTt_br6zu=
+KgHm8uGLfVhWoDoFU2DXzFVEIAb3WUdVfsvpZjMz7EH0RCsitZUJpUnqoBmwkJtQVS_X1YYMIiH=
+NPo9M_vamBEuOw7g9eodxBeU9d8kq5iRuHLYYUQgt3dCO41TLkkkT-897Zcx_7cv4E6bqmRKfvv=
+h8lTjQKupTrcbdt5ZXM231-l6syItD-fWHrvhx4pgZV_NgQRAFsrnkubg8A3m28gepa5Zkn0172=
+Tqz4kQ0UxIo25v1GkrY_isLAIzv4gniNWwRjAtrCbNUkCUtCuKOB--3rFaJfLLHX1Pt7vrvEjTO=
+UZN57Xq9lSVhNiOcL6kBgDWpTLjGwXfYIPt3zOaRKlYPvyq6jS8HqtUAjy6ZJIEvMdOcMMvFMG7=
+KRs8Dq7U7IvIG04OVX_aY3ESa8KWvxnYch2p8htuuFBBywnoKso63lmijr_6mFneDs0EuC7uxwZ=
+H55BNDNU3HZO3DnptcQGf6YDN29DacqC-VOSU281IGH6PdIFdxAm0XePDbOQuWCRT9OyymX_GAw=
+biqzAg3L02yFJ36YELZUeJWx3pTxpgQDVNEZwdmfWoAelQzQkiVXRhZ3bOfQsOH4paeW_UZQviB=
+CdqckC-WwQQXPzJ4mnz51X0vilyamzsbbpBwSNxkNMBog0n4xs4s0IAtWb5DKOnp0KTCoZHAKzn=
+3ktAjWeXh5AYED06-dIoUyn9zXuaAO96smd3QA0RGAbale/4wr/npasAkarR4ayk_w80x4jPQ/h=
+32/h001.V1xxJhIIyt-BJOiFRHta_pFmBW4kpHUFIcZCdxCcrKE" style=3D"text-decorati=
+on:underline;text-decoration-color:#FFFFFF!important;color:#FFFFFF!importan=
+t;"> here</a></p><p class=3D"copyright" style=3D"font-family:'Georgia','Tim=
+es New Roman',serif;color:#FFFFFF!important;"> &copy; 2026 Newsweek </p><p =
+style=3D"font-family:'Georgia','Times New Roman',serif;color:#FFFFFF!import=
+ant;"> 1 World Trade Center, Floor 72<br>New York, NY 10007, United States =
+</p></td></tr><tr><td align=3D"left" valign=3D"top" height=3D"2" style=3D"h=
+eight:2px;line-height:1px;font-size:1px;mso-line-height-rule:exactly;"><a h=
+ref=3D'https://elinka5c.e.newsweek.com/ss/c/u001.UL7mbIztb0C7qvo7sYUz9CMwVB=
+EYeCRd-jfGLRhXbOZRzXZ4nQPXbSPO9KCTDsgSI5w4SRfo9B0B6ywLVnuLEkhRSKEGTwbV8KNtQ=
+MMWqJw/4wr/npasAkarR4ayk_w80x4jPQ/h33/h001.0xfhCdKEHcg0DsuxtgYwERAwjiaiSxn-=
+0sLpdekHcE8' style=3D"color: #E91D0c !important; cursor: default; font-size=
+: 1px; text-decoration: none;"></a></td></tr><tr><td align=3D"left" valign=
+=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D'https://email.beehii=
+vstatus.com/7f485c754e6872846497f4382bcfacf29c5be3c5/hclick' clicktracking=
+=3D"off" style=3D"color: #E91D0c !important; cursor: default; font-size: 1p=
+x; text-decoration: none;"></a></td></tr></table></td></tr></table></td></t=
+r></table></td></tr></table></td></tr></table></td></tr></table></div></bod=
+y></html>
+--553c3add229f7620f8406bde7b3c6b445f6aa42cdd1e40e697af6adbefe3--

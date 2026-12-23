@@ -41,6 +41,25 @@ class QuoteConfig(BaseModel):
     fallback_file: Path = Path("data/quotes_fr.json")
 
 
+class OutingsConfig(BaseModel):
+    enabled: bool = False
+    categories: list[str] = Field(default_factory=lambda: ["concert", "exhibition", "movie", "theater"])
+    max_items: int = 5
+
+
+class ITunesConfig(BaseModel):
+    enabled: bool = False
+    max_releases: int = 5
+
+
+class SpotifyConfig(BaseModel):
+    enabled: bool = False
+    client_id_env: str = "SPOTIFY_CLIENT_ID"
+    client_secret_env: str = "SPOTIFY_CLIENT_SECRET"
+    playlist_id: str = "5oXFlMFTmq3LvXXQCrpMB6"
+    max_releases: int = 5
+
+
 class ICloudConfig(BaseModel):
     url: str = "https://caldav.icloud.com/"
     username_env: str = "ICLOUD_USERNAME"  # Apple ID
@@ -142,6 +161,9 @@ class Config(BaseModel):
     quote: QuoteConfig = QuoteConfig()
     icloud: ICloudConfig = ICloudConfig()
     mail: MailConfig = MailConfig()
+    outings: OutingsConfig = OutingsConfig()
+    itunes: ITunesConfig = ITunesConfig()
+    spotify: SpotifyConfig = SpotifyConfig()
     privacy: PrivacyConfig = PrivacyConfig()
     llm: LLMConfig = LLMConfig()
     script: ScriptConfig = ScriptConfig()

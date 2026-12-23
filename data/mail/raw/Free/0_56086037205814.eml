@@ -1,0 +1,1182 @@
+Return-Path: msprvs1=20815-DGTfhn2=bounces-151217@email.rickshawstop.com
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Mon, 21 Dec 2026 20:21:16 +0100
+ (CET)
+Received: from mta-70-52-242.sparkpostmail.com (mx25-g26.priv.proxad.net [172.20.243.95])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id 39B297D0A38
+	for <jiceher@free.fr>; Mon, 21 Dec 2026 20:21:15 +0100 (CET)
+Received-SPF: pass (mx25-g26.free.fr: domain of email.rickshawstop.com designates 156.70.52.242 as permitted sender) client-ip=156.70.52.242; envelope-from=msprvs1=20815-DGTfhn2=bounces-151217@email.rickshawstop.com; helo=mta-70-52-242.sparkpostmail.com;
+Received: from mta-70-52-242.sparkpostmail.com ([156.70.52.242])
+	by mx1-g20.free.fr (MXproxy) with ESMTPS for jiceher@free.fr
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 bits=256);
+	Mon, 21 Dec 2026 20:21:16 +0100 (CET)
+X-ProXaD-SC: state=HAM:CommercialEmailGeneric score=17
+X-ProXaD-Cause: dmFkZTE46WuOtNay8lTjvpQjFXfkRN7gHMrp5FVzrfFelmYgvmUSy4Wg21orT7ebpYvgPlZjPEdjjwJ4YzI5LVAnZ0HZKuTJA1C5jiTKNIIyE1bftPpEGnIVrLihDKcTQv7sa8pdCRvUwzLO3AnLM+A6vzjcrj5Ld0lVtX4WmME7/a2PFzOG+ydvMp6eAow7vDrnLWzqZXJlK0xiz306j3LdZE2do/v5PtB4G4UCxobpNaffwKWGkMZVqH7Y+JrDs2VNBwwaUvWfrMhPR5Qd16E5da3jKvhZz2iJgH0tGI0w+tc/f/KYUL9Zb37EPw+qczLR4nvMxWWiasOri8BABkHf0Y17b1FS0OcDQJsBnGGqkifAOKu6jHkBdxSuyuWk9MfMzOIAQ677098qLASgO3DaU0viWgPJjVZ3MnOC976+cyDBcIHDUtDaI2HR6F4xD0Cs8606tvhasAnD/09DmG7+4E2C7Bdr7ba5pk8QCE6CBKBSEnBsvoXSMbKirq0FTHop8znFRskBj8RgToxx9p2ok3LBUkfqeJ5OVuheAxDw8gZ9RN2ydCiRP2pDnZwqSaqyR6z4QllM0bLuvr59c8GDLa/VXnarykbHg04hzefr2FaJ67/GMVuWtzItli+v839bOuGDBbG85NGuRU2l77kPTCSpM4d6bN2FOf4LIraWxPrIkg
+X-ProXaD-Context: 
+X-MSFBL: ni8Obqkhg+6P9aNb1vd9tVZItgDwpsnh/hGbQYZYRZ4=|eyJyIjoiamljZWhlckB
+	mcmVlLmZyIiwic3ViYWNjb3VudF9pZCI6IjAiLCJjdXN0b21lcl9pZCI6IjE1MTI
+	xNyIsInRlbmFudF9pZCI6InNwYyIsIm1lc3NhZ2VfaWQiOiI2YjI5Mjk3YzI5NmI
+	zOGViNmYwOSJ9
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=email.rickshawstop.com; s=scph0521; t=1797880873;
+	i=@email.rickshawstop.com;
+	bh=yfnF+YikZqiG5lykGbZfeOYYn8mq4Sn03cpzqOPd3/g=;
+	h=To:Message-ID:Date:Content-Type:Subject:From:Feedback-ID:
+	 List-Unsubscribe:List-Unsubscribe-Post:From:To:Cc:Subject:
+	 Feedback-Id;
+	b=iEGd/39MPZxAZ1+CJCLpwnDt8r/tB0/uCrsZ3ZQ/L8ePeEGfARZ7p6gfAkcYwomWr
+	 dQbFfaeP2eYM959r4+PCUyuDm7iesGE/dsAp4HKLdR4dtEnU1w+z54XJkZ8qcQfDKM
+	 FbOYL+ZNdO3sJzOstoNaJ10QAkvKZq0fb3JK6ykk=
+Received: from [10.90.13.50] ([10.90.13.50])
+	by i-02625f4db59e77761.mta1vrest.sd.prd.sparkpost (ecelerity 5.3.0.76780 r(msys-ecelerity:tags/5.3.0.60)) with REST
+	id 90/FE-55734-92C792B6; Mon, 21 Dec 2026 19:21:13 +0000
+To: "Julien Richefeu" <jiceher@free.fr>
+Message-ID: <90.FE.55734.92C792B6@i-02625f4db59e77761.mta1vrest.sd.prd.sparkpost>
+Date: Mon, 21 Dec 2026 19:21:10 +0000
+Content-Type: multipart/alternative; boundary="_----ndaa6cRd/XfW94iqXm3KNg===_94/2E-55734-62C792B6"
+MIME-Version: 1.0
+Subject: Rickshaw Stop events + new shows for week of Dec 21, 2026
+From: "Rickshaw Stop" <hey@email.rickshawstop.com>
+List-Id: <hive-127933>
+Reply-To: info@rickshawstop.com
+Feedback-ID: 735411:127933:bulk_email:hiveco
+List-Unsubscribe: <mailto:unsubscribe@unsub.spmta.com?subject=unsubscribe%3AvwwwW4eTHMxdoJuTxZBaPXdxYQ37tCD85PardG_acuY~%7CeyAicmNwdF90byI6ICJqaWNlaGVyQGZyZWUuZnIiLCAibGlzdF9pZCI6ICJoaXZlLTEyNzkzMyIsICJ0ZW5hbnRfaWQiOiAic3BjIiwgImN1c3RvbWVyX2lkIjogIjE1MTIxNyIsICJzdWJhY2NvdW50X2lkIjogIjAiLCAibWVzc2FnZV9pZCI6ICI2YjI5Mjk3YzI5NmIzOGViNmYwOSIgfQ~~>,<https://unsubscribe.spmta.com/u/6Nxv9g-3w-h8LNWb_ONONA~~/AAJOsRA~/WJQzuLoYTqINLxOWY1dqSIaUkadGIfaFg7rhRoXcLrPLnQqm02msJ3BxgLf4h_Ly>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-TUID: ISdEjeWj2gTH
+
+--_----ndaa6cRd/XfW94iqXm3KNg===_94/2E-55734-62C792B6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="UTF-8"
+
+Happy holidays, everyone! This will be our last email of the year. Thanks f=
+or reading these, answering these silly trivia questions, coming to our lit=
+tle club, and supporting independent venues! Hope to see you all in 2027! =
+=0A=0AHere's our last show of the year:=0A=0AThursday, Dec 31=0A=0AKlub Noc=
+turno presents=0A=0ANEW YEAR'S EVE BALL - Rock en espanol, Cumbia, and 80s =
+New Wave=0A=0ADoors 9pm=0A=0ATickets $10.01 early purchase / $14.99 regular=
+ adv / $25 at door=0A=0A21+=0A=0ATix: [http://click.email.rickshawstop.com/=
+f/a/NaugcHIYQOtXNr7qhJAfOg~~/AAJOsRA~/HEsZKw6HcAE-cfMH43ICYawIeiF9VC14D1CNM=
+Hoz2kNwHWgJsjppciQ_rQu23YMptxzbDelrRUfvyBEoH58xcs3ijqmMnisPPTzKu0EGYwan-pxK=
+0_VX5tZ-mkywAD6dtmukWEYG3yoqgqfm_gVG2BI6MnzHGXyoeQPScqwDDo_aSqEmVq1fqtB3YCr=
+K0KgKcfiKm-9pasQIOmAYl1QxLHt5WMUCnyymHMA7dVY43DA~de2e8da664-dc74fdb725dc604=
+2e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.eventim.us/event/new-y=
+ears-eve-ball/713518%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_medi=
+um%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-events-new-s=
+hows-for-week-of-dec-21-2026)=0A=0ALast week's trivia answer:=0A=0AThe famo=
+us DJ who played Rickshaw who has a pickleball court in his backyard is Ste=
+ve Aoki. Or at least the only one we know of is.=0A=0AGet all your tix here=
+: [http://click.email.rickshawstop.com/f/a/2VdiBTKRqVWYpcYttUmSSg~~/AAJOsRA=
+~/hEjnK_LVBLGwrwLNhnMdZDb3ATcubyIBauhZHMctD5z8Vhiu3v3OmTYI0a44ub9Znx7SHgfXX=
+tMxoV-wXybGpdy3H38woc3OTg1kmgVwzxAeaZnN7tPJGQ7G3vIdFGATzZGBjUjIGeE4Pibidq-P=
+skIyLt8mtipsv_cpgcCr1Ko~de2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847f=
+b6e03e4&next=3Dhttps%3A//rickshawstop.com/%3Futm_source%3Dhive%26utm_medium=
+%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-events-new-sho=
+ws-for-week-of-dec-21-2026)=0A=0ARecently announced shows: =0A=0A[ ](http:/=
+/click.email.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA=
+-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYW=
+Mn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0=
+fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/andi-=
+x-kendal-x-tony-price/714903%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26=
+utm_medium%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-even=
+ts-new-shows-for-week-of-dec-21-2026) =0A=0A[ ANDI x KENDAL x TONY PRICE Ri=
+ckshaw Stop Wednesday, January 20, 2027 at 8:00 PM PST ](http://click.email=
+.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXb=
+ni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1Xed=
+CeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=
+=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/andi-x-kendal-x-=
+tony-price/714903%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_medium%=
+3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-events-new-show=
+s-for-week-of-dec-21-2026) =0A=0A[ Tickets ](http://click.email.rickshawsto=
+p.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4m=
+VPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1=
+auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb6=
+e03e4&next=3Dhttps%3A//wl.seetickets.us/event/andi-x-kendal-x-tony-price/71=
+4903%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_medium%3Demail%26utm=
+_campaign%3Dhive_email_id_735411_rickshaw-stop-events-new-shows-for-week-of=
+-dec-21-2026) =0A=0A[ ](http://click.email.rickshawstop.com/f/a/eSoaY0Ti65r=
+FA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5=
+MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1=
+jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A=
+//wl.seetickets.us/event/emo-nite-at-rickshaw-stop-san-francisco-ca/714858%=
+3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_medium%3Demail%26utm_camp=
+aign%3Dhive_email_id_735411_rickshaw-stop-events-new-shows-for-week-of-dec-=
+21-2026) =0A=0A[ EMO NITE at Rickshaw Stop - San Francisco, CA Rickshaw Sto=
+p Saturday, January 23, 2027 at 9:00 PM PST ](http://click.email.rickshawst=
+op.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4=
+mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa=
+1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb=
+6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/emo-nite-at-rickshaw-stop-sa=
+n-francisco-ca/714858%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_med=
+ium%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-events-new-=
+shows-for-week-of-dec-21-2026) =0A=0A[ Tickets ](http://click.email.ricksha=
+wstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtn=
+id4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoC=
+iGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea1984=
+7fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/emo-nite-at-rickshaw-stop=
+-san-francisco-ca/714858%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_=
+medium%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-events-n=
+ew-shows-for-week-of-dec-21-2026) =0A=0A[ ](http://click.email.rickshawstop=
+.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4m=
+VPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1=
+auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb6=
+e03e4&next=3Dhttps%3A//wl.seetickets.us/event/house-of-heavy/713890%3Fafflk=
+y%3DRickshawStop%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3D=
+hive_email_id_735411_rickshaw-stop-events-new-shows-for-week-of-dec-21-2026=
+) =0A=0A[ HOUSE OF HEAVY Rickshaw Stop Saturday, February 6, 2027 at 8:00 P=
+M PST ](http://click.email.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AA=
+JOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqd=
+lnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74=
+fdb725dc6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.=
+us/event/house-of-heavy/713890%3Fafflky%3DRickshawStop%26utm_source%3Dhive%=
+26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-ev=
+ents-new-shows-for-week-of-dec-21-2026) =0A=0A[ Tickets ](http://click.emai=
+l.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXb=
+ni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1Xed=
+CeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=
+=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/house-of-heavy/7=
+13890%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26utm_medium%3Demail%26ut=
+m_campaign%3Dhive_email_id_735411_rickshaw-stop-events-new-shows-for-week-o=
+f-dec-21-2026) =0A=0AFeatured upcoming show: =0A=0A[ ](http://click.email.r=
+ickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni3=
+8xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCea=
+JTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3D=
+ea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/dance-4-u-slayyyter=
+-x-charli-xcx-night/708474%3Fafflky%3DRickshawStop%26utm_source%3Dhive%26ut=
+m_medium%3Demail%26utm_campaign%3Dhive_email_id_735411_rickshaw-stop-events=
+-new-shows-for-week-of-dec-21-2026) =0A=0A[ DANCE=E2=80=A6 4 U: SLAYYYTER X=
+ CHARLI XCX NIGHT Rickshaw Stop Saturday, January 2, 2027 at 9:00 PM PST ](=
+http://click.email.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K=
+0VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV=
+-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc=
+6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event=
+/dance-4-u-slayyyter-x-charli-xcx-night/708474%3Fafflky%3DRickshawStop%26ut=
+m_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_735411_=
+rickshaw-stop-events-new-shows-for-week-of-dec-21-2026) =0A=0A[ Tickets ](h=
+ttp://click.email.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0=
+VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-=
+KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6=
+042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//wl.seetickets.us/event/=
+dance-4-u-slayyyter-x-charli-xcx-night/708474%3Fafflky%3DRickshawStop%26utm=
+_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_735411_r=
+ickshaw-stop-events-new-shows-for-week-of-dec-21-2026) =0A=0A[ Discover Mor=
+e Events ](http://click.email.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~=
+/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamR=
+VqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-d=
+c74fdb725dc6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//www.ricksha=
+wstop.com/calendar/%3Futm_source%3Dhive%26utm_medium%3Demail%26utm_campaign=
+%3Dhive_email_id_735411_rickshaw-stop-events-new-shows-for-week-of-dec-21-2=
+026) =0A=0A[ ](http://click.email.rickshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_=
+xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGK=
+YamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da6=
+64-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A//www.ins=
+tagram.com/rickshawstop/%3Faff%3Dodeccpebemailcampaigns%26utm_medium%3Debca=
+mpaigns%26utm_source%3Deventbrite%26utm_campaign%3D123278%26mipa%3DABIdvVuQ=
+i5YoYjGJ-2QZ4AiC2iM4zfb2fBQ4fdfU1QF64e30HsEOA8tME39fpVSvGdzKriKQ4YgeVS3oSUS=
+-sjP_FCzXVePLeRdfHDztkiKOD6ZO0wK6jrc9NYb0pl3AiZpKCcNw1iaIUKe3LzU7R5pgU-tTxD=
+7McwCpA7TyyjnBD_LMakUY1uA "Instagram") =0A[ ](http://click.email.rickshawst=
+op.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4=
+mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa=
+1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb=
+6e03e4&next=3Dhttps%3A//www.facebook.com/rickshawstop%3Faff%3Dodeccpebemail=
+campaigns%26utm_medium%3Debcampaigns%26utm_source%3Deventbrite%26utm_campai=
+gn%3D123278%26mipa%3DABIdvVuhL8lt5xhKb19tZcNe_GTrUT1yT6y1cwLPe2zWXr7ShCLKL9=
+GMV_mnY1pAlhUM-d8c-dDosmC64SyYkwuaKzNB3HhGZy5cVTXHgxsIiTJ_XPSuumkeFQyk4De2P=
+nPv8yOSXp81kVHeGjIWNsGo0_LqqAMl4gQfmYC5cWkpVME6VzrrRfE "Facebook") =0A=0ARi=
+ckshaw Stop =0Ainfo@rickshawstop.com =0A[Unsubscribe](http://click.email.ri=
+ckshawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38=
+xMQtnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJ=
+TpjoCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3De=
+a19847fb6e03e4&next=3Dhttps://app.hive.co/email/unsubscribe/tour/=3Ftour_id=
+=3D127933&user_id=3D146421207&hash=3D673c84c50667339&utm_source=3Dhive&utm_=
+medium=3Demail&utm_campaign=3Dhive_email_id_735411_rickshaw-stop-events-new=
+-shows-for-week-of-dec-21-2026) | [Privacy Policy](http://click.email.ricks=
+hawstop.com/f/a/eSoaY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQ=
+tnid4mVPL5S9GJaLHAbZq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpj=
+oCiGa1auXp3iYZDuq7odTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19=
+847fb6e03e4&next=3Dhttps%3A//www.seetickets.com/content/privacy-policy-usa%=
+3Futm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_735=
+411_rickshaw-stop-events-new-shows-for-week-of-dec-21-2026) =0A=0AYou are r=
+eceiving this email because you signed up with Rickshaw Stop =0A=0A155 Fell=
+ St, San Francisco, CA 94102, US =0A=0AWant to stop receiving messages from=
+ Rickshaw Stop=3F [Unsubscribe](http://click.email.rickshawstop.com/f/a/eSo=
+aY0Ti65rFA_lesLv_xw~~/AAJOsRA~/K0VwHDA-1v_tI4pVXbni38xMQtnid4mVPL5S9GJaLHAb=
+Zq5CQpb5MKa_7lZGKYamRVqdlnQdFREV-KCQYWMn9Wc0Z1XedCeaJTpjoCiGa1auXp3iYZDuq7o=
+dTw3zba1jde2e8da664-dc74fdb725dc6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3D=
+https://app.hive.co/email/unsubscribe/tour/=3Ftour_id=3D127933&user_id=3D14=
+6421207&hash=3D673c84c50667339&utm_source=3Dhive&utm_medium=3Demail&utm_cam=
+paign=3Dhive_email_id_735411_rickshaw-stop-events-new-shows-for-week-of-dec=
+-21-2026)
+--_----ndaa6cRd/XfW94iqXm3KNg===_94/2E-55734-62C792B6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:=
+schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:offi=
+ce"><head><!--[if gte mso 9]><xml> <o:OfficeDocumentSettings> <o:AllowPNG/>=
+ <o:PixelsPerInch>96</o:PixelsPerInch> </o:OfficeDocumentSettings></xml><![=
+endif]--> <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"> <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial=
+-scale=3D1.0"> <meta name=3D"x-apple-disable-message-reformatting"> <!--[if=
+ !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"><!--=
+<![endif]--> <style type=3D"text/css"> @media only screen and (min-width: 5=
+70px) { .u-row { width: 550px !important; } .u-row .u-col { vertical-align:=
+ top; } .u-row .u-col-100 { width: 550px !important; } } @media only screen=
+ and (max-width: 570px) { .u-row-container { max-width: 100% !important; pa=
+dding-left: 0px !important; padding-right: 0px !important; } .u-row { width=
+: 100% !important; } .u-row .u-col { display: block !important; width: 100%=
+ !important; min-width: 320px !important; max-width: 100% !important; } .u-=
+row .u-col > div { margin: 0 auto; }} body{margin:0;padding:0}table,td,tr{b=
+order-collapse:collapse;vertical-align:top}p{margin:0}.ie-container table,.=
+mso-container table{table-layout:fixed}*{line-height:inherit}a[x-apple-data=
+-detectors=3Dtrue]{color:inherit!important;text-decoration:none!important}t=
+able, td { color: #000000; } #u_body a { color: #42b5bb; text-decoration: u=
+nderline; } @media only screen and (max-width: 570px) { #u_content_image_1 =
+.v-src-width { width: 100% !important; } #u_content_image_1 .v-src-max-wid=
+th { max-width: 100% !important; } } </style> <!--[if !mso]><!--><link href=
+=3D"https://fonts.googleapis.com/css2=3Ffamily=3DLato:wght@300;400;700&amp;=
+display=3Dswap" rel=3D"stylesheet" type=3D"text/css"><link href=3D"https://=
+fonts.googleapis.com/css2=3Ffamily=3DLato:wght@300;400;700&amp;display=3Dsw=
+ap" rel=3D"stylesheet" type=3D"text/css"><!--<![endif]--> <style type=3D"te=
+xt/css"> html, html a, body, body a { -webkit-font-smoothing: antialiased; =
+text-shadow: 1px 1px 1px rgba(0,0,0,0.004); } .u_body { width: 100%; } .u-r=
+ow { display: table; } .u_row { width: 100%; } .u_content_text { width: 100=
+%; } .u_content_image { width: 100%; } .u_content_social { width: 100%; } .=
+u_content_button { width: 100%; } .u_content_divider { width: 100%; } .u_co=
+ntent_social tbody tr td div div { max-width: 100% !important; } @media onl=
+y screen and (max-width: 570px) { img.fullwidth { max-width: 100% !importan=
+t; } .u_content_social tbody tr td div div table { display: inline-block; m=
+argin-right: 7.5px !important; margin-left: 7.5px !important; margin-top: 7=
+.5px !important; margin-bottom: 7.5px !important; float: none; } /* Upcomi=
+ng Events Tool: Vertical layout - collapse columns to single column on mobi=
+le */ .hive-stack-mobile.hive-events-table, .hive-stack-mobile.hive-events-=
+table > tbody, .hive-stack-mobile.hive-events-table > tbody > tr, .hive-sta=
+ck-mobile.hive-events-table > tbody > tr > td { display: block !important; =
+width: 100% !important; } .hive-stack-mobile.hive-events-table > tbody > tr=
+ > td { padding-left: 0 !important; padding-right: 0 !important; } .hive-st=
+ack-mobile.hive-events-table img { width: 100% !important; height: auto !im=
+portant; } /* Upcoming Events Tool: Horizontal layout - collapse to vertica=
+l on mobile */ .hive-stack-mobile .hive-horizontal-layout, .hive-stack-mobi=
+le .hive-horizontal-layout > div { display: block !important; width: 100% !=
+important; } .hive-stack-mobile .hive-horizontal-layout img { width: 100% !=
+important; height: auto !important; margin-bottom: 10px; } /* Cropped image=
+s render as a background-image <div role=3D"img"> (see renderer.js), so the=
+ img selector above doesn't match them. Apply the same gap here. */ .hive-s=
+tack-mobile .hive-horizontal-layout div[role=3D"img"] { margin-bottom: 10px=
+; } .hive-stack-mobile .hive-horizontal-layout td { padding-left: 0 !import=
+ant; padding-right: 0 !important; } .hive-stack-mobile .hive-horizontal-lay=
+out td.hive-button-right-cell { padding-left: 16px !important; } } @media o=
+nly screen and (min-width:480px) { .hive-email-col-1{ width: 100%!important=
+; } .hive-email-col-2{ width: 50%!important; } .hive-email-col-3{ width: 33=
+%!important; } .hive-email-col-4{ width: 25%!important; } .hive-email-col-5=
+{ width: 20%!important; } .hive-email-col-6{ width: 16%!important; } } </st=
+yle> <style type=3D"text/css"> a[href] { color: #42b5bb; text-decoration: u=
+nderline; } </style> <title>Rickshaw Stop events + new shows for week of De=
+c 21, 2026</title></head><body class=3D"clean-body u_body" style=3D"margin:=
+ 0;padding: 0;-webkit-text-size-adjust: 100%;background-color: #ffffff;colo=
+r: #000000">=0D=0A<div style=3D"color:transparent;visibility:hidden;opacity=
+:0;font-size:0px;border:0;max-height:1px;width:1px;margin:0px;padding:0px;b=
+order-width:0px!important;display:none!important;line-height:0px!important;=
+"><img border=3D"0" width=3D"1" height=3D"1" src=3D"http://click.email.rick=
+shawstop.com/q/JrUNlvdd8uDgb9x25IbJVQ~~/AAJOsRA~/5td27eyZOHQic6oDGvgmNWjoM7=
+Wk2RseCH5Y7bk61Kr2HzKJyvCt2XTJ-K6WQQcO" alt=3D""/></div>=0D=0A <!--[if IE]>=
+<div class=3D"ie-container"><![endif]--> <!--[if mso]><div class=3D"mso-con=
+tainer"><![endif]--> <table role=3D"presentation" id=3D"u_body" style=3D"bo=
+rder-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-table-lsp=
+ace: 0pt;mso-table-rspace: 0pt;vertical-align: top;min-width: 320px;Margin:=
+ 0 auto;background-color: #ffffff;width:100%" cellpadding=3D"0" cellspacing=
+=3D"0"> <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-break:=
+ break-word;border-collapse: collapse !important;vertical-align: top"> <!--=
+[if (mso)|(IE)]><table role=3D"presentation" width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"backgro=
+und-color: #ffffff;" bgcolor=3D"#ffffff"><table role=3D"presentation" cellp=
+adding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"550" align=3D"center" =
+style=3D"border-collapse: collapse;"><tr><td style=3D"padding:0;"><![endif]=
+--> <div class=3D"u-row-container" style=3D"padding: 10px;background-color:=
+ transparent;"> <div class=3D"u-row" style=3D"margin: 0 auto;min-width: 320=
+px;max-width: 550px;overflow-wrap: break-word;word-wrap: break-word;word-br=
+eak: break-word;background-color: transparent;"> <div style=3D"border-colla=
+pse: collapse;display: table;width: 100%;height: 100%;background-color: tra=
+nsparent;"> <!--[if (mso)|(IE)]><table role=3D"presentation" width=3D"100%"=
+ cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D"padding:=
+ 10px;background-color: transparent;"><table role=3D"presentation" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%"><tr style=3D"backgr=
+ound-color: transparent;"><![endif]--> <!--[if (mso)|(IE)]><td align=3D"cen=
+ter" width=3D"550" style=3D"width: 550px;border-top: 0px solid transparent;=
+border-left: 0px solid transparent;border-right: 0px solid transparent;bord=
+er-bottom: 0px solid transparent;" valign=3D"top"><table role=3D"presentati=
+on" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td=
+ style=3D"padding: 0px;"><![endif]--><div class=3D"u-col u-col-100" style=
+=3D"max-width: 320px;min-width: 550px;display: table-cell;vertical-align: t=
+op;"> <div style=3D"height: 100%;width: 100% !important;"> <!--[if (!mso)&(=
+!IE)]><!--><div style=3D"box-sizing: border-box; height: 100%; padding: 0px=
+;border-top: 0px solid transparent;border-left: 0px solid transparent;borde=
+r-right: 0px solid transparent;border-bottom: 0px solid transparent;"><!--<=
+![endif]--> <table id=3D"u_content_image_1" style=3D"font-family:'Lato',san=
+s-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;=
+word-break:break-word;padding:20px;font-family:'Lato',sans-serif;" align=3D=
+"left"> <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0"> <tbody><tr> <td style=3D"padding-right: 0px;padd=
+ing-left: 0px;" align=3D"center"> <!--[if mso]><img align=3D"center" border=
+=3D"0" src=3D"https://i.hive-cdn.com/upload/c_limit,w_1100/v1/unlayer_uploa=
+ded_images/Rickshaw_vhluba" alt=3D"Rickshaw Stop events + new shows for wee=
+k of Dec 21, 2026" title=3D"Image" style=3D"outline: none;text-decoration: =
+none;-ms-interpolation-mode: bicubic;clear: both;display: inline-block !imp=
+ortant;border: none;float: none;" width=3D"490" height=3D"224" class=3D"v-s=
+rc-width v-src-max-width"/><![endif]--><!--[if !mso]><!--><a href=3D"#" sty=
+le=3D"cursor: default;"><img align=3D"center" border=3D"0" src=3D"https://i=
+.hive-cdn.com/upload/c_limit,w_1100/v1/unlayer_uploaded_images/Rickshaw_vh=
+luba" alt=3D"Rickshaw Stop events + new shows for week of Dec 21, 2026" tit=
+le=3D"Image" style=3D"outline: none;text-decoration: none;-ms-interpolation=
+-mode: bicubic;clear: both;display: inline-block !important;border: none;he=
+ight: auto;float: none;width: 100%;max-width: 490px; border: none" width=3D=
+"490" class=3D"v-src-width v-src-max-width"></a><!--<![endif]--> </td> </tr=
+></tbody></table> </td> </tr> </tbody></table> <!--[if (!mso)&(!IE)]><!--><=
+/div><!--<![endif]--> </div></div><!--[if (mso)|(IE)]></td></tr></table></t=
+d><![endif]--> <!--[if (mso)|(IE)]></tr></table></td></tr></table><![endif]=
+--> </div> </div></div><div class=3D"u-row-container" style=3D"padding: 10p=
+x 10px 2px;background-color: transparent;"> <div class=3D"u-row" style=3D"m=
+argin: 0 auto;min-width: 320px;max-width: 550px;overflow-wrap: break-word;w=
+ord-wrap: break-word;word-break: break-word;background-color: transparent;"=
+> <div style=3D"border-collapse: collapse;display: table;width: 100%;height=
+: 100%;background-color: transparent;"> <!--[if (mso)|(IE)]><table role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0"><tr><td style=3D"padding: 10px 10px 2px;background-color: transparent;">=
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%"><tr style=3D"background-color: transparent;"><![endif]-->=
+ <!--[if (mso)|(IE)]><td align=3D"center" width=3D"550" style=3D"width: 550=
+px;border-top: 0px solid transparent;border-left: 0px solid transparent;bor=
+der-right: 0px solid transparent;border-bottom: 0px solid transparent;" val=
+ign=3D"top"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0"><tr><td style=3D"padding: 0px;"><![endif]--><=
+div class=3D"u-col u-col-100" style=3D"max-width: 320px;min-width: 550px;di=
+splay: table-cell;vertical-align: top;"> <div style=3D"height: 100%;width: =
+100% !important;"> <!--[if (!mso)&(!IE)]><!--><div style=3D"box-sizing: bor=
+der-box; height: 100%; padding: 0px;border-top: 0px solid transparent;borde=
+r-left: 0px solid transparent;border-right: 0px solid transparent;border-bo=
+ttom: 0px solid transparent;"><!--<![endif]--> <table style=3D"font-family:=
+'Lato',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:bre=
+ak-word;word-break:break-word;padding:10px;font-family:'Lato',sans-serif;" =
+align=3D"left"> <div style=3D"font-size: 14px; line-height: 140%; text-alig=
+n: left; word-wrap: break-word;"> <p style=3D"font-size: 14px; line-height:=
+ 140%;">Happy holidays, everyone! This will be our last email of the year. =
+Thanks for reading these, answering these silly trivia questions, coming to=
+ our little club, and supporting independent venues! Hope to see you all in=
+ 2027!</p><p style=3D"font-size: 14px; line-height: 140%;">&nbsp;</p><p sty=
+le=3D"font-size: 14px; line-height: 140%;"><em><strong>Here's our last show=
+ of the year:</strong></em></p><p style=3D"line-height: 140%;">Thursday, De=
+c 31</p><p style=3D"line-height: 140%;">&nbsp;</p><p style=3D"line-height: =
+140%;">Klub Nocturno presents</p><p style=3D"line-height: 140%;"><strong>&n=
+bsp;</strong></p><p style=3D"line-height: 140%;">NEW YEAR'S EVE BALL - Rock=
+ en espanol, Cumbia, and 80s New Wave</p><p style=3D"line-height: 140%;"><s=
+trong>&nbsp;</strong></p><p style=3D"line-height: 140%;">Doors 9pm</p><p st=
+yle=3D"line-height: 140%;">Tickets $10.01 early purchase / $14.99 regular a=
+dv / $25 at door</p><p style=3D"line-height: 140%;">21+</p><p dir=3D"ltr" s=
+tyle=3D"line-height: 140%;">Tix: <a href=3D"http://click.email.rickshawstop=
+.com/f/a/qkS1OBetI8jULEmVYpcWUg~~/AAJOsRA~/rjBOD2gBinRg2ljuYgwl8qtTt3lOwZb=
+rjruVevb3LBf2JYH0_dR9UOMNiEB2MHSRKD69akcWRjdRkIhFozw8Qq4qMC127rBibamaAh4wwv=
+XTSI-qNNAcszRugiMvxatURdTbWMgUwOfaP8xA0mO9HtfSENDsp6WGv1IqUDD0ApW08XQkOm9G2=
+njgDFnjISmSiIndK7K3eO3qGLtYAvh46qqR8YEQaxXUoY9W_pPs5ID-iZcLzzIGwKYGrtx0B_40=
+wfQilpYK0ETFViJ5ja9iF1cJyMUHKNHKg-fI5m35kkiC0RZhITfzidNAWZpKXFd7T9y8fGQTiWJ=
+eiR_cgy28_2mw7btSChloyYFuhznhGxPDNrS_Iwky-ZQDaX8PkyQ8cle6AWkYrZ8ekDiA04Fun7=
+SE157O07M9KNbwBHaNbq7fRaFIJYD8QwJzWbkFW723KYQD59h8UBRDCLuX7NFGU6z8kxDjiofk2=
+_4hCWTqqHY~">https://wl.eventim.us/event/new-years-eve-ball/713518=3Fafflky=
+=3DRickshawStop</a></p><p style=3D"font-size: 14px; line-height: 140%;">&nb=
+sp;</p><p style=3D"font-size: 14px; line-height: 140%;"><strong>Last week's=
+ trivia answer:</strong></p><p style=3D"font-size: 14px; line-height: 140%;=
+">The famous DJ who played Rickshaw who has a pickleball court in his backy=
+ard is Steve Aoki. Or at least the only one we know of is.</p><p style=3D"f=
+ont-size: 14px; line-height: 140%;">&nbsp;</p><p style=3D"font-size: 14px; =
+line-height: 140%;">Get all your tix here: <a rel=3D"noopener" href=3D"http=
+://click.email.rickshawstop.com/f/a/zJrPK419v-zxUp7HsNnmiA~~/AAJOsRA~/mW_Lk=
+i7_LrvsK4iT1CjNKg2xbpdVrRbmYEkQjnTTlun-QqK6LAwlAd1mkrfQUt0EaW4AZf0QUTXR6H7Z=
+ywjAhdHY1jbzPdYac2aPmHNyruygNnj0WaEfPya9md74dQko0hQUhpbZ0TpYjTn5RQX5KuGYG4R=
+CprgIolrVJBgZa7waGOmSI5_aJvqBOcbfbNKQxGAMmbTX1ZwUD-JoZeC015vEkCzdS8QTlMhgkd=
+54K6BsxUG2A5rNKXydj6bysrTpKDBrUpqCTjZ-VFS1B4HoD_C3ICaw-H82NNTnYlRdiqGJgG6SA=
+aCa0G2h8Vg_AuPmN9eZnaaFVnkWtYkn7f0xTlHOyRRTRmMDS63JqWBL8k32ZvmYxd8HgFiia7RT=
+j2AKUk5sTbyfQCSilRuaFOYT1IWG9wE5V7ewZbW74daNR9s~" target=3D"_blank">https:/=
+/rickshawstop.com/</a></p><p style=3D"font-size: 14px; line-height: 140%;">=
+&nbsp;</p><p style=3D"font-size: 14px; line-height: 140%;">&nbsp;</p> </div=
+> </td> </tr> </tbody></table><table style=3D"font-family:'Lato',sans-serif=
+;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-brea=
+k:break-word;padding:0px 10px 10px;font-family:'Lato',sans-serif;" align=3D=
+"left"> <table role=3D"presentation" aria-label=3D"divider" align=3D"center=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"=
+border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-table-l=
+space: 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-text-size-adjust: =
+100%;-webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"vertical-align: =
+top"> <td style=3D"word-break: break-word;border-collapse: collapse !import=
+ant;vertical-align: top;border-top: 1px solid #BBBBBB;font-size: 0px;line-h=
+eight: 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit=
+-text-size-adjust: 100%"> <!--[if gte mso 15]>&nbsp;<![endif]--> </td> </tr=
+> </tbody> </table> </td> </tr> </tbody></table> <!--[if (!mso)&(!IE)]><!--=
+></div><!--<![endif]--> </div></div><!--[if (mso)|(IE)]></td></tr></table><=
+/td><![endif]--> <!--[if (mso)|(IE)]></tr></table></td></tr></table><![endi=
+f]--> </div> </div></div><div class=3D"u-row-container" style=3D"padding: 0=
+px;background-color: transparent;"> <div class=3D"u-row" style=3D"margin: 0=
+ auto;min-width: 320px;max-width: 550px;overflow-wrap: break-word;word-wrap=
+: break-word;word-break: break-word;background-color: transparent;"> <div s=
+tyle=3D"border-collapse: collapse;display: table;width: 100%;height: 100%;b=
+ackground-color: transparent;"> <!--[if (mso)|(IE)]><table role=3D"presenta=
+tion" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><=
+td style=3D"padding: 0px;background-color: transparent;"><table role=3D"pre=
+sentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%">=
+<tr style=3D"background-color: transparent;"><![endif]--> <!--[if (mso)|(IE=
+)]><td align=3D"center" width=3D"550" style=3D"width: 550px;border-top: 0px=
+ solid transparent;border-left: 0px solid transparent;border-right: 0px sol=
+id transparent;border-bottom: 0px solid transparent;" valign=3D"top"><table=
+ role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" b=
+order=3D"0"><tr><td style=3D"padding: 0px;"><![endif]--><div class=3D"u-col=
+ u-col-100" style=3D"max-width: 320px;min-width: 550px;display: table-cell;=
+vertical-align: top;"> <div style=3D"height: 100%;width: 100% !important;">=
+ <!--[if (!mso)&(!IE)]><!--><div style=3D"box-sizing: border-box; height: 1=
+00%; padding: 0px;border-top: 0px solid transparent;border-left: 0px solid =
+transparent;border-right: 0px solid transparent;border-bottom: 0px solid tr=
+ansparent;"><!--<![endif]--> <table style=3D"font-family:'Lato',sans-serif;=
+" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break=
+:break-word;padding:10px 10px 0px;font-family:'Lato',sans-serif;" align=3D"=
+left"> <div style=3D"font-size: 14px; line-height: 140%; text-align: left; =
+word-wrap: break-word;"> <p style=3D"font-size: 14px; line-height: 140%; te=
+xt-align: center;"><span style=3D"font-size: 18px; line-height: 25.2px; col=
+or: #ff4e00;"><strong><span style=3D"line-height: 25.2px; font-size: 18px;"=
+>Recently announced shows:</span></strong></span></p> </div> </td> </tr> </=
+tbody></table> <!--[if (!mso)&(!IE)]><!--></div><!--<![endif]--> </div></di=
+v><!--[if (mso)|(IE)]></td></tr></table></td><![endif]--> <!--[if (mso)|(IE=
+)]></tr></table></td></tr></table><![endif]--> </div> </div></div><div clas=
+s=3D"u-row-container" style=3D"padding: 0px;background-color: transparent;"=
+> <div class=3D"u-row" style=3D"margin: 0 auto;min-width: 320px;max-width: =
+550px;overflow-wrap: break-word;word-wrap: break-word;word-break: break-wor=
+d;background-color: transparent;"> <div style=3D"border-collapse: collapse;=
+display: table;width: 100%;height: 100%;background-color: transparent;"> <!=
+--[if (mso)|(IE)]><table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D"padding: 0px;backgro=
+und-color: transparent;"><table role=3D"presentation" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" width=3D"100%"><tr style=3D"background-color: t=
+ransparent;"><![endif]--> <!--[if (mso)|(IE)]><td align=3D"center" width=3D=
+"550" style=3D"width: 550px;border-top: 0px solid transparent;border-left: =
+0px solid transparent;border-right: 0px solid transparent;border-bottom: 0p=
+x solid transparent;" valign=3D"top"><table role=3D"presentation" width=3D"=
+100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D"pad=
+ding: 0px;"><![endif]--><div class=3D"u-col u-col-100" style=3D"max-width: =
+320px;min-width: 550px;display: table-cell;vertical-align: top;"> <div styl=
+e=3D"height: 100%;width: 100% !important;"> <!--[if (!mso)&(!IE)]><!--><div=
+ style=3D"box-sizing: border-box; height: 100%; padding: 0px;border-top: 0p=
+x solid transparent;border-left: 0px solid transparent;border-right: 0px so=
+lid transparent;border-bottom: 0px solid transparent;"><!--<![endif]--> <ta=
+ble style=3D"font-family:'Lato',sans-serif;" role=3D"presentation" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td s=
+tyle=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-fa=
+mily:'Lato',sans-serif;" align=3D"left"> <table role=3D"presentation" aria-=
+label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse;table-layout: fi=
+xed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-=
+align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbo=
+dy> <tr style=3D"vertical-align: top"> <td style=3D"word-break: break-word;=
+border-collapse: collapse !important;vertical-align: top;border-top: 1px so=
+lid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-rule: exactly;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <!--[if gte mso =
+15]>&nbsp;<![endif]--> </td> </tr> </tbody> </table> </td> </tr> </tbody></=
+table><table style=3D"font-family:'Lato',sans-serif;" role=3D"presentation"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <=
+tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:10p=
+x;font-family:'Lato',sans-serif;" align=3D"left"> <div class=3D"u-row"> <!-=
+-[if (mso)|(IE)]><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0"><tr><td style=3D"padding: 0px;background-color: transparent;" =
+align=3D"center"><table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" st=
+yle=3D"width:550px;"><tr style=3D"background-color: transparent;"><![endif]=
+--> <!--[if (mso)|(IE)]><td align=3D"center" width=3D"168" style=3D"width: =
+168px;padding: 0px;border-top: 0px solid transparent;border-left: 0px solid=
+ transparent;border-right: 0px solid transparent;border-bottom: 0px solid t=
+ransparent;" valign=3D"top"><![endif]--> <div class=3D"u-col" style=3D"widt=
+h: 33.33%; display: table-cell;"> <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;" align=3D=
+"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" al=
+ign=3D"center"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap=
+: break-word;padding:0px;" align=3D"center"> <table width=3D"100%" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding=
+-right: 0px;padding-left: 0px;" align=3D"center"> <a href=3D"http://click.e=
+mail.rickshawstop.com/f/a/qxuxxqufeuQVhkc-qzAkRw~~/AAJOsRA~/bTbnUe2UVpQjpXB=
+_BGDZ4d8GMKoYOy4-Yp6xcgtz9YlMI7ikSOYsJobSDhfVSE5BbvyO1Ekgfdyi0bJ99SrHE7NFFx=
+FGoZfUIxrbAWzh1k3LAH-WsqBwG0AUOyleCAHR1--CTBDPNKMe8bpAsBDsG5DDpF8aoOMSUEuRn=
+N_niW-9SUxD94cu1-plARsQj968UeygK_A0InBU1WcQX-kjb_wo6bJU5WEeAQaarTFGlUzoRPhc=
+1PJAdEfq1AdbFPvxAn1fFHi4T8v71QLyakilHLUI9oKlrnUZatGWOwKpL92ZpRhwn18R1rg3pXK=
+_NQSDZJKALWeF0gG3-8WikYHvBYtrE8LnSpFnancXQBGNxpu9SlSo0AFqRn4thBdVAOhh7cooz7=
+XDsFFAhYKjpQbBeSaXgrum8jrCIAcvIgaaOGux_WQ-cM7pqRepUNOuYT-ik4ZkPcEyoIgGQFSUU=
+helAwTrfnNQUl-0mAjmJ1mza4G81VIR9YDtETRxSNNQIfpn" style=3D"cursor: pointer;"=
+> <img align=3D"center" border=3D"0" width=3D"168" src=3D"https://i.hive-cd=
+n.com/fetch/s--ABe-hKg3--/c_limit,w_1100/https://prod-images.seetickets.us/=
+eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMGFiMWVmOTctOTk=
+4Mi00NmVkLTlkYmItYTg2NWMxMzlkOTlmIiwiZWRpdHMiOnt9fQ%3D%3D" alt=3D"ANDI x KE=
+NDAL x TONY PRICE" title=3D"ANDI x KENDAL x TONY PRICE" style=3D"outline: n=
+one;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;displ=
+ay: block !important;border: none;height: auto;float: none;width: auto;max-=
+width: 100%;" class=3D"fullwidth"> </a> </td> </tr> </tbody> </table> </td>=
+ </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody>=
+ </table> </div> <!--[if (mso)|(IE)]></td><![endif]--> <!--[if (mso)|(IE)]>=
+<td align=3D"center" width=3D"337" style=3D"width: 337px;padding: 0px;borde=
+r-top: 0px solid transparent;border-left: 0px solid transparent;border-righ=
+t: 0px solid transparent;border-bottom: 0px solid transparent;" valign=3D"t=
+op"><![endif]--> <div class=3D"u-col" style=3D"width: 66.66%; display: tabl=
+e-cell"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-w=
+ord;word-break:break-word;padding:10px;" align=3D"center"> <table width=3D"=
+100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td st=
+yle=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"> <table role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0 0 20p=
+x 0;" align=3D"center"> <div style=3D"line-height: 120%;text-align: center;=
+font-family: inherit;"> <a href=3D"http://click.email.rickshawstop.com/f/a/=
+gOU9G9Mo_r8nlRaNT509zQ~~/AAJOsRA~/BaGZrOR6v_Wr94cRa1cAsmXfi0nNmiY2fB01_U65n=
+U4_LyvD9ElVZA8ALcT0oIN38-Nd58ImDqNuZTwNb41T1urov6Ud2NMUe3RlH6xukqpCzWGP29c0=
+UmHkrGDC3ns0LCv7lMTkmS0XLuMKO86UaUdGmYj43cD_DEOZcOHYaMPlt5JZ9LXYa13oOQRQTFW=
+kv5C_IwDKlmZ3Aw_2W1NQpNGBG57ygeFPJOVi8eoZaZbBUBpdADw607vwZAwFsBe5yjvz6GZr2T=
+TsehuCu86rYxOWIQCnH5YKhZEDdlXjcGFiWfaSV2FdS79DZjBet5ELWAnwdqYYeujS8TbCUmR1v=
+4S9fj0tzyikb6-ny42xKozs_eecVDNntgJJ5b8C8cnA4EPBKOmTKZOk7jTeBZaCWxyMG3JrrRZQ=
+XSdfDbn2syNxiHSSVADKTh8cWhi7Z9w_q7GqJH2C_U0CEN_1HgpO7Lyd1ZIcaUDRaad-HpK4_gE=
+J5TvcZ04qm5n1gn7Qv3nX" style=3D"line-height: 120%;cursor: pointer;text-deco=
+ration: none;"> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;">&=
+nbsp;</p> <p style=3D"margin: 0; font-size: 18px;line-height: 120%;cursor: =
+pointer;text-decoration: none;color: #000;"> <strong>ANDI x KENDAL x TONY P=
+RICE</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;=
+">&nbsp;</p> <p style=3D"margin: 0;line-height: 120%;cursor: pointer;text-d=
+ecoration: none;"> <span style=3D"font-size: 14px; color: #000;"> Rickshaw =
+Stop </span> </p> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;"=
+>&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height: 120%;cursor=
+: pointer;text-decoration: none;color: #000;"> Wednesday, January 20, 2027 =
+at 8:00 PM PST </p> </a> </div> </td> </tr> </tbody> </table> <table role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0;" ali=
+gn=3D"center"> <div style=3D"text-align: center"> <a href=3D"http://click.e=
+mail.rickshawstop.com/f/a/gk-yGEzHIAkPRExZ80PRGg~~/AAJOsRA~/xtmPydXFNUak0X9=
+IcjygOB5SxA5fU5DH7hecg9EHBJAVLJHk8n4cG3xchReFUgpqKRZk4wX2sMrczwo3HbFg2vedNt=
+CoHNZrWDqbxzmx2CfeLYnd7YC4Y1D-ttlJsQqWCUEfo5_dZk82DhCeAbTJQjO3N7IZj1jlxm_gQ=
+T8hicQMCd7qTjLzgWAhADMyytZF63etyqTWfrZkQiPDgrICZ-QG4GgqNS_-bdMjW93hi5BxmEmR=
+m1_Ik4LxzyCFj8M2lPI9X9o-2yd6IhYeYgUIIZOLrA-ruB8ZDWGNow7kOTHcdnZ78KrMZBJDbPT=
+xahvx9bo9G5TgOMS77FBPFyD_rX71JBY6WfL8S91Qtq9-TnukjwFrYjhouJe1F4V5mdgyHALdTq=
+KQcYd_QNOf1tAj16J14WDBF8QYIyIdIhVXFxQvVbQP99k2QJNO7Zt9fx65cGbmWb6_anOUls7j0=
+bc4TOQ5rhuL29v0orovQI0Sj2FXpK-e54OTq8dnQo89cNAA" target=3D"_blank" style=3D=
+"display: inline-block;text-decoration: none;-webkit-text-size-adjust: none=
+;text-align: center;color: #FFF;background-color: #000000;border-radius: 0p=
+x;-webkit-border-radius: 0px;-moz-border-radius: 0px;width: auto;padding: 1=
+0px 18px;font-family: inherit;mso-border-alt: none;border-top-width: 0px;bo=
+rder-top-style: solid;border-top-color: #000;border-left-width: 5px;border-=
+left-style: solid;border-left-color: #000;border-right-width: 5px;border-ri=
+ght-style: solid;border-right-color: #000;border-bottom-width: 0px;border-b=
+ottom-style: solid;border-bottom-color: #000;"> <span style=3D"font-family:=
+ inherit;line-height:120%;"> <span style=3D"font-size: 16px;line-height: 12=
+0%;color: #FFF">Tickets</span> </span> </a> </div> </td> </tr> </tbody> </t=
+able> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </div> <!=
+--[if (mso)|(IE)]></td><![endif]--> <!--[if (mso)|(IE)]></tr></table></td><=
+/tr></table><![endif]--> </div> </td> </tr> </tbody></table><table style=3D=
+"font-family:'Lato',sans-serif;" role=3D"presentation" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"over=
+flow-wrap:break-word;word-break:break-word;padding:10px;font-family:'Lato',=
+sans-serif;" align=3D"left"> <table role=3D"presentation" aria-label=3D"div=
+ider" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wid=
+th=3D"100%" style=3D"border-collapse: collapse;table-layout: fixed;border-s=
+pacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbody> <tr styl=
+e=3D"vertical-align: top"> <td style=3D"word-break: break-word;border-colla=
+pse: collapse !important;vertical-align: top;border-top: 1px solid #BBBBBB;=
+font-size: 0px;line-height: 0px;mso-line-height-rule: exactly;-ms-text-size=
+-adjust: 100%;-webkit-text-size-adjust: 100%"> <!--[if gte mso 15]>&nbsp;<!=
+[endif]--> </td> </tr> </tbody> </table> </td> </tr> </tbody></table><table=
+ style=3D"font-family:'Lato',sans-serif;" role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-famil=
+y:'Lato',sans-serif;" align=3D"left"> <div class=3D"u-row"> <!--[if (mso)|(=
+IE)]><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"=
+><tr><td style=3D"padding: 0px;background-color: transparent;" align=3D"cen=
+ter"><table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width=
+:550px;"><tr style=3D"background-color: transparent;"><![endif]--> <!--[if =
+(mso)|(IE)]><td align=3D"center" width=3D"168" style=3D"width: 168px;paddin=
+g: 0px;border-top: 0px solid transparent;border-left: 0px solid transparent=
+;border-right: 0px solid transparent;border-bottom: 0px solid transparent;"=
+ valign=3D"top"><![endif]--> <div class=3D"u-col" style=3D"width: 33.33%; d=
+isplay: table-cell;"> <table role=3D"presentation" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow=
+-wrap:break-word;word-break:break-word;padding:10px;" align=3D"center"> <ta=
+ble width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody=
+> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"=
+> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;pa=
+dding:0px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;pad=
+ding-left: 0px;" align=3D"center"> <a href=3D"http://click.email.rickshawst=
+op.com/f/a/nsdOn-pxU3OFE3EGzJ8N8w~~/AAJOsRA~/zGiRjSf3NzOu7OU6DwfnFmmeawxcKT=
+YVxV3wfoiqrtlNwKnzJ_DF83qXonN89JOk7UZchJJh5s1MqPYNF1i839NuVuEa1NNZ3L9BfhIGC=
+xpUYj25m7kL0oZffSOiYeFbtOztf8oxZobybJgqAMIcETFC7IugQ6FBTDUskBjMyyWF9kY46hnH=
+YezHV3Qdq-8vf4T5E6gHOQXEju7wZLTi4zVAlpau78AXocco4HmexV4Wny3eK_nOjtl1rqf4CRR=
+XClfesKinhM6tw9_zy5wGZKfQLo9cJx7om42awlfrLOvURTOqOTFpAXOSqaHN3E71IbXSB4kBJQ=
+do2xlLioDhW0tPS_k9EQEHE3MReFhNhIHDUPP6FyPXgVSy2GPP0a_VWnDa9fW9k6w-zspzSMv8n=
+vN0bI_J4uy2muS24LFYA_r1hRWdzlFQUTEBdXDww-qV9xWWJwYk0dY5MoVHfWIYmbEDYsY_zEf3=
+UGRnas_oMs-3Q6Bb_5fS0IHI2xrJAzeJdCNJoOIN9M3T3NjeEu3vsw~~" style=3D"cursor: =
+pointer;"> <img align=3D"center" border=3D"0" width=3D"168" src=3D"https://=
+i.hive-cdn.com/fetch/s--u10gq2Ou--/c_limit,w_1100/https://prod-images.seeti=
+ckets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiYWNiZj=
+MzZGUtNmE1My00YmRlLTg1M2QtMTM2NWM4NGIyZDUwIiwiZWRpdHMiOnt9fQ%3D%3D" alt=3D"=
+EMO NITE at Rickshaw Stop - San Francisco, CA" title=3D"EMO NITE at Ricksha=
+w Stop - San Francisco, CA" style=3D"outline: none;text-decoration: none;-m=
+s-interpolation-mode: bicubic;clear: both;display: block !important;border:=
+ none;height: auto;float: none;width: auto;max-width: 100%;" class=3D"fullw=
+idth"> </a> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </t=
+d> </tr> </tbody> </table> </td> </tr> </tbody> </table> </div> <!--[if (ms=
+o)|(IE)]></td><![endif]--> <!--[if (mso)|(IE)]><td align=3D"center" width=
+=3D"337" style=3D"width: 337px;padding: 0px;border-top: 0px solid transpare=
+nt;border-left: 0px solid transparent;border-right: 0px solid transparent;b=
+order-bottom: 0px solid transparent;" valign=3D"top"><![endif]--> <div clas=
+s=3D"u-col" style=3D"width: 66.66%; display: table-cell"> <table role=3D"pr=
+esentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"=
+> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;=
+padding:10px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;=
+padding-left: 0px;" align=3D"center"> <table role=3D"presentation" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td s=
+tyle=3D"overflow-wrap: break-word;padding:0 0 20px 0;" align=3D"center"> <d=
+iv style=3D"line-height: 120%;text-align: center;font-family: inherit;"> <a=
+ href=3D"http://click.email.rickshawstop.com/f/a/R79RkP1vFobl9_yi15SG3g~~/A=
+AJOsRA~/HUe1FUELd0fDXnFfnCt7l17CB1L9kiZNw8RBe9uEmz3wt0JK7rrwkEJdf3M0EEo5DQw=
+YdEJFo6sn7cPUt8ar2RvXVRwcLCY4dHmWFvhIRqIP4FBskwQoww-VnrXguArD05k-DKd1bVd92_=
+d-LyRr5i5myB2EZz5B9gxNcVHYgUJAJRJ9aHAASLESwX9uGafOSRDBG-g-9z8KYnWkl1Tb46Qv7=
+Skly-zpo8EvMfxfMncb6xR_eB7VQVUs9cNoGF7uiT9Z5km_lv3WJdMasMYEzr3-qrbi702GAEke=
+NW-FP-Nk5eufkCDODT6xjGcBKM2v7NyWAQUWmmW3C-WMFYNgPaLa8JgSsCS8TcRYLrUgw8jZw8I=
+AePEctx15q5yGXFKjk6q3GR5c7un-0S9zQbgJ3lgL7VMERMuMkV7BHsDOoNr06UQh0z4qBC0BpA=
+XYIHg5SQ4007hi7TAjvKXxO3RsWt22vYp7Zwnpqv7Syo3QcaUBwjnWbJYKJViOnzJ-LbSWal1VH=
+pU-MPzPTVsAwkpLBA~~" style=3D"line-height: 120%;cursor: pointer;text-decora=
+tion: none;"> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;">&nb=
+sp;</p> <p style=3D"margin: 0; font-size: 18px;line-height: 120%;cursor: po=
+inter;text-decoration: none;color: #000;"> <strong>EMO NITE at Rickshaw Sto=
+p - San Francisco, CA</strong> </p> <p style=3D"margin: 0; font-size: 4px;l=
+ine-height: 120%;">&nbsp;</p> <p style=3D"margin: 0;line-height: 120%;curso=
+r: pointer;text-decoration: none;"> <span style=3D"font-size: 14px; color: =
+#000;"> Rickshaw Stop </span> </p> <p style=3D"margin: 0; font-size: 4px;li=
+ne-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-he=
+ight: 120%;cursor: pointer;text-decoration: none;color: #000;"> Saturday, J=
+anuary 23, 2027 at 9:00 PM PST </p> </a> </div> </td> </tr> </tbody> </tabl=
+e> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word=
+;padding:0;" align=3D"center"> <div style=3D"text-align: center"> <a href=
+=3D"http://click.email.rickshawstop.com/f/a/1kTPwep54WHP9aOEYZmaYg~~/AAJOsR=
+A~/ynO1vJCT6jbPMX4mb79_ivQoZebOjXVD_mSd-2IgeUFdawx-fy1tyyBneQV_3z-S5Kq4SpCt=
+eFcB8Usd29mpa3S9Co7uwL0VzxB5g1kuh3Z4yWnRuWECzsF2EZlmom1LoeySaw3eXSs0bwVapfU=
+hE_ezOB2ZZSu5oAF7oaC30X0idIF8QIV1eDBQOQ61OhLbDvrJf5uKt-gpgvfjjrzNudFYlx4pKj=
+5Kmso0XNRYzuw_jTmTZU2mUIElcv94vRYTuZw0ShlPAju_UpPt_-i0cuuI74xAtpGioxenwEzWY=
+exn7dAFGkTsJNsytkMSqFkgxXQLZhyYJ3N2zUUwXesPJQj5NPHEMsSfTu5uf23fyJnj1gS7iFpB=
+7CvYZiKE1pWd5qTgL7FjSyVFxNlW0qxxTGj2jhGoyoS_dtjgdSlO12oKL6L5e4NFiiU-nl34JrK=
+jWnwvffAeAWaIasHf_1Cp1p1lznW6Fjdc0WQLc7cIEOGp_t4bHwdH4CrlkEpUGF8BYLP5-6eAcc=
+MK5dlbtEnpVg~~" target=3D"_blank" style=3D"display: inline-block;text-decor=
+ation: none;-webkit-text-size-adjust: none;text-align: center;color: #FFF;b=
+ackground-color: #000000;border-radius: 0px;-webkit-border-radius: 0px;-moz=
+-border-radius: 0px;width: auto;padding: 10px 18px;font-family: inherit;mso=
+-border-alt: none;border-top-width: 0px;border-top-style: solid;border-top-=
+color: #000;border-left-width: 5px;border-left-style: solid;border-left-col=
+or: #000;border-right-width: 5px;border-right-style: solid;border-right-col=
+or: #000;border-bottom-width: 0px;border-bottom-style: solid;border-bottom-=
+color: #000;"> <span style=3D"font-family: inherit;line-height:120%;"> <spa=
+n style=3D"font-size: 16px;line-height: 120%;color: #FFF">Tickets</span> </=
+span> </a> </div> </td> </tr> </tbody> </table> </td> </tr> </tbody> </tabl=
+e> </td> </tr> </tbody> </table> </div> <!--[if (mso)|(IE)]></td><![endif]-=
+-> <!--[if (mso)|(IE)]></tr></table></td></tr></table><![endif]--> </div> <=
+/td> </tr> </tbody></table><table style=3D"font-family:'Lato',sans-serif;" =
+role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" bo=
+rder=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:b=
+reak-word;padding:10px;font-family:'Lato',sans-serif;" align=3D"left"> <tab=
+le role=3D"presentation" aria-label=3D"divider" align=3D"center" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-colla=
+pse: collapse;table-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;m=
+so-table-rspace: 0pt;vertical-align: top;-ms-text-size-adjust: 100%;-webkit=
+-text-size-adjust: 100%"> <tbody> <tr style=3D"vertical-align: top"> <td st=
+yle=3D"word-break: break-word;border-collapse: collapse !important;vertical=
+-align: top;border-top: 1px solid #BBBBBB;font-size: 0px;line-height: 0px;m=
+so-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-a=
+djust: 100%"> <!--[if gte mso 15]>&nbsp;<![endif]--> </td> </tr> </tbody> <=
+/table> </td> </tr> </tbody></table> <!--[if (!mso)&(!IE)]><!--></div><!--<=
+![endif]--> </div></div><!--[if (mso)|(IE)]></td></tr></table></td><![endif=
+]--> <!--[if (mso)|(IE)]></tr></table></td></tr></table><![endif]--> </div>=
+ </div></div><div class=3D"u-row-container" style=3D"padding: 0px;backgroun=
+d-color: transparent;"> <div class=3D"u-row" style=3D"margin: 0 auto;min-wi=
+dth: 320px;max-width: 550px;overflow-wrap: break-word;word-wrap: break-word=
+;word-break: break-word;background-color: transparent;"> <div style=3D"bord=
+er-collapse: collapse;display: table;width: 100%;height: 100%;background-co=
+lor: transparent;"> <!--[if (mso)|(IE)]><table role=3D"presentation" width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D=
+"padding: 0px;background-color: transparent;"><table role=3D"presentation" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%"><tr style=
+=3D"background-color: transparent;"><![endif]--> <!--[if (mso)|(IE)]><td al=
+ign=3D"center" width=3D"550" style=3D"width: 550px;border-top: 0px solid tr=
+ansparent;border-left: 0px solid transparent;border-right: 0px solid transp=
+arent;border-bottom: 0px solid transparent;" valign=3D"top"><table role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0"><tr><td style=3D"padding: 0px;"><![endif]--><div class=3D"u-col u-col-10=
+0" style=3D"max-width: 320px;min-width: 550px;display: table-cell;vertical-=
+align: top;"> <div style=3D"height: 100%;width: 100% !important;"> <!--[if =
+(!mso)&(!IE)]><!--><div style=3D"box-sizing: border-box; height: 100%; padd=
+ing: 0px;border-top: 0px solid transparent;border-left: 0px solid transpare=
+nt;border-right: 0px solid transparent;border-bottom: 0px solid transparent=
+;"><!--<![endif]--> <table style=3D"font-family:'Lato',sans-serif;" role=3D=
+"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D=
+"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break-wo=
+rd;padding:10px;font-family:'Lato',sans-serif;" align=3D"left"> <div class=
+=3D"u-row"> <!--[if (mso)|(IE)]><table width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0"><tr><td style=3D"padding: 0px;background-color:=
+ transparent;" align=3D"center"><table cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0" style=3D"width:550px;"><tr style=3D"background-color: transpar=
+ent;"><![endif]--> <!--[if (mso)|(IE)]><td align=3D"center" width=3D"168" s=
+tyle=3D"width: 168px;padding: 0px;border-top: 0px solid transparent;border-=
+left: 0px solid transparent;border-right: 0px solid transparent;border-bott=
+om: 0px solid transparent;" valign=3D"top"><![endif]--> <div class=3D"u-col=
+" style=3D"width: 33.33%; display: table-cell;"> <table role=3D"presentatio=
+n" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody>=
+ <tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:1=
+0px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-l=
+eft: 0px;" align=3D"center"> <table role=3D"presentation" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"o=
+verflow-wrap: break-word;padding:0px;" align=3D"center"> <table width=3D"10=
+0%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"> <a href=3D"ht=
+tp://click.email.rickshawstop.com/f/a/IqR4lYl_gX7bLf1uXa8J7A~~/AAJOsRA~/ZrV=
+uvnxbbmeGn2_C1tDhD-EWDkpo6wca1BeW9ZDv-m1wYEA7piVXZp4EQXnzfkFEPUvEw2gv8-5Tzo=
+uVQCFUU52JIkRFJJo7tYD--fKS6hfFeojcJPc2laziis_Z_wuIEHPbRGwe29rEBa5CZFq0cffSQ=
+rHiwwIhbqNXjaAqEd1CQtGoDAFr0sEX9S4Dxsiu9SLMmY9cyXhwYF59e7zBp0YuwLQKzDXdhTra=
+_ULY3jIZYUzMo2oShPJQPDoygAAoR4vPW7TmOCV0BlhtOJ_86VyrQSFGNbRxRVv1a8w3tVizTtl=
+oYAwrN0Tk0IQfPb9XnQV509nFWX6XEHeP6xE2IEDd94E_jftsPEIrh-o9S-3qZ81q0Hbta-Z7Ha=
+c5bhMVc4QEL5jg_s-R58b7am_r_QU2QW9ycGo19CzxKKE5zJmGUkxm73vUmJZlpKLsdDU0QDh_u=
+WYQ3vwAPRkLgSjHVwelFEQOZefjQKKFW6caUCI~" style=3D"cursor: pointer;"> <img a=
+lign=3D"center" border=3D"0" width=3D"168" src=3D"https://i.hive-cdn.com/fe=
+tch/s--v3pteIXC--/c_limit,w_1100/https://prod-images.seetickets.us/eyJidWNr=
+ZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiNzVlZGI3NTItMGQ3YS00MTU=
+zLWFlYzctZDQ5NGNmMjNkNzlhIiwiZWRpdHMiOnt9fQ%3D%3D" alt=3D"HOUSE OF HEAVY" t=
+itle=3D"HOUSE OF HEAVY" style=3D"outline: none;text-decoration: none;-ms-in=
+terpolation-mode: bicubic;clear: both;display: block !important;border: non=
+e;height: auto;float: none;width: auto;max-width: 100%;" class=3D"fullwidth=
+"> </a> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> <=
+/tr> </tbody> </table> </td> </tr> </tbody> </table> </div> <!--[if (mso)|(=
+IE)]></td><![endif]--> <!--[if (mso)|(IE)]><td align=3D"center" width=3D"33=
+7" style=3D"width: 337px;padding: 0px;border-top: 0px solid transparent;bor=
+der-left: 0px solid transparent;border-right: 0px solid transparent;border-=
+bottom: 0px solid transparent;" valign=3D"top"><![endif]--> <div class=3D"u=
+-col" style=3D"width: 66.66%; display: table-cell"> <table role=3D"presenta=
+tion" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbo=
+dy> <tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;paddin=
+g:10px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspac=
+ing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;paddin=
+g-left: 0px;" align=3D"center"> <table role=3D"presentation" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=
+=3D"overflow-wrap: break-word;padding:0 0 20px 0;" align=3D"center"> <div s=
+tyle=3D"line-height: 120%;text-align: center;font-family: inherit;"> <a hre=
+f=3D"http://click.email.rickshawstop.com/f/a/tKmB9BDZUl5UEkpMtOIkFg~~/AAJOs=
+RA~/ftDA3aXTaP5DMl8Sat9httwAxvxnYa-p4SmLaH-0Fj308AXi_7vBJKS66IjagaaM517ZCH3=
+mpmVjSDwcuYeTN6uMmM_FG_HzgDWjOnX4vqiWXY4Ut8gfEEMWwgzZZJT7dmqJ_PUlo3GoHJcNL3=
+EJxxcVoFHKPnoTLnab-RZ5CSoQ6pKlgoA7146tvGLwhyMB2xfjRDfYW00w7G2Otoy-SzzaPU_Fy=
+A15RM2o7OHboL-bZISDEs0EMlYf69SLjyhUm5k00X5Mx0K7uRRYDDscTB3V0j9nN2mRaajPwqUC=
+tCfn81jTRjoA9z-5Aosd-l3rYLDFsq7iSg2cKPpVVa-qoB49ErLCfNK389L89vtU-0yocDxOT72=
+5uanxlGhPQUYyzC__q7KBW2E5jWqW1-FFRgKVSSEH0SO-gpEK_xCOfMFB-BEP2S5lRW5vc8DdGu=
+gy2huPDrd_l-KaC58BB6Q6z7Sojo6O-kxozX8Yr7fQ-9o~" style=3D"line-height: 120%;=
+cursor: pointer;text-decoration: none;"> <p style=3D"margin: 0; font-size: =
+4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 18px;l=
+ine-height: 120%;cursor: pointer;text-decoration: none;color: #000;"> <stro=
+ng>HOUSE OF HEAVY</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-=
+height: 120%;">&nbsp;</p> <p style=3D"margin: 0;line-height: 120%;cursor: p=
+ointer;text-decoration: none;"> <span style=3D"font-size: 14px; color: #000=
+;"> Rickshaw Stop </span> </p> <p style=3D"margin: 0; font-size: 4px;line-h=
+eight: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height=
+: 120%;cursor: pointer;text-decoration: none;color: #000;"> Saturday, Febru=
+ary 6, 2027 at 8:00 PM PST </p> </a> </div> </td> </tr> </tbody> </table> <=
+table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;paddi=
+ng:0;" align=3D"center"> <div style=3D"text-align: center"> <a href=3D"http=
+://click.email.rickshawstop.com/f/a/EdPuHbwIBKR53n8qZOVT8A~~/AAJOsRA~/j7B6P=
+VunheICqMX2IFHt7_-tV3InupbLT1Orlp8M21YliDEpAei_CzK8XTF0npc3E-3bl-nQHfG_DIHF=
+sFsHtsiDemCI8HoDBZqmylChc1YjpMjrwuvuz2GXL8qCjUuEyJdxVM5rI8jxditj5djB795A3rX=
+L3X_HsFP7-K9CU6IYCgWvqbf37W4p4VSLTEgcf4nVcDoJBbXuxdPwVOoAZAvWU0JmF3v58DdNaH=
+4GdYJIc7eZfsGJnx6BuLdy2nzvVtxNdKuzFUD-FY6JCefNYl3bURd5txTUzATtfiF7maET0h5eS=
+N1wbJhX0jsM1O9yX1ofpz1ppZmFxCCe8TffMoR-AU4vEU1xFJesBHCvbRoOo8zUVa3TOvPM5tcy=
+zkXpfggoHkBKXqsspgEJPYGjWnKbMaEns7qvEn34bInXDBOfsCYKAPEdwIWL08AV0G11cDYq-1O=
+Bje6dkQu12b9ZISyJva7Kddq-bEQPVmviZiE~" target=3D"_blank" style=3D"display: =
+inline-block;text-decoration: none;-webkit-text-size-adjust: none;text-alig=
+n: center;color: #FFF;background-color: #000000;border-radius: 0px;-webkit-=
+border-radius: 0px;-moz-border-radius: 0px;width: auto;padding: 10px 18px;f=
+ont-family: inherit;mso-border-alt: none;border-top-width: 0px;border-top-s=
+tyle: solid;border-top-color: #000;border-left-width: 5px;border-left-style=
+: solid;border-left-color: #000;border-right-width: 5px;border-right-style:=
+ solid;border-right-color: #000;border-bottom-width: 0px;border-bottom-styl=
+e: solid;border-bottom-color: #000;"> <span style=3D"font-family: inherit;l=
+ine-height:120%;"> <span style=3D"font-size: 16px;line-height: 120%;color: =
+#FFF">Tickets</span> </span> </a> </div> </td> </tr> </tbody> </table> </td=
+> </tr> </tbody> </table> </td> </tr> </tbody> </table> </div> <!--[if (mso=
+)|(IE)]></td><![endif]--> <!--[if (mso)|(IE)]></tr></table></td></tr></tabl=
+e><![endif]--> </div> </td> </tr> </tbody></table><table style=3D"font-fami=
+ly:'Lato',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap=
+:break-word;word-break:break-word;padding:10px;font-family:'Lato',sans-seri=
+f;" align=3D"left"> <table role=3D"presentation" aria-label=3D"divider" ali=
+gn=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" style=3D"border-collapse: collapse;table-layout: fixed;border-spacing: 0=
+;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-text-s=
+ize-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"vert=
+ical-align: top"> <td style=3D"word-break: break-word;border-collapse: coll=
+apse !important;vertical-align: top;border-top: 1px solid #BBBBBB;font-size=
+: 0px;line-height: 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: =
+100%;-webkit-text-size-adjust: 100%"> <!--[if gte mso 15]>&nbsp;<![endif]--=
+> </td> </tr> </tbody> </table> </td> </tr> </tbody></table><table style=3D=
+"font-family:'Lato',sans-serif;" role=3D"presentation" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"over=
+flow-wrap:break-word;word-break:break-word;padding:10px 10px 0px;font-famil=
+y:'Lato',sans-serif;" align=3D"left"> <div style=3D"font-size: 14px; line-h=
+eight: 140%; text-align: left; word-wrap: break-word;"> <p style=3D"font-si=
+ze: 14px; line-height: 140%; text-align: center;"><span style=3D"font-size:=
+ 18px; line-height: 25.2px; color: #ff4e00;"><strong><span style=3D"line-he=
+ight: 25.2px; font-size: 18px;">Featured upcoming show:</span></strong></sp=
+an></p> </div> </td> </tr> </tbody></table><table style=3D"font-family:'Lat=
+o',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-w=
+ord;word-break:break-word;padding:10px;font-family:'Lato',sans-serif;" alig=
+n=3D"left"> <table role=3D"presentation" aria-label=3D"divider" align=3D"ce=
+nter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-tab=
+le-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-text-size-adju=
+st: 100%;-webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"vertical-ali=
+gn: top"> <td style=3D"word-break: break-word;border-collapse: collapse !im=
+portant;vertical-align: top;border-top: 1px solid #BBBBBB;font-size: 0px;li=
+ne-height: 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-we=
+bkit-text-size-adjust: 100%"> <!--[if gte mso 15]>&nbsp;<![endif]--> </td> =
+</tr> </tbody> </table> </td> </tr> </tbody></table><table style=3D"font-fa=
+mily:'Lato',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wra=
+p:break-word;word-break:break-word;padding:10px;font-family:'Lato',sans-ser=
+if;" align=3D"left"> <div class=3D"u-row"> <!--[if (mso)|(IE)]><table width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D=
+"padding: 0px;background-color: transparent;" align=3D"center"><table cellp=
+adding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:550px;"><tr styl=
+e=3D"background-color: transparent;"><![endif]--> <!--[if (mso)|(IE)]><td a=
+lign=3D"center" width=3D"168" style=3D"width: 168px;padding: 0px;border-top=
+: 0px solid transparent;border-left: 0px solid transparent;border-right: 0p=
+x solid transparent;border-bottom: 0px solid transparent;" valign=3D"top"><=
+![endif]--> <div class=3D"u-col" style=3D"width: 33.33%; display: table-cel=
+l;"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;=
+word-break:break-word;padding:10px;" align=3D"center"> <table width=3D"100%=
+" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=
+=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"> <table role=3D=
+"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D=
+"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0px;" alig=
+n=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bor=
+der=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;"=
+ align=3D"center"> <a href=3D"http://click.email.rickshawstop.com/f/a/emxXr=
+lEF8EzpTWxrCEE9Ng~~/AAJOsRA~/cKvJDB6-cBlK5sX_19_u3G-aNg-X2oGv8NuR0lGQPZPo86=
+oqftobw-CRZmFLzZNruogBBCUFVP5HBE5ho0PXZ-hiiJRedxJtr9fhUevZ3-7DIAGOH7PEJULpT=
+Jc1Qp_9vtaSjniH1CkiCYA7RG82fHsZNKL8uWm1IlpScYqKcbNoBVHJJRsBkAFPL2SwihrIubNA=
+0PGtOCAi8Mp7mw7zdPiNoKZgKKQJ8BFg2g4H-FMWNlb8eAunR3EbL0VGVy33-w7Wcz59RBWgVu1=
+_Sx9hZnJVQQk0HgTerhYvgvAWxR25dubtGYGuFWFGYXlYMNTbngoEe3wjskoZ3OXcxTR815hF6m=
+5CPEjZzsGKg1cahQ6Y61TxNUuNvcC0oP0D-krsI0mmP7F3H0k4929eq_JthZjM12-0XFbkRaGbb=
+DZqRi5iaUxAQkpi6Q60lTq14pHfkBHaQcu304OByibZFHJpyuKsRx_udQIAtCbSmZbymRziO-Ra=
+QEyzbclqG5BzPqOG6GkRRObJKmVNKBiIURj2Mg~~" style=3D"cursor: pointer;"> <img =
+align=3D"center" border=3D"0" width=3D"168" src=3D"https://i.hive-cdn.com/f=
+etch/s--dDaM8xqa--/c_limit,w_1100/https://prod-images.seetickets.us/eyJidWN=
+rZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMWNmZDJmZGMtYzdlZi00ZT=
+YzLTk2YjctNWYxM2JkMjY5MjEwIiwiZWRpdHMiOnt9fQ%3D%3D" alt=3D"DANCE=E2=80=A6 4=
+ U: SLAYYYTER X CHARLI XCX NIGHT" title=3D"DANCE=E2=80=A6 4 U: SLAYYYTER X =
+CHARLI XCX NIGHT" style=3D"outline: none;text-decoration: none;-ms-interpol=
+ation-mode: bicubic;clear: both;display: block !important;border: none;heig=
+ht: auto;float: none;width: auto;max-width: 100%;" class=3D"fullwidth"> </a=
+> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> <=
+/tbody> </table> </td> </tr> </tbody> </table> </div> <!--[if (mso)|(IE)]><=
+/td><![endif]--> <!--[if (mso)|(IE)]><td align=3D"center" width=3D"337" sty=
+le=3D"width: 337px;padding: 0px;border-top: 0px solid transparent;border-le=
+ft: 0px solid transparent;border-right: 0px solid transparent;border-bottom=
+: 0px solid transparent;" valign=3D"top"><![endif]--> <div class=3D"u-col" =
+style=3D"width: 66.66%; display: table-cell"> <table role=3D"presentation" =
+cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <t=
+r> <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:10px=
+;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D=
+"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left=
+: 0px;" align=3D"center"> <table role=3D"presentation" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"over=
+flow-wrap: break-word;padding:0 0 20px 0;" align=3D"center"> <div style=3D"=
+line-height: 120%;text-align: center;font-family: inherit;"> <a href=3D"htt=
+p://click.email.rickshawstop.com/f/a/OdwTexE0IRo7beRXuVx7KQ~~/AAJOsRA~/aqiC=
+peXbU14-bNRU1-LQkdX3iWSZJneo8ejt9fbvPG1VuT8Kviygy4Cneb5qzYro82NW7pXxZwGp9d7=
+XwEFN1odJTGQnkfXYihUT3oqPHQLvuTQrzXyIK58cxE-VsblFR1_UVm6eTqjBCWOEFmp0vBbm8t=
+pDK-NN0w2Fd7l1Xu2qAY5eCGW1bS1tJdXVwI64xwWCza8Zh_mfCOoPuxmXWsRjWcB3SvoOzwsii=
+ytb3RfN1mAyxOMQ7knY_egvVKRf7sx1t5w8lS9sYb2Srsfs3KfIL15Vr9Bt223bjYVdgMelCREg=
+w7xI9xaBbVnc8RI6xXOF7yW2J4rIqwPwL_ZMU-tUyV-A1pvcNi38NblmfI6B6t2oyRIpqgAh-nc=
+2BmW3mivNSc5_E5MT7UlSq0iDVMPrK-pBfHmF_Kvp55XVnBW51EFc6sSUZ3L1xkN_PrSlLltaLd=
+Fnpl7GhjJyO_Kpm5W5yQMCJDcnBfVVZoZj8Y0ATqgKgls-BIdbZGseaJSKAXb5lPZlyaBo0aegc=
+MsWKg~~" style=3D"line-height: 120%;cursor: pointer;text-decoration: none;"=
+> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p s=
+tyle=3D"margin: 0; font-size: 18px;line-height: 120%;cursor: pointer;text-d=
+ecoration: none;color: #000;"> <strong>DANCE=E2=80=A6 4 U: SLAYYYTER X CHAR=
+LI XCX NIGHT</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-heigh=
+t: 120%;">&nbsp;</p> <p style=3D"margin: 0;line-height: 120%;cursor: pointe=
+r;text-decoration: none;"> <span style=3D"font-size: 14px; color: #000;"> R=
+ickshaw Stop </span> </p> <p style=3D"margin: 0; font-size: 4px;line-height=
+: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height: 120=
+%;cursor: pointer;text-decoration: none;color: #000;"> Saturday, January 2,=
+ 2027 at 9:00 PM PST </p> </a> </div> </td> </tr> </tbody> </table> <table =
+role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" bo=
+rder=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0;"=
+ align=3D"center"> <div style=3D"text-align: center"> <a href=3D"http://cli=
+ck.email.rickshawstop.com/f/a/sBhrCwc8miGrowHLgnzctA~~/AAJOsRA~/HkUvsyyms3y=
+fXaOltKOzKpH4gQneUqPHuM2LAsjaq2NqNLeXqFZJn9Le5qOry0gGFHjU47eKmY_v1ysWZEdr7O=
+V6ePU0MJg6Lgm6SKuI_kbLxPVUSmSVKlpmtVvWPew0dZSlEMUwZ84_xkn-O_dnSb6wNHMWM11xl=
+qzgbAZBBspgF3spfS1FNaZw_H43wBXuigip3ixXmBUYsw8k8i_PnTlgLu2qK6FaeaGu8ZV6awCB=
+R1CV0aZ062u1xHrk48CFftxgra6f76rVcV2bwXxzlpe9cS_Od0WjRGr9jq9FAZ4x2J8k3vNGsG8=
+Q07meY-EKHcjNCX6qHGwO_xzBbL3GNAH4fmhgyPU_A7BJr7KdZJ3My0NtYqYwpQX1QTTQty-41g=
+-xjtwAega47dSA81LnuL24Z3OF62pjWEpqz5BjGAUuyeNbpU2MLvMq2xJgxsM5kuaGDm0yZIK6p=
+HGiVfppVv7GzToiEIFWTi8FVwQviU7zicW1JECPwgrdXsPPsYrKvVKh7zvbvJcTCRoiqKQOvg~~=
+" target=3D"_blank" style=3D"display: inline-block;text-decoration: none;-w=
+ebkit-text-size-adjust: none;text-align: center;color: #FFF;background-colo=
+r: #000000;border-radius: 0px;-webkit-border-radius: 0px;-moz-border-radius=
+: 0px;width: auto;padding: 10px 18px;font-family: inherit;mso-border-alt: n=
+one;border-top-width: 0px;border-top-style: solid;border-top-color: #000;bo=
+rder-left-width: 5px;border-left-style: solid;border-left-color: #000;borde=
+r-right-width: 5px;border-right-style: solid;border-right-color: #000;borde=
+r-bottom-width: 0px;border-bottom-style: solid;border-bottom-color: #000;">=
+ <span style=3D"font-family: inherit;line-height:120%;"> <span style=3D"fon=
+t-size: 16px;line-height: 120%;color: #FFF">Tickets</span> </span> </a> </d=
+iv> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr>=
+ </tbody> </table> </div> <!--[if (mso)|(IE)]></td><![endif]--> <!--[if (ms=
+o)|(IE)]></tr></table></td></tr></table><![endif]--> </div> </td> </tr> </t=
+body></table><table style=3D"font-family:'Lato',sans-serif;" role=3D"presen=
+tation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <t=
+body> <tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;padd=
+ing:10px;font-family:'Lato',sans-serif;" align=3D"left"> <table role=3D"pre=
+sentation" aria-label=3D"divider" align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse;=
+table-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspac=
+e: 0pt;vertical-align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adj=
+ust: 100%"> <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-br=
+eak: break-word;border-collapse: collapse !important;vertical-align: top;bo=
+rder-top: 1px solid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height=
+-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> =
+<!--[if gte mso 15]>&nbsp;<![endif]--> </td> </tr> </tbody> </table> </td> =
+</tr> </tbody></table><table style=3D"font-family:'Lato',sans-serif;" role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break=
+-word;padding:20px;font-family:'Lato',sans-serif;" align=3D"left"> <!--[if =
+mso]><style>.v-button {background: transparent !important;}</style><![endif=
+]--><div align=3D"center"> <!--[if mso]><v:roundrect xmlns:v=3D"urn:schemas=
+-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=
+=3D"https://www.rickshawstop.com/calendar/" style=3D"height:39px; v-text-an=
+chor:middle; width:194px;" arcsize=3D"0%" stroke=3D"f" fillcolor=3D"#000000=
+"><w:anchorlock/><center style=3D"color:#FFFFFF;"><![endif]--> <a href=3D"h=
+ttp://click.email.rickshawstop.com/f/a/kYnwZ4FHxJFmO9TM2T62YA~~/AAJOsRA~/4e=
+MbSdQjbHhCxShRApAgD2M9s4RqxywOEvnjVYUXZ8Ba0yhf8vOKeohHshYF4pWKgZEFq2b7XAk42=
+4MfwmXXezXg5mcx3fbYyiggQAz8N0cMVDfOEGJSbGfc4hdoXaRMYlrLYR0GsMQkM6tzftY5Fkb8=
+SB2jT_dgHaFOr9BdBqn6EtL21lwNVYQhkcEDv2FfM-4YMRIC3GwS4E4fWqSla89AtUf1_o3rRK5=
+uiZ6fNqgBsgl08ilhRd8lzqRqVFqeOPPOfndoVia2lJHOzojvrt0pWVAJiQuzPk8IwuNzo36-Vm=
+1aqD4a_EFA24dzca6vZUx_zILVNchfuEWBa43hOyIW8snodJNhBkCl1mz8xqHqMhjSVL12-wfZc=
+OyZy_pegFhuWoyMVHyUZcStYTa8TOJgan3IgIOduvnrRZpPKa7RQL19Alu3MdpbczZ_ngA_" ta=
+rget=3D"_blank" class=3D"v-button" style=3D"box-sizing: border-box;display:=
+ inline-block;text-decoration: none;-webkit-text-size-adjust: none;text-ali=
+gn: center;color: #FFFFFF; background-color: #000000; border-radius: 0px;-w=
+ebkit-border-radius: 0px; -moz-border-radius: 0px; width:auto; max-width:10=
+0%; overflow-wrap: break-word; word-break: break-word; word-wrap:break-word=
+; mso-border-alt: none;border-left-color: #000000; border-bottom-width: 0px=
+; border-left-style: solid; border-right-style: solid; border-right-width: =
+0px; border-left-width: 0px; border-right-color: #000000; border-top-width:=
+ 0px; border-bottom-color: #000000; border-top-color: #000000; border-top-s=
+tyle: solid; border-bottom-style: solid;font-size: 14px;"> <span style=3D"d=
+isplay:block;padding:10px 20px;line-height:120%;"><span style=3D"font-size:=
+ 16px; line-height: 19.2px; font-family: Lato, sans-serif;">Discover More E=
+vents</span></span> </a> <!--[if mso]></center></v:roundrect><![endif]--></=
+div> </td> </tr> </tbody></table><table style=3D"font-family:'Lato',sans-se=
+rif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-b=
+reak:break-word;padding:0px 10px 10px;font-family:'Lato',sans-serif;" align=
+=3D"left"> <table role=3D"presentation" aria-label=3D"divider" align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-tab=
+le-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-text-size-adju=
+st: 100%;-webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"vertical-ali=
+gn: top"> <td style=3D"word-break: break-word;border-collapse: collapse !im=
+portant;vertical-align: top;border-top: 1px solid #BBBBBB;font-size: 0px;li=
+ne-height: 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-we=
+bkit-text-size-adjust: 100%"> <!--[if gte mso 15]>&nbsp;<![endif]--> </td> =
+</tr> </tbody> </table> </td> </tr> </tbody></table> <!--[if (!mso)&(!IE)]>=
+<!--></div><!--<![endif]--> </div></div><!--[if (mso)|(IE)]></td></tr></tab=
+le></td><![endif]--> <!--[if (mso)|(IE)]></tr></table></td></tr></table><![=
+endif]--> </div> </div></div><div class=3D"u-row-container" style=3D"paddin=
+g: 10px;background-color: transparent;"> <div class=3D"u-row" style=3D"marg=
+in: 0 auto;min-width: 320px;max-width: 550px;overflow-wrap: break-word;word=
+-wrap: break-word;word-break: break-word;background-color: #f1f1f1;"> <div =
+style=3D"border-collapse: collapse;display: table;width: 100%;height: 100%;=
+background-color: transparent;"> <!--[if (mso)|(IE)]><table role=3D"present=
+ation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr>=
+<td style=3D"padding: 10px;background-color: transparent;"><table role=3D"p=
+resentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%=
+" bgcolor=3D"#f1f1f1"><tr style=3D"background-color: #f1f1f1;"><![endif]-->=
+ <!--[if (mso)|(IE)]><td align=3D"center" width=3D"550" style=3D"width: 550=
+px;border-top: 0px solid transparent;border-left: 0px solid transparent;bor=
+der-right: 0px solid transparent;border-bottom: 0px solid transparent;" val=
+ign=3D"top"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0"><tr><td style=3D"padding: 0px;"><![endif]--><=
+div class=3D"u-col u-col-100" style=3D"max-width: 320px;min-width: 550px;di=
+splay: table-cell;vertical-align: top;"> <div style=3D"height: 100%;width: =
+100% !important;"> <!--[if (!mso)&(!IE)]><!--><div style=3D"box-sizing: bor=
+der-box; height: 100%; padding: 0px;border-top: 0px solid transparent;borde=
+r-left: 0px solid transparent;border-right: 0px solid transparent;border-bo=
+ttom: 0px solid transparent;"><!--<![endif]--> <table style=3D"font-family:=
+'Lato',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:bre=
+ak-word;word-break:break-word;padding:10px;font-family:'Lato',sans-serif;" =
+align=3D"left"> <div align=3D"center" style=3D"direction: ltr;" aria-label=
+=3D"social"> <div style=3D"display: table; max-width:79px;"> <!--[if (mso)|=
+(IE)]><table role=3D"presentation" width=3D"79" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0"><tr><td style=3D"border-collapse:collapse;" align=3D"=
+center"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce: 0pt;mso-table-rspace: 0pt; width:79px;"><tr><![endif]--> <!--[if (mso)|=
+(IE)]><td width=3D"32" style=3D"width:32px; padding-right: 15px;" valign=3D=
+"top"><![endif]--> <table role=3D"presentation" aria-label=3D"Instagram ico=
+n" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"32" height=3D"=
+32" style=3D"width: 32px !important;height: 32px !important;display: inline=
+-block;border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-=
+table-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;margin-right: 1=
+5px"> <tbody><tr style=3D"vertical-align: top"><td valign=3D"middle" style=
+=3D"word-break: break-word;border-collapse: collapse !important;vertical-al=
+ign: top"> <a href=3D"http://click.email.rickshawstop.com/f/a/npz6SwzXmiGKq=
+fkNpgI7qg~~/AAJOsRA~/991GZ5irGF2jxTCGcvrBhMB6vwmpAg4S_ajODmBjziqQXZXdzzLtAw=
+IKqx97HyXKRo8ZjGMULUOcRiXg0kyjaz8_R2w50-yVe7v8_m41CY0mjBDvQfBT5C9jzRbn6irhY=
+gfgMeaHYVxrZ4erlLtHyidvsE3lGkj2tSaGSgrfVolvj6L7Uw8aMm4BxOB9w_sijdggb6s-gOrU=
+336fTFprc0Q3w7GqxvWuxv86RWa93wdiZAVttatkVFRbg2f8O2LNjz6uzuNDorFeLbnKU31Bj5j=
+DuqtSOzVxeTT0UXvhP47yu5TcrHNYFHEVaixfdRpuDY5SzinPKMOnT6SY-toQeY3gAHcYxXvXwa=
+sulQ_baxeUCoCSp7NsK2uIWeSDc3Vu6tg3ybFVR1x4khnvBSenUEzdsdiMtYfdhIlhg6d4lGmVU=
+v3MUUoaCW3wgf-m19C6b17tV_94eIyL4bBeBhBjTMLHnjBbc-1YgyKXG0nwtcKRbv8Ooa1VAzlC=
+82b8BdKpNOzkPzp92Qw4bhd4ldd_GYD8hXud5SUNm9WSwUHHjquHd0B7lKnwD3SQDhak73BUcU2=
+MmLllqY6-LnhQezfZCPEllf9TEry9-hCdXFsQqhjK6gFvfp6WUi_k30RqGhearQDtzDAg7nccdI=
+eirkXdpw~~" title=3D"Instagram" target=3D"_blank"> <img src=3D"https://i.hi=
+ve-cdn.com/upload/v1780603763/static/instagram-round-black.png" alt=3D"Inst=
+agram icon" title=3D"Instagram" width=3D"32" style=3D"outline: none;text-de=
+coration: none;-ms-interpolation-mode: bicubic;clear: both;display: block !=
+important;border: none;height: auto;float: none;max-width: 32px !important"=
+> </a> </td></tr> </tbody></table> <!--[if (mso)|(IE)]></td><![endif]--> <!=
+--[if (mso)|(IE)]><td width=3D"32" style=3D"width:32px; padding-right: 0px;=
+" valign=3D"top"><![endif]--> <table role=3D"presentation" aria-label=3D"Fa=
+cebook icon" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"32" =
+height=3D"32" style=3D"width: 32px !important;height: 32px !important;displ=
+ay: inline-block;border-collapse: collapse;table-layout: fixed;border-spaci=
+ng: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;margi=
+n-right: 0px"> <tbody><tr style=3D"vertical-align: top"><td valign=3D"middl=
+e" style=3D"word-break: break-word;border-collapse: collapse !important;ver=
+tical-align: top"> <a href=3D"http://click.email.rickshawstop.com/f/a/wojH1=
+BjegdQeCnj-CIQlxA~~/AAJOsRA~/pycxBdC0ZmgThS950BSXRAZqpR6mHPMcmMW0uM3Y9WADf6=
+32Gqwyr10NF1ehqNrGxirqX6Umat7syBVtFNxmSrG-IwT4Kk7QlFM35J2o3y-uCdtD35cLrdHt_=
+Qv8oxmeNc9XzbPOZRVBjJeX_P6VbHtNulhMo45bTsIxrx9TlgHcWeLy12omGIrcqnmZNZ28Pp0g=
+UrSJVRMNfIKDd-VfBSELowGiXSfyeuBGItpHbki5lYeSP1Z1FLkD3RaEiLBrT0P_PIDStcpdW5t=
+D9BrBOWaN8VGe25u0Og6UvfYPIuO3BCq1uOnGxR8srSeQbfUC-9XX7YtfN2bh9g2gWCJB_sW6Wj=
+mlC84v5PtSLZHlXOLoh9xaUm-Ra-RsLBoe0PhC91pJsc8ncgEzWdYRhHkaHlXgXd0xrQdDBDU5E=
+-0CkwXkjgt91nfjF3CZKq1op5MkTelT139f-ESQK2H0dyXuyZrU5ElgQBJ5E5rPN6Ob-5mGXJov=
+xpbQRNcNRpCiGnCoyUyJKte80zgY7QZxg984-pMIHPYAgUqitwI9yp30E3FOeEjObEgUevEgkeg=
+uXyAiXmtdPA0dWcoGUDxYM8JWdXLN34O4Z-AkaiVjDr5SLiAIYVFrzUrzbHyRscIWoui6h-zHLe=
+ubBSsspqUb0tpDcg~~" title=3D"Facebook" target=3D"_blank"> <img src=3D"https=
+://i.hive-cdn.com/upload/v1780603744/static/facebook-round-black.png" alt=
+=3D"Facebook icon" title=3D"Facebook" width=3D"32" style=3D"outline: none;t=
+ext-decoration: none;-ms-interpolation-mode: bicubic;clear: both;display: b=
+lock !important;border: none;height: auto;float: none;max-width: 32px !impo=
+rtant"> </a> </td></tr> </tbody></table> <!--[if (mso)|(IE)]></td><![endif]=
+--> <!--[if (mso)|(IE)]></tr></table></td></tr></table><![endif]--> </div><=
+/div> </td> </tr> </tbody></table><table style=3D"font-family:'Lato',sans-s=
+erif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-=
+break:break-word;padding:10px;font-family:'Lato',sans-serif;" align=3D"left=
+"> <table role=3D"presentation" aria-label=3D"divider" align=3D"center" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"56%" style=3D"border=
+-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-table-lspace:=
+ 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-text-size-adjust: 100%;-=
+webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"vertical-align: top"> =
+<td style=3D"word-break: break-word;border-collapse: collapse !important;ve=
+rtical-align: top;border-top: 1px solid #BBBBBB;font-size: 0px;line-height:=
+ 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-=
+size-adjust: 100%"> <!--[if gte mso 15]>&nbsp;<![endif]--> </td> </tr> </tb=
+ody> </table> </td> </tr> </tbody></table><table style=3D"font-family:'Lato=
+',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" wi=
+dth=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-wo=
+rd;word-break:break-word;padding:10px;font-family:'Lato',sans-serif;" align=
+=3D"left"> <div style=3D"font-size: 14px; line-height: 140%; text-align: le=
+ft; word-wrap: break-word;"> <p style=3D"font-size: 14px; line-height: 140%=
+; text-align: center;"><span style=3D"font-family: arial, helvetica, sans-s=
+erif; font-size: 14px; line-height: 19.6px;">Rickshaw Stop</span><br>info@r=
+ickshawstop.com<br><span style=3D"color: #000000; font-size: 14px; line-hei=
+ght: 19.6px;"><a style=3D"color: #000000;" href=3D"http://click.email.ricks=
+hawstop.com/f/a/fnrGSskUKL6bkx7zFXI1HA~~/AAJOsRA~/yqQeFuEhrQLrnJshDA-5V2_0F=
+tHtfW-Ut-yKuEj28q47kIt7cxuJdx-hDdhP3O38BxMNh0cqRV_1pfoRjUkISyiWjSXNoYTuXMio=
+pI7VlVSexQ44OZy7bWgr_Odp3pkTIwcAcxBxgg6McmfbLbxKCoJORGYzRSo5ZMgTibioHUqi3Lf=
+qNv6f2dPkjM8Zv0MsQbaJ27yCt2wadDCkydii3noCzwCHLhlYRpqXRVWmrTcUKy2FG0MvKsGSBM=
+TnxEJ-4-6EvE3lEy4nJWoBT-6Ht_Gc66bT5GpzKwshgJUg08AWwrDqhzwdQGKIL4gqXAUSZHve6=
+zL7uNehm9meK6Psc77ECqD-MzLNKNve5_4rC7Oq8jOIuqXv_cD_pUyR0ADLsGpB1OvhJudm6XyC=
+hSCQxKIHyBEGv4rfP36Qd-DavSaSpoqVcNpFjPTywG_CIZTuPPZBF1axe55thJjqjTklXEdlz1C=
+b2YlPhERjMdKfrKplQOq-YuBBIvv_kpj6jPm698EInILkA3dcX1ByRTf2Oa5GbSooX1OAHMKIMt=
+bBgN8~" target=3D"_blank" rel=3D"noopener">Unsubscribe</a></span> | <span s=
+tyle=3D"color: #000000; font-size: 14px; line-height: 19.6px;"><a style=3D"=
+color: #000000;" href=3D"http://click.email.rickshawstop.com/f/a/C6UgWlbedi=
+9C2zH1LPjbdA~~/AAJOsRA~/NWKGg4SIZbJNjkRq7YHg7eT8333s1yS-oWVwMHmAAzouUk6W4jV=
+tsNvWohOeVAwwPGmoxbj_eOzUJMpvlow1xkEEbcm7an3KqWEkZij5CII8FutcWMKQ7AnGkSr5u8=
+f7J4HdZOEYKld-I9-kS64Doi-IYoWzIScBvAPOdo1weGh4tEsPbbgHJOvDCxabDGxMCyOI3WdvI=
+sMmuwv3boS3OB0rMH-F-Wr2v4F8ZmOtv71SHu9n7lTnLfXUTRC8j4DuTPq6QaEFP29kS09k7qYA=
+m2vWpIGvpQ9ykdCh0Dho72cmuJKzHPw0vK7u1lfsHK_VfCn7SCv0f_rO4g7d-Y4KM_QsfgTp8vY=
+gdQuAmVqYCwlVg4yHrZ7Z0DyKLKWJMAzybg5MPbu7Jg2rFumj_oU3oxWNO_sVspN_OVmimkEilp=
+P7MLdMhDKLyxBV-9XyYtQVOnJfp7KOrKwlleslQYJl7g~~" target=3D"_blank" rel=3D"no=
+opener">Pr<span style=3D"font-size: 14px; line-height: 19.6px;">ivacy Polic=
+y</span></a></span></p> </div> </td> </tr> </tbody></table> <!--[if (!mso)&=
+(!IE)]><!--></div><!--<![endif]--> </div></div><!--[if (mso)|(IE)]></td></t=
+r></table></td><![endif]--> <!--[if (mso)|(IE)]></tr></table></td></tr></ta=
+ble><![endif]--> </div> </div></div><div class=3D"u-row-container" style=3D=
+"padding: 10px;background-color: transparent;"> <div class=3D"u-row" style=
+=3D"margin: 0 auto;min-width: 320px;max-width: 550px;overflow-wrap: break-w=
+ord;word-wrap: break-word;word-break: break-word;background-color: transpar=
+ent;"> <div style=3D"border-collapse: collapse;display: table;width: 100%;h=
+eight: 100%;background-color: transparent;"> <!--[if (mso)|(IE)]><table rol=
+e=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" borde=
+r=3D"0"><tr><td style=3D"padding: 10px;background-color: transparent;"><tab=
+le role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" w=
+idth=3D"100%"><tr style=3D"background-color: transparent;"><![endif]--> <!-=
+-[if (mso)|(IE)]><td align=3D"center" width=3D"550" style=3D"width: 550px;b=
+order-top: 0px solid transparent;border-left: 0px solid transparent;border-=
+right: 0px solid transparent;border-bottom: 0px solid transparent;" valign=
+=3D"top"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0"><tr><td style=3D"padding: 0px;"><![endif]--><div=
+ class=3D"u-col u-col-100" style=3D"max-width: 320px;min-width: 550px;displ=
+ay: table-cell;vertical-align: top;"> <div style=3D"height: 100%;width: 100=
+% !important;"> <!--[if (!mso)&(!IE)]><!--><div style=3D"box-sizing: border=
+-box; height: 100%; padding: 0px;border-top: 0px solid transparent;border-l=
+eft: 0px solid transparent;border-right: 0px solid transparent;border-botto=
+m: 0px solid transparent;"><!--<![endif]--> <table style=3D"font-family:'La=
+to',sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-=
+word;word-break:break-word;padding:20px;font-family:'Lato',sans-serif;" ali=
+gn=3D"left"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" border=3D"0" style=3D"display:table !important;" data-hiv=
+e-footer-exists=3D"true"> <tbody style=3D"display:table-row-group !importan=
+t;"> <tr> <td align=3D"center"> <div class=3D"text-align:center;"> <p style=
+=3D"color: #000 !important; font-size: 10px !important; line-height: 16px !=
+important;"> You are receiving this email because you signed up with Ricksh=
+aw Stop </p> <p style=3D"color: #000 !important; font-size: 10px !important=
+; line-height: 16px !important;"> 155 Fell St, San Francisco, CA 94102, US =
+</p> <p style=3D"color: #000 !important; font-size: 10px !important; line-h=
+eight: 16px !important;"> Want to stop receiving messages from Rickshaw Sto=
+p=3F <a href=3D"https://app.hive.co/email/elt/=3Fh_sid=3Dde2e8da664-dc74fdb=
+725dc6042e0fb4aca&hash=3Dea19847fb6e03e4&next=3Dhttps%3A%2F%2Fapp.hive.co%2=
+Femail%2Funsubscribe%2Ftour%2F%3Ftour_id%3D127933%26user_id%3D146421207%26h=
+ash%3D673c84c50667339%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campai=
+gn%3Dhive_email_id_735411_rickshaw-stop-events-new-shows-for-week-of-dec-21=
+-2026" style=3D"color: #000 !important; " >Unsubscribe</a> </p> </div> </td=
+> </tr> </tbody></table> </td> </tr> </tbody></table> <!--[if (!mso)&(!IE)]=
+><!--></div><!--<![endif]--> </div></div><!--[if (mso)|(IE)]></td></tr></ta=
+ble></td><![endif]--> <!--[if (mso)|(IE)]></tr></table></td></tr></table><!=
+[endif]--> </div> </div></div> <!--[if (mso)|(IE)]></td></tr></table></td><=
+/tr></table><![endif]--> </td> </tr> </tbody> </table> <!--[if mso]></div><=
+![endif]--> <!--[if IE]></div><![endif]-->=0D=0A<img border=3D"0" width=3D"=
+1" height=3D"1" alt=3D"" src=3D"http://click.email.rickshawstop.com/q/QVATz=
+TXJaHaGZtN5_Y9W7A~~/AAJOsRA~/tfpHAw2-s6DQKOpejIuxnUpuakKHZC4Z2DSOkz8EdPx-gO=
+986kSBL6N3dnepp2v2">=0D=0A</body></html>
+--_----ndaa6cRd/XfW94iqXm3KNg===_94/2E-55734-62C792B6--
+

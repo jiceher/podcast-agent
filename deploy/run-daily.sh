@@ -1,7 +1,8 @@
 #!/bin/bash
 # Daily job: pull mail (read-only), then run the whole pipeline. Used by launchd (macOS) or cron (Linux).
-set -euo pipefail
+set -eo pipefail
 cd "$(dirname "$0")/.."
+export PYTHONPATH="$(pwd)/src:${PYTHONPATH:-}"
 mkdir -p logs
 {
   echo "=== $(date) ==="

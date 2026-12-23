@@ -1,0 +1,817 @@
+Return-Path: no-reply@bounce.leboncoin.fr
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Sat, 19 Dec 2026 10:10:52 +0100
+ (CET)
+Received: from mta249.leboncoin.fr (mx27-g26.priv.proxad.net [172.20.243.97])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id 1909F1188376
+	for <jiceher@free.fr>; Sat, 19 Dec 2026 10:10:52 +0100 (CET)
+Received-SPF: pass (mx27-g26.free.fr: domain of bounce.leboncoin.fr designates 193.164.197.249 as permitted sender) client-ip=193.164.197.249; envelope-from=no-reply@bounce.leboncoin.fr; helo=mta249.leboncoin.fr;
+Received: from mta249.leboncoin.fr ([193.164.197.249])
+	by mx1-g20.free.fr (MXproxy) with ESMTPS for jiceher@free.fr
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 bits=256);
+	Sat, 19 Dec 2026 10:10:52 +0100 (CET)
+X-ProXaD-SC: state=HAM score=20
+X-ProXaD-Cause: dmFkZTGkBOawfdmB6wFMReASraHhMJOFyjjYU+oUDa2MyV30l0bQ9g1AAe2zBM1d0dE9Zn7KbRLva3rvDRsHsa9gUHT1ymdtm86AEm8DYhmjLbzMYEiTqx5G9HUrODrJifrdyORt/77mm5ttg+S0UUGtnA+3CGksI68xHc6/gNa/6OYPH6wFJFupPKOLXIZRNKqyzkEDU0dM5nzxz3wLTAtFGUfhiiV20s7FiA+TLihLYKv59U3Zd1tzhLHveByOyZTUQh7zxBdsS8PAbhbs0zLQ0At3UCo6afsUtqf8SRbWtfqHP2dNSNUz7IMIGNe65/oLTpGVplvarxS5L3sQToHapyUkHTB/xKwr3hjHfE3XnYCit9D6atc/BULeBcZh6T94HA73NmshzOpgkPZqDNN1Ue0d9hdO9py9Sbq61bXjdYjnjFKGRebBHW4OkJ88g9ER8AW32JZcA3mAD+lA8JJFf4d4sh8wTwSqIRfY+qsHZO4YGrrBJA63TKPv0lNyuEjVNAXKVcXTjIWq3J6r0J3nyWiZGa4gnYL3pTety1vzRqWeKYVuKWtbqOjsJHku4dl1ZgUf6dMHj5ypptIrc5Ha1dyjnvKMxBguuvAi0M3jTxpDkx/t12JyFhikoLRdMOOWsc+UxiBzIqyBaA/MBdX9QVg4vr/qX117rDZnKwHtp546fA
+X-ProXaD-Context: 
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=mailers; d=leboncoin.fr;
+ h=MIME-Version:From:To:Subject:Content-Type:Message-ID:Date:From:To:Subject:
+ CC:Date; i=no.reply@leboncoin.fr;
+ bh=AoK1AW/iRHfjMYWgwxY+jgqlFPwBAcV2E8Qdq+d2E70=;
+ b=Md+yn+c7hFPBEgnfTuUWAMbUTsk2nkPcW0FziXctb3Kmlv/4vp93UnDLQMoIdEteuL5BYtZGpxSx
+   UIASmOv9jBljKXqCjK5/JHRq/1BaTw+MYhKD8jjQRqvJPRbspvArs+S+C+VIUPv6QrBqx9H24tKX
+   OzsU/M0aQA2BzdL7hL+JYqbGXGeforUcOx263f1/Qe/ziR1vUDb4kVFekjRkV/m1jdn3zEz0UGSp
+   nNdyEqumWKle/1MTgMn9bY5DhDQTg9Du2m91Wya6JtEtZV0/4ras3ZNtxpCn5QsJSKT+trJrN2mz
+   0cI06ukV3uBWoPYFS51hnWbXxSWXa9ae8jmmZg==
+Received: by mta249.leboncoin.fr id h4p51m3dj9sm for <jiceher@free.fr>; Sat, 19 Dec 2026 10:10:51 +0100 (envelope-from <no-reply@bounce.leboncoin.fr>)
+MIME-Version: 1.0
+From: "leboncoin" <no.reply@leboncoin.fr>
+To: jiceher@free.fr
+Subject: Votre virement est en route !
+Request-Id: 6bb4cebc-717d-4c0b-b5c2-926563381078
+X-job: payment_ewallet_withdraw_notification.lbc.fr
+X-Smtpapi: {"category":["emailer_payment_ewallet_withdraw_notification.lbc.fr"]}
+Content-Type: multipart/mixed; boundary="0f68fc0116a0b5ff7f0091bd8a3f1a6acc0349a7a6413f2b05da7dc14ce7"
+Message-ID: <0.0.2.B2.1DD8F98D86A3648.0@mta249.leboncoin.fr>
+Date: Sat, 19 Dec 2026 10:10:52 +0100
+X-Virtual-MTA: mta-249
+X-TUID: icEvbohOrJ92
+
+--0f68fc0116a0b5ff7f0091bd8a3f1a6acc0349a7a6413f2b05da7dc14ce7
+Content-Type: multipart/alternative; boundary="76ec310aea8f219c9330f17826be198e16fb8de4a3349bc99628871fc942"
+
+--76ec310aea8f219c9330f17826be198e16fb8de4a3349bc99628871fc942
+Content-Type: text/plain; charset="UTF-8"
+
+Bonjour,
+                                                Votre virement est en route !
+                                            
+                                        
+                                        
+                                        Le 19/12/2026 à 10:10
+                                        
+                                        
+                                            
+                                                
+                                                    
+                                                        
+                                                            Montant du virement
+                                                            180 €
+                                                        
+                                                        
+                                                        
+                                                            
+                                                            Depuis le porte-monnaie
+                                                            
+                                                        
+                                                        
+                                                            
+                                                            Vers compte bancaire FR28****3324
+                                                            
+                                                        
+                                                        
+                                                    
+                                                
+                                            
+                                        
+                                        
+                                        
+                                            
+                                                L'argent sera disponible sur votre compte bancaire sous 3 jours ouvrables (hors week-ends et jours fériés).
+                                            
+                                        
+                                        
+                                        
+                                            
+                                                Si vous n'êtes pas à l'origine de cette opération, nous vous invitons à modifier votre mot de passe et à contacter le service client au plus vite.
+                                            
+                                        
+                                        
+                                        
+                                            
+                                                En savoir plus sur la Transaction sécurisée leboncoin.
+                                            
+                                        
+                                        
+                                        
+                                            
+                                                Merci de votre confiance et à très bientôt,
+                                            
+                                        
+                                        
+                                        
+                                            L'équipe leboncoin
+                                        
+                                        
+                                        
+                                            
+                                                PS : Ceci est un email automatique, merci de ne pas y répondre. Si vous avez des questions ou souhaitez obtenir de l’aide contactez-nous ici.
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                            
+                        
+                    
+                
+                
+            
+            
+        
+    
+
+
+
+    
+      
+        
+        
+        
+      
+      
+        
+        
+          
+            
+          
+        
+        
+      
+      
+        
+        
+        
+      
+      
+        
+        
+        
+      
+      
+        
+        
+          
+            
+              
+                
+                  
+                
+                
+                  
+                
+                
+                  
+                
+              
+              
+                
+                  
+                
+                
+                  
+                
+              
+            
+          
+        
+        
+      
+      
+        
+        
+        
+      
+        
+        
+          
+            
+          
+          
+            
+          
+        
+        
+      
+      
+        
+        
+        
+      
+      
+        
+        
+          Accès à nos conditions générales d’utilisation.
+--76ec310aea8f219c9330f17826be198e16fb8de4a3349bc99628871fc942
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="fr">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="generator" content="emailer" />
+    <meta name="description" content="payment_ewallet_withdraw_notification.lbc.fr" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Nunito+Sans:400,700"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <style type="text/css">
+      * {
+        font-family: "Nunito Sans", Arial, sans-serif;
+      }
+
+      table * {
+        line-height: normal;
+        -webkit-text-size-adjust: none;
+        -moz-text-size-adjust: none;
+        -ms-text-size-adjust: none;
+        -o-text-size-adjust: none;
+        text-size-adjust: none;
+      }
+
+      table {
+        border-collapse: collapse;
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+
+      table td {
+        border-collapse: collapse;
+      }
+
+      p.welcome {
+        margin-top: 2em;
+        margin-bottom: 2.4em;
+      }
+
+      p.signature {
+        margin-top: 2em;
+        margin-bottom: 2.5em;
+        font-weight: bold;
+      }
+
+      a.discrete {
+        color: #4574a2;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      a.discrete:hover {
+        text-decoration: underline;
+      }
+
+      .strong {
+        font-weight: bold;
+      }
+
+      a.btn {
+        padding: 12px 20px;
+        display: block;
+        vertical-align: middle;
+        border-radius: 4px;
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: bold;
+        font-family: arial;
+        text-decoration: none;
+        letter-spacing: 1px;
+      }
+
+      a.btn.orange {
+        color: #ffffff;
+        background-color: #f56b2a;
+      }
+
+      a.btn.orange:hover {
+        background-color: #c0562a;
+      }
+
+      a.btn.blue {
+        color: #ffffff;
+        background-color: #3c78c8;
+      }
+
+      a.btn.green {
+        color: #1d4b00;
+        background-color: #b5e941;
+      }
+
+      a.btn.blue:hover {
+        background-color: #2d5fa0;
+      }
+
+      ul.spacious > li {
+        margin: 20px 0px 20px 20px;
+      }
+
+      .hideOnMobile {
+        display: table-cell;
+      }
+
+      .displayOnMobile {
+        display: none;
+      }
+
+      .gutter {
+        padding: 0 16px 0 16px;
+      }
+
+      .text-headline-1 {
+        font-size: 20px;
+      }
+
+      .text-display-3 {
+        font-size: 32px;
+      }
+
+      @media only screen and (max-width: 700px) {
+        .wd14,
+        *[class="wd14"] {
+          width: 14px !important;
+        }
+
+        .gbbod,
+        *[class="gbbod"] {
+          background: #ffffff !important;
+        }
+
+        .wid14,
+        *[class="wid14"] {
+          width: 16px !important;
+        }
+
+        .w100,
+        *[class="w100"] {
+          width: 100% !important;
+          clear: both;
+          float: none;
+        }
+
+        .w100pr,
+        *[class="w100pr"] {
+          width: 95% !important;
+          clear: both;
+          float: none;
+          background: #ffffff !important;
+          background-color: #ffffff;
+        }
+
+        .w100bg,
+        *[class="w100bg"] {
+          width: 100% !important;
+          clear: both;
+          float: none;
+          background: #ffffff !important;
+        }
+
+        .h16,
+        *[class="h16"] {
+          height: 16px !important;
+        }
+      }
+
+      .tableLineHeight > table * {
+        line-height: 1.4;
+      }
+
+      @media (max-width: 500px) {
+        .someNumbersTitle {
+          width: 213px !important;
+        }
+
+        .display500mw {
+          display: block !important;
+        }
+
+        .hide500mw {
+          display: none !important;
+        }
+
+        .background_header_picture {
+          background-image: none !important;
+        }
+
+        .background_shape_with_corner {
+          display: none !important;
+        }
+
+        .background_shape_with_corner_with_title {
+          height: 180px !important;
+          width: 250px !important;
+        }
+
+        .parachute_img {
+          width: 70px !important;
+          height: 100px !important;
+          margin-right: 100px !important;
+        }
+
+        .classifiedad_img {
+          height: 125px !important;
+          width: 125px !important;
+          margin: 20% 20% !important;
+        }
+
+        .img_header_padding {
+          margin-right: 140px !important;
+          width: 100px !important;
+          height: 100px !important;
+        }
+
+        .floating_price {
+          margin-top: 55px !important;
+        }
+
+        .header_title,
+        .header_title_at_top,
+        .header_right_block {
+          display: block !important;
+          padding-bottom: 5px !important;
+        }
+
+        .header_title_at_top {
+          padding-right: 20px;
+        }
+
+        .header_right_block_with_title {
+          display: block !important;
+        }
+
+        .header_right {
+          display: block !important;
+          padding-left: 0 !important;
+          text-align: center !important;
+        }
+
+        .confetti_padding {
+          padding-left: 25px !important;
+        }
+
+        .padding_table {
+          border-collapse: separate;
+          border-spacing: 15px 0;
+        }
+
+        .title_in_header {
+          margin-right: 100px !important;
+        }
+
+        .li_elem_mondial_relay {
+          margin-left: 10px !important;
+        }
+
+        .fake_column {
+          display: none !important;
+        }
+
+        .confetti_shape {
+          height: 150px !important;
+          width: 200px !important;
+        }
+
+        .classifiedAdTitle {
+          width: 160px !important;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .header_title,
+        .header_title_at_top,
+        .header_logo {
+          padding-left: 0 !important;
+        }
+
+        .header_title {
+          padding-top: 20px !important;
+        }
+
+        .footer_content,
+        .header_content {
+          padding-left: 20px !important;
+        }
+
+        .footer_content {
+          padding-right: 20px !important;
+        }
+
+        .text_block {
+          padding-left: 15px !important;
+          padding-right: 15px !important;
+        }
+
+        .hideOnMobile {
+          display: none;
+        }
+
+        .displayOnMobile {
+          display: table-cell;
+        }
+
+        .show700 {
+          display: table !important;
+        }
+      }
+
+      .padded {
+        padding: 0 24px 0 24px;
+      }
+
+      @media (max-width: 590px) {
+        .headerHorizontalSpacing {
+          height: 22px;
+        }
+      }
+
+      @media (min-width: 590px) {
+        .headerHorizontalSpacing {
+          height: 37px;
+        }
+
+        .gutter {
+          padding: 0 40px 0 40px;
+        }
+
+        .text-headline-1 {
+          font-size: 24px;
+        }
+
+        .text-display-3 {
+          font-size: 40px;
+        }
+      }
+
+      @media (min-width: 700px) {
+        .lateralMarginHeader {
+          width: 36px;
+        }
+      }
+    </style>
+  </head>
+
+<body style="font-family: Arial;margin:0; text-align:center; background:#f7f8f9; height:100%;"
+  class="tableLineHeight w100">
+  <table class="w100" width="700" style="font-family: arial; margin: 32px auto 0; background-color: #fff; border: 1px solid #E0E6F0; border-bottom:none;">
+    <tr>
+      <td height="60" styles="width:100%;"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="header_logo" styles="width:100%;">
+        <a href="https://www.leboncoin.fr" title="leboncoin" target="_blank" style="text-decoration: none;">
+          <img src="https://img8.leboncoin.fr/Emails_contact/logo-lbc.png" alt="leboncoin"
+            style="display: block; width: 164px; height: auto;padding-left: 40px;" class="Logo_Lbc header_content" />
+        </a>
+      </td>
+      <td></td>
+    </tr>
+    <tr>
+      <td height="40" styles="width:100%;"></td>
+      <td></td>
+    </tr>
+
+
+<tr>
+    <td style="margin: 0; padding: 0;" align="center">
+        
+        <table class="w100" summary="" style="margin: 0; padding: 0; background-color: #ffffff !important;" width="700" cellspacing="0" cellpadding="0" border="0" bgcolor="#ffffff" align="center">
+            <tbody>
+            <tr>
+                <td width="16"></td>
+                <td>
+                    <table class="w100" summary=""
+                        style="margin: 0 auto; background-color: #ffffff !important;"
+                        width="590" cellspacing="0" cellpadding="0" border="0" bgcolor="#ffffff"
+                        align="center">
+                        <tbody>
+                            <tr style="font-family: Arial; font-size: 0.88rem;">
+                                <td style="padding-top: 40px;">
+                                    <table class="w200" cellspacing="0" cellpadding="0" border="0">
+                                        <tbody>
+                                        <tr>
+                                            <td style="
+                                                font-family: Arial;
+                                                font-size: 1.25rem;
+                                                font-style: normal;
+                                                font-stretch: normal;
+                                                line-height: 1.2;
+                                                letter-spacing: normal;
+                                                color: #1a1a1a;
+                                                vertical-align: top;
+                                            ">
+                                                <p style="margin: 0;">Bonjour,</p>
+                                                <p style="
+                                                    font-family: Arial, Arial-BoldMT;
+                                                    font-weight: bold;
+                                                    font-style: normal;
+                                                    font-stretch: normal;
+                                                    margin: 16px 0 0;
+                                                ">Votre virement est en route !</p>
+                                            </td>
+                                        </tr>
+                                        <tr><td height="16"></td></tr>
+                                        <tr><td><p style="font-size: 0.88rem; margin: 16px 0 0;">Le 19/12/2026 à 10:10</p></td></tr>
+                                        <tr><td height="16"></td></tr>
+                                        <tr>
+                                            <td style="padding: 0; font-family: arial; font-size: 14px; color: #1a1a1a;">
+                                                <div style="border-radius: 4px; border: 1px solid #CAD1D9;">
+                                                    <table style="table-layout:fixed; width: 100%;">
+                                                        <tr>
+                                                            <td height="35" style="border-bottom: 1px solid #CAD1D9; font-size: 0.88rem;font-weight: bold;color: #1a1a1a;font-family: Arial;padding-left: 16px;padding-top: 16px;padding-bottom: 13px;">Montant du virement</td>
+                                                            <td height="35" width="33%" style="border-bottom: 1px solid #CAD1D9; font-weight: bold; color: #ff6e14; font-family: Arial; padding-right: 25px; text-align: right;">180 €</td>
+                                                        </tr>
+                                                        <tr><td height="8"></td></tr>
+                                                        <tr height="35" style="font-size: 0.88rem; color: #1a1a1a; font-family: Arial;" >
+                                                            <td style="padding-left: 16px;" colspan="2">
+                                                            Depuis le porte-monnaie
+                                                            </td>
+                                                        </tr>
+                                                        <tr style="font-size: 0.88rem; color: #1a1a1a; font-family: Arial;">
+                                                            <td style="padding-left: 16px;" colspan="2">
+                                                            Vers compte bancaire FR28****3324
+                                                            </td>
+                                                        </tr>
+                                                        <tr><td height="16"></td></tr>
+                                                    </table>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr><td height="32"></td></tr>
+                                        <tr style="font-size: 0.88rem;">
+                                            <td>
+                                                <p style="margin: 0;">L'argent sera disponible sur votre compte bancaire sous <strong>3 jours ouvrables</strong> (hors week-ends et jours fériés).</p>
+                                            </td>
+                                        </tr>
+                                        <tr><td height="32"></td></tr>
+                                        <tr style="font-size: 0.88rem;">
+                                            <td>
+                                                <p style="padding: 24px; background-color: #FEF0E9;">Si vous n'êtes pas à l'origine de cette opération, nous vous invitons à modifier votre mot de passe et à <a href="https://assistance.leboncoin.info/hc/fr/requests/new?ticket_form_id=360002126100&utm_source=email_wallet&utm_medium=email&utm_campaign=tentative_fraude_paiement" style="color: #1a1a1a">contacter le service client</a> au plus vite.</p>
+                                            </td>
+                                        </tr>
+                                        <tr><td height="32"></td></tr>
+                                        <tr style="font-size: 0.88rem;">
+                                            <td>
+                                                <p><a href="https://assistance.leboncoin.info/hc/fr/articles/360000036000" style="text-decoration: none; color: #4183D7">En savoir plus</a> sur la Transaction sécurisée leboncoin.</p>
+                                            </td>
+                                        </tr>
+                                        <tr><td height="32"></td></tr>
+                                        <tr style="font-size: 0.88rem;">
+                                            <td>
+                                                Merci de votre confiance et à très bientôt,
+                                            </td>
+                                        </tr>
+                                        <tr><td height="32"></td></tr>
+                                        <tr style="font-size: 0.88rem;">
+                                            <td style="font-family: Arial, Arial-BoldMT; font-weight: bold;">L'équipe leboncoin</td>
+                                        </tr>
+                                        <tr><td height="32"></td></tr>
+                                        <tr style="font-size: 0.88rem;">
+                                            <td>
+                                                PS : Ceci est un email automatique, merci de ne pas y répondre. Si vous avez des questions ou souhaitez obtenir de l’aide <a href="https://assistance.leboncoin.info/hc/fr" style="color: #1a1a1a">contactez-nous ici</a>.
+                                            </td>
+                                        </tr>
+                                        <tr><td height="40"></td></tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+                <td width="16"></td>
+            </tr>
+            </tbody>
+        </table>
+    </td>
+</tr>
+
+<table class="w100" summary="" style="margin: auto;background-color:#373b3f;" width="700" cellspacing="0" cellpadding="0" border="0"
+    align="center">
+    <tbody>
+      <tr>
+        <td width="40"></td>
+        <td height="32"></td>
+        <td width="40"></td>
+      </tr>
+      <tr>
+        <td width="40"></td>
+        <td>
+          <a href="https://www.leboncoin.fr" title="leboncoin" target="_blank" style="text-decoration: none;">
+            <img src="https://img8.leboncoin.fr/Emails_contact/logo-lbc-white.png" alt="leboncoin"
+              style="display: block;" height="30" border="0" />
+          </a>
+        </td>
+        <td width="40"></td>
+      </tr>
+      <tr>
+        <td width="40"></td>
+        <td height="24" style="border-bottom: 1px solid #5d6063"></td>
+        <td width="40"></td>
+      </tr>
+      <tr>
+        <td width="40"></td>
+        <td height="24"></td>
+        <td width="40"></td>
+      </tr>
+      <tr>
+        <td width="40"></td>
+        <td>
+          <table width="100%" align="left" height="40">
+            <tr>
+              <td width="92" height="24">
+                <a href="https://www.facebook.com/leboncoin-1565057520410527/" title="Facebook" target="_blank"
+                  style="text-decoration: none; border: none; display: inline-block; vertical-align: middle;">
+                  <img src="https://img8.leboncoin.fr/Emails_contact/facebook.png" class="wautoh" alt="Facebook"
+                    style="display: block; line-height: normal; font-family: Arial; font-size: 12px;" width="24"
+                    height="24" border="0" />
+                </a>
+                <a href="https://twitter.com/leboncoin?lang=fr" title="Twitter" target="_blank"
+                  style="text-decoration: none; border: none; display: inline-block; vertical-align: middle; margin: 0 5px;">
+                  <img src="https://img8.leboncoin.fr/Emails_contact/twitter_x.png" class="wautoh" alt="Twitter"
+                    style="display: block; line-height: normal; font-family: Arial; font-size: 12px;" width="24"
+                    height="24" border="0" />
+                </a>
+                <a href="https://www.instagram.com/leboncoin/?hl=fr" title="Instagram" target="_blank"
+                  style="text-decoration: none; border: none; display: inline-block; vertical-align: middle;">
+                  <img src="https://img8.leboncoin.fr/Emails_contact/instagram.png" alt="Instagram"
+                    style="display: block; line-height: normal; font-family: Arial; font-size: 12px;"
+                    class="wautoh" width="24" height="24" border="0" />
+                </a>
+              </td>
+              <td width="auto" style="line-height: '40px'; text-align:right;" class="hideOnMobile">
+                <a href="https://itunes.apple.com/fr/app/leboncoin/id484115113?mt=8" title="Apple Store"
+                  target="_blank" style="text-decoration: none; border: none; display: inline-block; vertical-align: middle;">
+                  <img src="https://img8.leboncoin.fr/Emails_contact/app_store_icon.png" class="wautoh"
+                    alt="Apple Store"
+                    style="line-height: normal; font-family: Arial; font-size: 12px;" width="115"
+                    height="35" border="0" />
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=fr.leboncoin&hl=fr" title="Google Play"
+                  target="_blank" style="text-decoration: none; border: none; display: inline-block; vertical-align: middle;">
+                  <img src="https://img8.leboncoin.fr/Emails_contact/google_play_icon.png" class="wautoh"
+                    alt="Google Play"
+                    style="line-height: normal; font-family: Arial; font-size: 12px;" width="117"
+                    height="35" border="0" />
+                </a>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td width="40"></td>
+      </tr>
+      <tr class="displayOnMobile">
+        <td width="40"></td>
+        <td height="24"></td>
+        <td width="40"></td>
+      </tr>
+        <td width="40"></td>
+        <td width="auto" style="line-height: '40px';" class="displayOnMobile">
+          <a href="https://itunes.apple.com/fr/app/leboncoin/id484115113?mt=8" title="Apple Store"
+            target="_blank" style="text-decoration: none; border: none; display: inline-block; vertical-align: middle;">
+            <img src="https://img8.leboncoin.fr/Emails_contact/app_store_icon.png" class="wautoh"
+              alt="Apple Store"
+              style="line-height: normal; font-family: Arial; font-size: 12px;" width="115"
+              height="35" border="0" />
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=fr.leboncoin&hl=fr" title="Google Play"
+            target="_blank" style="text-decoration: none; border: none; display: inline-block; vertical-align: middle;">
+            <img src="https://img8.leboncoin.fr/Emails_contact/google_play_icon.png" class="wautoh"
+              alt="Google Play"
+              style="line-height: normal; font-family: Arial; font-size: 12px;" width="117"
+              height="35" border="0" />
+          </a>
+        </td>
+        <td width="40"></td>
+      </tr>
+      <tr>
+        <td width="40"></td>
+        <td height="24"></td>
+        <td width="40"></td>
+      </tr>
+      <tr>
+        <td width="40" height="16"></td>
+        <td
+          height="16"
+          style="font-family: arial, 'sans-serif'; font-size: 14px; line-height: 16px; font-weight: normal; color: white;">
+          <a href="https://www.leboncoin.fr/dc/cgu/" style="color:white;line-height:0;">Accès à nos conditions générales d’utilisation.</a>
+        </td>
+        <td width="40" height="16"></td>
+      </tr>
+      <tr>
+        <td width="40"></td>
+        <td height="32"></td>
+        <td width="40"></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+--76ec310aea8f219c9330f17826be198e16fb8de4a3349bc99628871fc942--
+
+--0f68fc0116a0b5ff7f0091bd8a3f1a6acc0349a7a6413f2b05da7dc14ce7--

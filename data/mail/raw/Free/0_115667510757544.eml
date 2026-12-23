@@ -1,0 +1,521 @@
+Return-Path: maccount@microsoft.com
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Mon, 21 Dec 2026 20:37:37 +0100
+ (CET)
+Received: from CY3PR05CU001.outbound.protection.outlook.com (mx27-g26.priv.proxad.net [172.20.243.97])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id 7B29F7D0A38
+	for <jiceher@free.fr>; Mon, 21 Dec 2026 20:37:36 +0100 (CET)
+Received-SPF: pass (mx27-g26.free.fr: domain of microsoft.com designates 40.93.6.87 as permitted sender) client-ip=40.93.6.87; envelope-from=maccount@microsoft.com; helo=CY3PR05CU001.outbound.protection.outlook.com;
+Received: from CY3PR05CU001.outbound.protection.outlook.com ([40.93.6.87])
+	by mx1-g20.free.fr (MXproxy) with ESMTPS for jiceher@free.fr
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 bits=256);
+	Mon, 21 Dec 2026 20:37:36 +0100 (CET)
+X-ProXaD-SC: state=HAM score=70
+X-ProXaD-Cause: dmFkZTGipftAzFKW+KI7U9HRoc5zpdpI+1tuMtNozVZk/hgTDXc3eKUuKiDGPGCr80y31/NzlyGcfYnTmRnK4z/7OFYwhRJwg3nKviOZ/wu1d3orsdsEquR3MD+QBSCNW+7IwUFIuwKsLFeUpfA68a9yPq2VfUoMeaGyP7opCql6D5GTbwCv8l79WAjyfGmhfLneVrz6FvWjnPijFtiC4tx4YMDC8MgJIN/v/7gQt6BkBllfcYkNmZ8VCcWhQuAm9BgflZcQtYsDPtdr4+nJFw3MCb1+pS41qVr5ASU1WE2PsnlQHKUPmYrBdUhNy3Zc+xJDZhckjW2a1iUx7lPPcMPpvxxEYaq2V9c5PKjoXj+a5FCWPguN+NiHiRDIB/F3kdRxNZjrVoFuMvsc1HB3unt3w1HDCf6Z1ZPhMzN2uWI+Go9Qj+DRRTj2qdN1/L3I/dagY8d7TLvgCOe9GbYOTppboN2fVvyeaH5Pi40TGyVXbOwjVnM/pdZdcnJhEkqyty+++Z8buSMEN7KFdT3S9AwOD2eXrXDBnZ/Ajn1bdDrmuQc/agvBQanyqnVNn8Lj9aFxN164sOMCgNq0vSx8NOQyCHYVynXiVWjIXP2UxkV7cV6V+3lpbdHn8YAjQ3MlGCJMBAoCc1k4cf3nfrhkqDrQ56zkeEOdvqzCI9xDWXOeSgRtyA
+X-ProXaD-Context: 
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=EHYMGpAC3xKOgKNvj8btZhd3xq69KWj40t/n9YAab2zH6A1KJuwBzkWndI00XvBn64Va5+pQwJJ4OhTmT/lV+BPhCOwk7V/hXqR08dnGUXVNCr+f2hHKloDyZLcoxYgHDcB5cqFQo7FBkvAsm1sroskpjL2bAHNspiv+Lt/lD4g911P5n2Og7W6HrVCVmLBbsl3cVqnh9qXJnNvRtaVzruG7aTkx5FYmWfihJGk06LiGo7zZAOwptuF8Dc7gJdvnQEuP8y4D9wjQilbk9h63b+be0J5Dwp0l1Ocj4p9I5PNO64cpdIhIPgAbVThJQcV3svtaynskr8nGulRabi1mzg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=D+F30zsS7T/SF7q/St25BjQIrj/uadfdjPWMfogxNF8=;
+ b=kh4OCxNqJMNlTW0XYmvDJ56SX+MMgVx3JOm1//PJxpgHqSTpCL2NHN8+vHhhS4LIX8PNWIfd4I9zH/PoHOD14PxlW9/4jET+Vs/F3KrIgw6uEtdPksyTlXPHvIYg8esNyjMeD3mux0VuoK058+I1b4w5wDDlY73TC0RGAsZX0U3STN8wP8VsT6nmydpr7VEpuLi9KE/7cSRvLfCTMAuQgvs0Erx1IP/fL6CVMUpXO3E2MtfC3yCCLha7lGIG0l1FR42bzDBeUm1kYOgqECHPxVgTqMc050q3t4mR3QR+eUiC+lKRq9a9S+kVMjnAyD4K959Q/SqoGVLolUUsQ2piRQ==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none;
+ dkim=none; arc=none
+Received: from substrate.office.com (2603:10b6:8:55::27) by
+ DSVPR10MB997960.namprd10.prod.outlook.com with HTTP via
+ DS7PR03CA0350.NAMPRD03.PROD.OUTLOOK.COM; Mon, 21 Dec 2026 19:37:34 +0000
+DKIM-Signature: v=1; a=rsa-sha256; d=microsoft.com; s=s1024;
+	c=relaxed/relaxed; t=1797881854; h=from:to:cc:subject:date:messageid;
+	bh=D+F30zsS7T/SF7q/St25BjQIrj/uadfdjPWMfogxNF8=;
+	b=pzu/hD0UxN8DIAAlR7vs30Sc1EiRt59whxESK0KSdAXas7nMYeeXnX9pR8K23M8uMBHVomqlfk2
+	DBih4VY3Q/usVhD411A+mPLigQd0mzP9Ah4XUVq05BVEYOvJgmzOgwNhU2F8k0KB/mT5i7Yr9yX4z
+	d4mO5FTPqCi9glrRymg=
+From: Microsoft Cashback <maccount@microsoft.com>
+To: jiceher@free.fr
+Subject: Votre mise =?utf-8?b?w6A=?= jour de remises en argent
+Date: Mon, 21 Dec 2026 19:37:34 +0000
+Message-ID: <[655015248fc1446cbe03d056173e35d7-JFZGS42DN5WW25LONFRWC5DJN5XFA3DBORTG64TNFVIHE33EFVBEYMSQPRGWSY3SN5ZW6ZTUINQXG2DCMFRWW7CDMFZWQYTBMNVVOZLMMNXW2ZL4IV4G6U3NORYA====@microsoft.com]>
+X-MS-Iris-MetaData: =?utf-8?q?{=22Type=22=3Anull=2C=22Fields=22=3A{=22InstanceID=22=3A=2265501524-8fc1-446c-be03-?=
+ =?utf-8?q?d056173e35d7=22=2C=22ActivityID=22=3A=2200000000-0000-0000-0000-000000000?=
+ =?utf-8?q?000=22}}?=
+MIME-Version: 1.0
+X-TsbHttpDeliveryResponseType: Success
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+X-MS-PublicTrafficType: Email
+client-request-id: 65501524-8fc1-446c-be03-d056173e35d7
+request-id: 65501524-8fc1-446c-be03-d056173e35d7
+X-MS-TrafficTypeDiagnostic: DSVPR10MB997960:EE_ICP
+X-MS-Exchange-SenderADCheck: 0
+X-MS-Exchange-AntiSpam-Relay: 0
+X-Microsoft-Antispam:
+	BCL:0;ARA:13230040|69100299015|61400799027|376014|7149299003|7049299003|3109299003|19003699004|18002099003|16102099003|10067099003|7146999003|8096899003|261019125427099003|261019143827099003|261019141927099003|261019132127099003|261026121527099003|261022113327099003|261022115727099003|261022105027099003|261028144727099003|261026140227099003|56012099006|15920700032;
+X-Microsoft-Antispam-Message-Info:
+	dszu0NG6eH5jSgATpcIK/HKeqDXe4P/k3sxzPM4brLuU8R1HrafxGhlM08KmFNA2TRu7R7snVPVWV1TmqUSCwpidxXpJWzlfgtw2GjcwErYwChjmnfxvSNtuqlx9IKcfoEBzyI3plzRoxR43umnIhT3lR6n7/klZYlpWppV3w8srI6G8QXlT5hJnC1Gy38DiLXqQdy1E5SLx/Pha2RSIB/EFvlQrjucObFLs9u9d8sbCAVi6NpqpY8ORTjTOG+ZtUbxXheZ1EfRKIdz1fR2+WI8KNrSmo11wzz9vq+ILmiH4ERbMyyg9vwpfNVp87vf7hPSR2n8G+lnFtgLd8sy8vt6YzEk2mH91Ewzlv8jrfZDq19G5Dq3r0yPD8BarueiXxpSIQ/H2/Pjfl9LcCShWTaOlTEByvlMXimvexxAva/Fi+shpJysXryBVuN+f9ofsUwfL5MKmf5husyw9U1pfpLyIkQrM2EmkVAzUyAf2guQUw9oY2pTiGarzOydt6R/S/zY7MJl+tZ11SlDE0I2HU0easHONad2/o6NMVP8ta+ljOuvsfNH3Mp10k3oONNavgOqmDKVDkTeuU3TzQmIBr9cxJ69bf3TMBOBRSxJgyenLqe8dm5zOB5Q0iiD1OM2E
+X-Forefront-Antispam-Report:
+	CIP:255.255.255.255;CTRY:;LANG:fr;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:;PTR:;CAT:NONE;SFS:(13230040)(69100299015)(61400799027)(376014)(7149299003)(7049299003)(3109299003)(19003699004)(18002099003)(16102099003)(10067099003)(7146999003)(8096899003)(261019125427099003)(261019143827099003)(261019141927099003)(261019132127099003)(261026121527099003)(261022113327099003)(261022115727099003)(261022105027099003)(261028144727099003)(261026140227099003)(56012099006)(15920700032);DIR:OUT;SFP:1020;
+X-MS-Exchange-AntiSpam-MessageData-ChunkCount: 1
+X-MS-Exchange-AntiSpam-MessageData-0:
+	2aZsq2uzhWRmTuvY7ZJ7zUt7r4bQMKcKCnD1fq0XtOm9ZYgRUxj66S9C2w5DoYhmt9PExYZp5ZKXAmUwD72WzzJz5H33DMMDBGUYg8GCS3X7YG01opgwE6FTNIy8kXybkD4d7qGA5bRUtt00ZftZGJI8U5upkN7Om7+J3njf//D0jV9sjhl5JpZKfxIqh1D2xtOY6+BnwDKfrmjGVimAjtTtciEA0vt4igh5EC5dsT2roUFND4jzxx+VmMrCuj2TfENRbqxAHEiRXMJQLFul13z/avlqUR7UJKAg28puzb690P5ULDsdULLHE5JTER/bTPdzy1EgBWduS/YWHUsxUOU3jtr+6eOpH+XHyFch8Xy7pfp6d3kuwoxWru9y+Z3U/mlGoJrzLYcha4HgNwF70/zUh2kIPWerNYCjh0Vi5QRm9dlyONH2akaAfgWuoY2JMVMqB7cCWE8BvFn72fr6Y4HrGWYSO3jQfU1wcAaePmOMSgDcCNVdbLZOrvwhEj92Qx+R5N/3EbJsvkzdUXWHIDtCKvkDMxHBIx8h2gF6pCbBUeY/urJqOszpmMXtL2+kx7o9vXyO+WYjZhsbEC2E9i6S/+8oVVR1NI7lL3Sj2s4m2VKLoh5M5m5/8VRxdS2XAZJhY+a9+jSuvmGogQ2QD/KTqs216LC43nSVyeDkiyjafpw9pgb7rf2JjKsEqZ4a2pX2HI+38k0J9yM8HDwWjDh0SUrnE5GT5vRFu9vDseAwb8Eyv+7wqfVQKWiNyi5B45IblLRPRLLLhuylCpoIieQwJM0hYMoXVpQLxsclDO5nKQWRWeA07tCqSoy1Tkdn
+X-OriginatorOrg: ideasprod04.microsoft.com
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: HttpSubmission-DSVPR10MB997960
+X-MS-Exchange-CrossTenant-Id: 411ca7db-1b8b-4c3e-8589-e4ea7d89aaf9
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 21 Dec 2026 19:37:34.2003 (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id:
+	5997f598-a896-4a4a-5fb8-08df5f99dc68
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DSVPR10MB997960
+X-TUID: cJf7fZM7IHdv
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset=3D"utf-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1=
+" />
+  <meta name=3D"x-apple-disable-message-reformatting" />
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+  <title>Votre mise &#224; jour de remises en argent</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    table, td, div, h1, p {
+      font-family: Segoe UI, sans-serif;
+    }
+    @media screen and (min-width: 401px) {
+      .hello {
+        padding: 0 100px 4px !important;
+      }
+      .amount {
+        padding: 0 100px 20px !important;
+      }
+      .balance {
+        padding: 0px 100px 20px !important;
+      }
+    }
+    @media screen and (max-width: 400px) {
+      .main-content {
+        height: 488px !important;
+      }
+      .image {
+        padding: 33px 0 26px !important;
+      }
+      .hello {
+        padding: 0 20px 4px !important;
+      }
+      .amount {
+        padding: 0 20px 16px !important;
+        font-size: 24px !important;
+        line-height: 32px !important;
+      }
+      .balance {
+        padding: 0 20px 40px !important;
+        font-size: 16px !important;
+        line-height: 21.28px !important;
+      }
+      .button {
+        padding: 0 0 40px 0 !important;
+      }
+    }
+    @media screen and (max-width: 582px) {
+      .header {
+        line-height: 32px !important;
+      }
+      .three-col .column {
+        max-width: 310px !important;
+      }
+      .card {
+        padding: 10px 0 !important;
+      }
+      .var-col .col-img {
+        max-width: 100px !important;
+        padding: 0 !important;
+      }
+      .var-col .col-icon {
+        max-width: 50px !important;
+      }
+      .var-col .col-num {
+        max-width: 50px !important;
+        padding: 0 !important;
+      }
+      .var-col .col-text {
+        max-width: 125px !important;
+        padding: 0 !important;
+        text-align: left !important;
+      }
+      .var-col .col-desc {
+        width: 228px !important;
+        padding-left: 10px !important;
+        text-align: left !important;
+      }
+    }
+    @media screen and (min-width: 583px) {
+      .three-col .column {
+        max-width: 168px !important;
+      }
+    }
+  </style>
+</head>
+<body style=3D"margin: 0; padding: 0;">
+    <div hidden style=3D"font-size:0px; line-height: 1px; mso-line-height-r=
+ule: exactly; display: none; max-width: 0px; opacity: 0; overflow: hidden; =
+mso-hide: all;">
+      Votre mise &#224; jour de remises en argent - Bienvenue julien !
+    </div>
+ =20
+  <table role=3D"presentation" style=3D"width: 100%; border-collapse: colla=
+pse; border: 0; border-spacing: 0;">
+    <tr>
+      <td align=3D"center" style=3D"padding: 0;">
+        <table role=3D"presentation" style=3D"max-width: 600px; border-coll=
+apse: collapse; border: 0; border-spacing: 0; text-align: center">
+          <tr>
+            <td align=3D"center" style=3D"padding: 0; height: 65px;">
+              <!--[if gte mso 9]>
+              <style>
+              #microsoft_bing_rebates_logo { width: 279px; height: 30px; }
+              </style>
+              <![endif]-->
+              <img id=3D"microsoft_cashback_logo" width=3D"279" height=3D"3=
+0" src=3D"https://rewards.bing.com/rewardscdn/images/rewards/membercenter/m=
+issions/Rebates/email/microsoft_cashback_logo.png" alt=3D"Remise en argent =
+Microsoft" />
+            </td>
+          </tr>
+
+          <tr>
+            <td style=3D"padding: 0; line-height: 11px; height: 11px; mso-l=
+ine-height-rule: exactly; background: #E5E5E5;">&nbsp;</td>
+          </tr>
+
+          <tr>
+            <td style=3D"padding: 0; background: #00809D; height: 50px; col=
+or: #FFFFFF; font-size: 14px; font-weight: 400; letter-spacing: 0.1em; text=
+-transform: uppercase;">
+              Votre mise &#224; jour de remises en argent
+            </td>
+          </tr>
+
+          <tr>
+            <td class=3D"main-content" style=3D"padding: 0; background: #F3=
+FDFF; height: 508px;">
+              <table role=3D"presentation" style=3D"width: 100%; border-col=
+lapse: separate; border: 0; border-spacing: 0; text-align: center;">
+                <tr>
+                  <td class=3D"image" align=3D"center" style=3D"padding: 30=
+px 0; max-width: 600px;">
+                    <img width=3D"312" style=3D"margin: 0; border: 0; paddi=
+ng: 0; display: block;"
+                      src=3D"https://rewards.bing.com/rewardscdn/images/rew=
+ards/membercenter/missions/Rebates/email/welcome_email_banner_image.png"
+                      alt=3D"Argent volant" />
+                  </td>
+                </tr>
+                <tr>
+                    <td class=3D"hello" style=3D"padding: 0 10% 4px; font-s=
+ize: 18px; font-weight: 600; line-height: 24px;">
+                      Bonjour julien!
+                    </td>
+                </tr>
+                <tr>
+                  <td class=3D"amount" style=3D"padding: 0 10% 20px; font-s=
+ize: 36px; font-weight: 700; line-height: 44px;">
+                    Achetez avec Microsoft et gagnez de l&#39;argent en ret=
+our
+                  </td>
+                </tr>
+                <tr>
+                  <td class=3D"balance" style=3D"padding: 0 10% 60px; font-=
+size: 14px; font-weight: 400; line-height: 20px;">
+                    Vous pouvez maintenant gagner de l&#39;argent en utilis=
+ant Microsoft Cashback. Connectez-vous simplement et recherchez l&#39;&#233=
+;tiquette de remise en argent lorsque vous magasinez.
+                  </td>
+                </tr>
+                <tr>
+                  <td class=3D"button" align=3D"center" style=3D"padding: 0=
+ 0 60px 0;">
+                    <table cellspacing=3D"0" cellpadding=3D"0">
+                      <tr>
+                        <td style=3D"height: 30px; border-radius: 2px; text=
+-decoration: none; text-decoration-color: #00809D; text-decoration-line: no=
+ne; font-family: Roboto, sans-serif;" bgcolor=3D"#00809D">
+                          <a href=3D"https://www.bing.com/rebates/faq" targ=
+et=3D"_blank" style=3D"border-radius: 2px; border: 5px solid #00809D; borde=
+r-width: 5px 11px; color: #FFFFFF; text-decoration: none; text-decoration-c=
+olor: #00809D; text-decoration-line: none; display: inline-block; cursor: p=
+ointer; text-align: center; vertical-align: middle;">
+                            <span style=3D"padding: 0; color: #FFFFFF; font=
+-size: 14px; font-weight: 400;">
+                              En savoir plus
+                            </span>
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"padding: 0 0 80px;">
+                    <div class=3D"three-col" style=3D"text-align: center; f=
+ont-size: 0;">
+                      <!--[if mso]>
+                      <table role=3D"presentation" width=3D100%>
+                      <tr>
+                      <td style=3D"width: 33%; padding: 10px;" valign=3D"mi=
+ddle">
+                      <![endif]-->
+                      <div class=3D"column" style=3D"width: 100%; max-width=
+: 168px; height: 100%; padding: 4px; display: inline-block; vertical-align:=
+ middle;">
+                        <div class=3D"card" style=3D"background-color: #FFF=
+FFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.12);">
+                          <div class=3D"var-col" style=3D"text-align: cente=
+r; font-size: 0;">
+                            <!--[if mso]>
+                            <table role=3D"presentation" width=3D100%>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-img" style=3D"width: 100%; pa=
+dding: 30px 0 12px; display: inline-block; vertical-align: middle;">
+                              <img width=3D"100" src=3D"https://rewards.bin=
+g.com/rewardscdn/images/rewards/membercenter/missions/Rebates/email/search_=
+bing_icon.png" alt=3D"Ic=C3=B4ne de recherche Bing" />
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-num" style=3D"width: 100%; pa=
+dding: 0 0 9px; display: inline-block; vertical-align: middle;">
+                              <span style=3D"font-size: 26px; font-weight: =
+600; line-height: 34.58px;">
+                                1
+                              </span>
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-text" style=3D"width: 125px; =
+padding: 0 0 43px; display: inline-block; vertical-align: middle;">
+                              <span style=3D" font-size: 12px; font-weight:=
+ 400; line-height: 16px;">
+                                Naviguez avec Edge, recherchez avec Bing
+                              </span>
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            </table>
+                            -->
+                          </div>
+                        </div>
+                      </div>
+                      <!--[if mso]>
+                      </td>
+                      <td style=3D"width: 33%; padding: 10px;" valign=3D"mi=
+ddle">
+                      <![endif]-->
+                      <div class=3D"column" style=3D"width: 100%; max-width=
+: 168px; height: 100%; padding: 4px; display: inline-block; vertical-align:=
+ middle;">
+                        <div class=3D"card" style=3D"background-color: #FFF=
+FFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.12);">
+                          <div class=3D"var-col" style=3D"text-align: cente=
+r; font-size: 0;">
+                            <!--[if mso]>
+                            <table role=3D"presentation" width=3D100%>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-img" style=3D"width: 100%; pa=
+dding: 30px 0 2px; display: inline-block; vertical-align: middle;">
+                              <img width=3D"100" src=3D"https://rewards.bin=
+g.com/rewardscdn/images/rewards/membercenter/missions/Rebates/email/locate_=
+shopping_tag.png" alt=3D"Trouvez l'=C3=A9tiquette de magasinage" />
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-num" style=3D"width: 100%; pa=
+dding: 0 0 9px; display: inline-block; vertical-align: middle;">
+                              <span style=3D"font-size: 26px; font-weight: =
+600; line-height: 34.58px;">
+                                2
+                              </span>
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-text" style=3D"width: 125px; =
+padding: 0 0 27px; display: inline-block; vertical-align: middle;">
+                              <span style=3D" font-size: 12px; font-weight:=
+ 400; line-height: 16px;">
+                                Recherchez l&#39;&#233;tiquette de remise e=
+n argent pour des notifications et des offres
+                              </span>
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            </table>
+                            -->
+                          </div>
+                        </div>
+                      </div>
+                      <!--[if mso]>
+                      </td>
+                      <td style=3D"width: 33%; padding: 10px;" valign=3D"mi=
+ddle">
+                      <![endif]-->
+                      <div class=3D"column" style=3D"width: 100%; max-width=
+: 168px; height: 100%; padding: 4px; display: inline-block; vertical-align:=
+ middle;">
+                        <div class=3D"card" style=3D"background-color: #FFF=
+FFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.12);">
+                          <div class=3D"var-col" style=3D"text-align: cente=
+r; font-size: 0;">
+                            <!--[if mso]>
+                            <table role=3D"presentation" width=3D100%>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-img" style=3D"width: 100%; pa=
+dding: 30px 0 0; display: inline-block; vertical-align: middle;">
+                              <img width=3D"100" src=3D"https://rewards.bin=
+g.com/rewardscdn/images/rewards/membercenter/missions/Rebates/email/wallet_=
+icon.png" alt=3D"Ic=C3=B4ne de portefeuille" />
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-num" style=3D"width: 100%; pa=
+dding: 0 0 9px; display: inline-block; vertical-align: middle;">
+                              <span style=3D"font-size: 26px; font-weight: =
+600; line-height: 34.58px;">
+                                3
+                              </span>
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            <tr>
+                            <td align=3D"center" style=3D"width: 33%; paddi=
+ng: 10px; background-color: #FFFFFF; box-shadow: 0px 3px 6px rgba(0, 0, 0, =
+0.12);" valign=3D"middle">
+                            <![endif]-->
+                            <div class=3D"col-text" style=3D"width: 125px; =
+padding: 0 0 42px; display: inline-block; vertical-align: middle;">
+                              <span style=3D" font-size: 12px; font-weight:=
+ 400; line-height: 16px;">
+                                Faites un achat et soyez pay&#233; avec Pay=
+Pal
+                              </span>
+                            </div>
+                            <!--[if mso]>
+                            </td>
+                            </tr>
+                            </table>
+                            -->
+                          </div>
+                        </div>
+                      </div>
+                      <!--[if mso]>
+                      </td>
+                      </tr>
+                      </table>
+                      -->
+                    </div>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style=3D"padding: 0; line-height: 10px; height: 10px; mso-l=
+ine-height-rule: exactly; background: #E5E5E5;">&nbsp;</td>
+          </tr>
+
+          <tr>
+            <td style=3D"padding: 0; height: 126px;">
+              <table role=3D"presentation" style=3D"width: 100%; border-col=
+lapse: collapse; border: 0; border-spacing: 0; text-align: center;">
+                <tr>
+                  <td align=3D"center" style=3D"padding: 0;">
+                    <!--[if gte mso 9]>
+                    <style>
+                    #microsoft_logo { width: 112px; height: 24px; }
+                    </style>
+                    <![endif]-->
+                    <img id=3D"microsoft_logo" width=3D"112" height=3D"24" =
+src=3D"https://rewards.bing.com/rewardscdn/images/rewards/membercenter/miss=
+ions/Rebates/email/microsoft_logo.png" alt=3D"Microsoft" />
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"padding: 0; font-family: 'ArialMT'">
+                    <a href=3D"https://go.microsoft.com/fwlink/?LinkId=3D52=
+1839" style=3D"font-size: 10px; color: #666666;">
+                      D&#233;claration de confidentialit&#233;
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"padding: 0; color: #666666; font-family: 'Ar=
+ialMT'; font-size: 10px; line-height: 12px;">
+                    Microsoft Corporation, One Microsoft Way, Redmond, WA 9=
+8052
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html><!-- cV: VxzRUoORwE+H35ot.2.2.1.1.1.7.1 -->=

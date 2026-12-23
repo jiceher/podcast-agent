@@ -1,0 +1,197 @@
+Return-Path: 010201a29d2dbd56-30bedde3-a2da-4fb4-a752-f08247c9071d-000000@aws-bounce.vinted.fr
+Received: from zimbra75-e12.priv.proxad.net (LHLO
+ zimbra75-e12.priv.proxad.net) (172.20.243.225) by
+ zimbra75-e12.priv.proxad.net with LMTP; Tue, 22 Dec 2026 10:55:51 +0100
+ (CET)
+Received: from i79-203.smtp-out.eu-west-1.amazonses.com (mx15-g26.priv.proxad.net [172.20.243.85])
+	by zimbra75-e12.priv.proxad.net (Postfix) with ESMTP id D384D1188ABE
+	for <jiceher@free.fr>; Tue, 22 Dec 2026 10:55:50 +0100 (CET)
+Received-SPF: pass (mx15-g26.free.fr: domain of aws-bounce.vinted.fr designates 24.110.79.203 as permitted sender) client-ip=24.110.79.203; envelope-from=010201a29d2dbd56-30bedde3-a2da-4fb4-a752-f08247c9071d-000000@aws-bounce.vinted.fr; helo=i79-203.smtp-out.eu-west-1.amazonses.com;
+Received: from i79-203.smtp-out.eu-west-1.amazonses.com ([24.110.79.203])
+	by mx1-g20.free.fr (MXproxy) with ESMTPS for jiceher@free.fr
+	(version=TLSv1.2 cipher=AES128-SHA256 bits=128);
+	Tue, 22 Dec 2026 10:55:50 +0100 (CET)
+X-ProXaD-SC: state=HAM:SocialNetwork score=10
+X-ProXaD-Cause: dmFkZTGg+IZBGQHbnwVf95WwLjxC+vURLAuAanb0GURJEMTG16c7Qm/Gp02EOF2xd4qaZ/O9Up7kgmK6mY9Acm0w4c4CycZmyFrvGbbJMG7AhbZ3kYbeZVKA5H1TkHig13PyP1DNAsmjR56NfadpNtrl+DU3j9YQfvBKNJ9j3XmA2rZ2ruhkD+fdRID1FkGbzclG0rxhSPwygMCf145Dk7KE0jnTCDxMD7Lw2FiOSu5047naRqPLXyo97zVzh3p22Wyb9anKtVJyKJSf938ykQuqmvM6bvc6eVOyW3yH5VUdi/q8XAiRGYjYeS8HmlPoBWogOjiPG1uRsN9Eysru4VN1qc+oJb3Agu9PmOrFbNxn/6MqCDh7ZuMIZFNOwDuATW0dj8sHK+ff/oAeOPdNY8sSXaW48raDtCnYLDAa+hzlw5/uCOYynx/y02Sg57+qFPWKiJv4din+YIdf4HD11RXt3zOtDknAvbLPeoohP51u2Zf7JXpaFn9nFHesJgPLiutXGsn0Xh3z1pLS88E7gT+bddbx/1uGsXHrEAMH9OZKjbdxeSjadvamnNfnmK14ZDFP9/RGbv1SNa7tlp/3Cnjh3B4Dz84qgFjWk+sUS7LRatppbb9Ry4+EA+FLMQqhBF0z3zpFMaBSCWVeskvxWd7nHLyAywVKg7OzEAimsJNwBAmCmg
+X-ProXaD-Context: 
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ukyk6hgr2h4xjif5qoyziqja7k7g5yhi; d=vinted.fr; t=1797933350;
+	h=Date:MIME-Version:Message-ID:Subject:From:To:Reply-To:Content-Transfer-Encoding:Content-Type;
+	bh=yYu6NB4UJSAbNeu0ED9F5lPUxc9EvJb9jDndMZ1YDaM=;
+	b=q+WCZ867Va8c40/FkRnv72dkildeInZgPujjRXGWitdJ78azdEFj/UaqicK5DwFg
+	lfZzgcLgMr5/lT+ci6yT9s2P+Qk7Xa40aawbj/+Es+GuuSSF+9jYamEm78D8JuyrDFz
+	BwWX1UlVd8BWEA0Tvs6vkRHYO0vmIcIQQcvBH6kk=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=shh3fegwg5fppqsuzphvschd53n6ihuv; d=amazonses.com; t=1797933350;
+	h=Date:Feedback-ID:MIME-Version:Message-ID:Subject:From:To:Reply-To:Content-Transfer-Encoding:Content-Type;
+	bh=yYu6NB4UJSAbNeu0ED9F5lPUxc9EvJb9jDndMZ1YDaM=;
+	b=oWpFRNB7AX4A8q5XhsvG7KY3pWz0RLmJqvLM+TNhPYMzf1YVhTJoaneH133BGucs
+	UTqkbGLqbGRkKMOrZYpfZRDYlMSaMKy2byjda3oqIbGO5IOKN29YP4GudQmFTrjD2nb
+	KLc2Y6coer9wdy7+02pnrg1Oi1U6Zp1j+OYueU5I=
+Date: Tue, 22 Dec 2026 09:55:50 +0000
+Feedback-ID: ::1.eu-west-1.QOzjNwxJtlDcPj1T2b+NJY3x2BmLrUAayYYkSNgKC8I=:AmazonSES
+MIME-Version: 1.0
+Message-ID: <010201a29d2dbd56-30bedde3-a2da-4fb4-a752-f08247c9071d-000000@eu-west-1.amazonses.com>
+Subject: Ton article s'est vendu !
+From: =?UTF-8?Q?L=27=C3=A9quipe_Vinted?= <no-reply@vinted.fr>
+To: jiceher@free.fr
+Reply-To: =?UTF-8?Q?L=27=C3=A9quipe_Vinted?= <no-reply@vinted.fr>
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+X-SES-Outgoing: 2026.12.22-24.110.79.203
+X-TUID: YWR5hw9hy6G+
+
+<!DOCTYPE html><html lang=3D"fr-FR"><head>
+    <meta charset=3D"utf-8"/>
+      <meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=
+=3D1"/>
+        <meta name=3D"x-apple-disable-message-reformatting"/>
+          <title>
+            E-mail Vinted
+          </title>
+          <style>
+      @media screen and (max-width: 600px) {
+        .email-container {
+          width: 100% !important;
+        }
+      }
+
+            @media screen and (max-width: 480px) {
+              .mobile-button-full-width {
+                display: block !important;
+                width: 100% !important;
+                box-sizing: border-box !important;
+              }
+
+              .mobile-button-full-width a {
+                display: block !important;
+                text-align: center !important;
+              }
+            }
+
+            @media screen and (min-width: 481px) {
+              .item-area-desktop-row {
+                display: table !important;
+              }
+
+              .item-area-mobile-stack {
+                display: none !important;
+              }
+            }
+          </style>
+        </head>
+        <body style=3D"margin:0; padding:0; background:#ffffff; font-family=
+:&#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif;"><img src=3D"https://=
+core.vinted.com/crm/email_track?correlation_id=3Df1673bb1-0624-420f-8db0-b7=
+d194b5828b&amp;crm_email_id=3D-1&amp;email_code=3DINFORM-SELLER-DEBIT-UNIFI=
+ED&amp;hash=3D63381064%3Af122f7747b0550e4ae972c1cf902bc70c0124c980edd098edb=
+1a5ba20a09f9c2" width=3D"1" height=3D"1" alt=3D""/>
+<table style=3D"border: 0; background: #ffffff;" role=3D"presentation" widt=
+h=3D"100%" cellspacing=3D"0" cellpadding=3D"0">
+<tbody>
+<tr>
+<td style=3D"padding: 24px 12px; font-family: &#39;Helvetica Neue&#39;,Helv=
+etica,Arial,sans-serif;" align=3D"center">
+<table class=3D"email-container" style=3D"max-width: 600px; border: 0; marg=
+in: 0 auto;" role=3D"presentation" width=3D"600" cellspacing=3D"0" cellpadd=
+ing=3D"0" align=3D"center"><!-- Header logo -->
+<tbody>
+<tr>
+<td style=3D"padding-bottom: 40px;"><a aria-label=3D"Vinted" href=3D"https:=
+//links.vinted.com/t/aHR0cHM6Ly93d3cudmludGVkLmZyfGYxNjczYmIxLTA2MjQtNDIwZi=
+04ZGIwLWI3ZDE5NGI1ODI4YnxGaGRaZV9kYkpzU0FpdU40S01UeEk5ajdRZlBSVVhSRjZiYkhMU=
+VFxT280PQ=3D=3D" rel=3D"noopener" target=3D"_blank"> <img style=3D"display:=
+ block; border: 0; outline: none; text-decoration: none;" role=3D"presentat=
+ion" src=3D"https://static-assets.vinted.com/vcrm/email-template-content/vi=
+nted_logo.png" alt=3D"" width=3D"86"/> </a></td>
+</tr>
+<tr>
+<td><p><strong>Bonjour jiceher,</strong></p>
+<p><strong>madeleine0612</strong> a achet=C3=A9</p>
+<table style=3D"border-collapse: collapse; margin: 12px 0 8px;" role=3D"pre=
+sentation" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+<tbody>
+<tr>
+<td style=3D"padding: 0 12px 0 0;" valign=3D"top">
+<div style=3D"position: relative; width: 48px; height: 48px; border-radius:=
+ 6px; overflow: hidden; background: #f2f2f2;"><img style=3D"display: block;=
+ width: 48px; height: 48px; object-fit: cover; border: 0; outline: none; te=
+xt-decoration: none;" src=3D"https://images1.vinted.net/t/03_01ba7_21Ph3JtX=
+icsvgDcgrFtyhf5U/150x210/f7c7af2b.jpeg?s=3D95b792757e0eba324073bd5c7d11a2d8=
+49c920de" alt=3D"Pull gris l=C3=A9ger Ted Lapidus M" width=3D"48" height=3D=
+"48"/> </div>
+</td>
+<td style=3D"padding: 0;" valign=3D"top">
+<div style=3D"font-size: 16px; line-height: 1.4; font-weight: bold; color: =
+#000000;">Pull gris l=C3=A9ger Ted Lapidus M</div>
+<div style=3D"margin-top: 2px; font-size: 16px; line-height: 1.4; font-weig=
+ht: bold; color: #000000;">3,00=C2=A0=E2=82=AC</div>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Le paiement de l&#39;acheteur sera transf=C3=A9r=C3=A9 sur ton porte-mon=
+naie Vinted une fois la commande finalis=C3=A9e.</p>
+<p></p>
+<p>Envoie cette commande sous 5=C2=A0jours.</p>
+<p>Voici la marche =C3=A0 suivre=C2=A0:</p>
+<ol>
+<li>Rends-toi dans la <a href=3D"https://links.vinted.com/t/aHR0cHM6Ly93d3c=
+udmludGVkLmZyL2luYm94LzAxYTI5ZDJhLTZiOWYtNzUyMy04MGI1LWZkNWY0MjJmNDEzMj9sPW=
+VtYWlsLmJvZHkubmV3X21zZy52aWV3JmxvZ2luPXRydWUmc291cmNlPWVtYWlsJnQ9aW4mdHlwZ=
+T1jb252ZXJzYXRpb258ZjE2NzNiYjEtMDYyNC00MjBmLThkYjAtYjdkMTk0YjU4MjhifExERWxu=
+ZDlhcUlUcDBwM3hwUl9WMGY0clAyVXpNRkhzT2dKM29MMUtSYU09" style=3D"color: #0077=
+82;">conversation</a> avec l&#39;acheteur pour g=C3=A9n=C3=A9rer le bordere=
+au d&#39;envoi.</li>
+<li>Suis les instructions sur Vinted.</li>
+<li>Si tu dois imprimer le bordereau et le coller sur le colis, veille =C3=
+=A0 ce que le ruban adh=C3=A9sif ne recouvre pas le code-barres (m=C3=AAme =
+du ruban adh=C3=A9sif transparent peut emp=C3=AAcher la lecture du code-bar=
+res). Tu peux utiliser ton propre emballage ou acheter une enveloppe ou une=
+ bo=C3=AEte.</li>
+</ol>
+<p></p>
+<p>Pense aussi =C3=A0 pr=C3=A9venir madeleine0612 d=C3=A8s que tu auras env=
+oy=C3=A9 l&#39;article.</p>
+<p> </p>
+<p>L&#39;=C3=A9quipe Vinted</p></td>
+</tr>
+<!-- Footer -->
+<tr>
+<td style=3D"padding-top: 60px;">
+<div style=3D"font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-se=
+rif; font-size: 12px; line-height: 18px; color: #666666; text-align: left;"=
+>
+<p style=3D"font-size: 12px; line-height: 18px; margin: 0px 0px 16px; color=
+: #666666;">Cet e-mail t&#39;a =C3=A9t=C3=A9 envoy=C3=A9 par Vinted, UAB, <=
+a href=3D"https://links.vinted.com/e/t/aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBz=
+L3NlYXJjaC8_YXBpPTEmcXVlcnk9VmludGVkJTJDK3J1ZStTdml0cmlnYWlsb3MrMTMlMkMrVml=
+sbml1c3xmMTY3M2JiMS0wNjI0LTQyMGYtOGRiMC1iN2QxOTRiNTgyOGJ8aEdtRG5NLVc1THg3dT=
+hiWGZFOXVielJvZzR4YjVJRnB2QVRvTk1VNHZkOD0=3D" rel=3D"noopener noreferrer" s=
+tyle=3D"color: #666666; text-decoration: none;" target=3D"_blank"><span sty=
+le=3D"color: #666666; text-decoration: none;">=C5=A0vitrigailos g. 13, LT-0=
+3228, Vilnius, Lituanie</span></a>. Nous sommes tenus de t&#39;envoyer cet =
+e-mail conform=C3=A9ment =C3=A0 nos <a href=3D"https://links.vinted.com/t/a=
+HR0cHM6Ly93d3cudmludGVkLmZyL3Rlcm1zX2FuZF9jb25kaXRpb25zfGYxNjczYmIxLTA2MjQt=
+NDIwZi04ZGIwLWI3ZDE5NGI1ODI4Ynw3U3l5a2JXSTJ3Z2kteWJJaTZyNldYaURiOG5JTlZoN2x=
+oUUJabW11d01vPQ=3D=3D" rel=3D"noopener" style=3D"color: #007782; text-decor=
+ation: underline;" target=3D"_blank">Termes et conditions</a> ou =C3=A0 d&#=
+39;autres obligations l=C3=A9gales. Pour conna=C3=AEtre tes droits et obten=
+ir des informations plus d=C3=A9taill=C3=A9es sur la fa=C3=A7on dont nous u=
+tilisons tes donn=C3=A9es personnelles, nous t&#39;invitons =C3=A0 consulte=
+r notre <a href=3D"https://links.vinted.com/t/aHR0cHM6Ly93d3cudmludGVkLmZyL=
+3ByaXZhY3ktcG9saWN5fGYxNjczYmIxLTA2MjQtNDIwZi04ZGIwLWI3ZDE5NGI1ODI4YnxBUDhO=
+cFZneGlRam82QTRETHJicDN3S01STmxCR2V4YWFpUXd5TThxS2NzPQ=3D=3D" rel=3D"noopen=
+er" style=3D"color: #007782; text-decoration: underline;" target=3D"_blank"=
+>Politique de confidentialit=C3=A9</a>.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+        </body></html>

@@ -14,6 +14,8 @@ from .collectors.location import collect_location
 from .collectors.news import collect_news
 from .collectors.quote import collect_quote
 from .collectors.weather import collect_weather
+from .collectors.outings import collect_outings
+from .collectors.spotify_playlist import collect_spotify_playlist_tracks, select_random_track
 from .config import load_config
 from .tts.normalize import normalize_for_speech
 from .tts.azure import synthesize as synthesize_azure
@@ -27,15 +29,23 @@ async def collect_all(cfg) -> dict:
     headers = {"User-Agent": "Mozilla/5.0 (podcast-agent personal use)"}
     async with httpx.AsyncClient(timeout=20, follow_redirects=True, headers=headers) as client:
         loc = collect_location(cfg)
-        names = ["weather", "news", "quote", "icloud", "mail"]
-        res = await asyncio.gather(
+        names = ["weather", "news", "quote", "icloud", "mail", "outings", "spotify"]
+        tasks = [
             collect_weather(cfg, loc, client),
             collect_news(cfg, client, None if loc.city == "votre position" else loc.city),
             collect_quote(cfg, client),
             collect_icloud(cfg, date.today()),
             asyncio.to_thread(collect_mail, cfg, make_llm(cfg.mail.llm or cfg.llm)),
-            return_exceptions=True,
-        )
+        ]
+        if cfg.outings.enabled:
+            tasks.append(collect_outings(cfg, client, loc.city))
+        else:
+            tasks.append(asyncio.sleep(0))  # Placeholder
+        if cfg.spotify.enabled:
+            tasks.append(collect_spotify_playlist_tracks(cfg, client))
+        else:
+            tasks.append(asyncio.sleep(0))  # Placeholder
+        res = await asyncio.gather(*tasks, return_exceptions=True)
     data: dict = {"date": date.today().isoformat(), "location": loc.model_dump(mode="json")}
     for name, r in zip(names, res):
         if name == "icloud" and not isinstance(r, Exception):
@@ -48,7 +58,7 @@ async def collect_all(cfg) -> dict:
         elif isinstance(r, Exception):
             log.warning("collector %s failed: %r", name, r)
             data[name] = None
-        elif r is None:
+        elif r is None or isinstance(r, float):  # asyncio.sleep returns 0.0
             data[name] = None
         else:
             data[name] = [x.model_dump(mode="json") for x in r] if isinstance(r, list) else r.model_dump(mode="json")
@@ -110,9 +120,137 @@ def _secret_command(cmd: str, name: str | None, cfg, dotenv: str = ".env") -> No
         print(f"moved {len(moved)} secrets to the OS keychain and blanked them in {f}: {', '.join(moved)}")
 
 
+async def _spotify_auth(code: str | None = None, code_verifier: str | None = None) -> None:
+    """Handle Spotify OAuth 2.0 authorization flow using PKCE method (secure, no redirect URI needed)."""
+    import webbrowser
+
+    from .collectors.spotify_playlist import (
+        SPOTIFY_ACCESS_TOKEN_ENV,
+        SPOTIFY_CLIENT_ID_ENV,
+        SPOTIFY_CLIENT_SECRET_ENV,
+        SPOTIFY_REFRESH_TOKEN_ENV,
+        SPOTIFY_TOKEN_EXPIRES_AT_ENV,
+        REDIRECT_URI,
+        exchange_code_for_tokens,
+        generate_pkce,
+        get_auth_url,
+    )
+    from .secrets import delete_secret, get_secret, set_secret
+
+    client_id = get_secret(SPOTIFY_CLIENT_ID_ENV)
+    client_secret = get_secret(SPOTIFY_CLIENT_SECRET_ENV)
+
+    if not client_id or not client_secret:
+        print(f"Error: Spotify credentials not set. Set {SPOTIFY_CLIENT_ID_ENV} and {SPOTIFY_CLIENT_SECRET_ENV} first.")
+        return
+
+    # Generate PKCE if not provided
+    if not code_verifier:
+        code_verifier, code_challenge = generate_pkce()
+        print(f"PKCE code_verifier: {code_verifier}")
+    else:
+        # We need to regenerate the challenge from the verifier
+        import base64
+        import hashlib
+        code_challenge = base64.urlsafe_b64encode(
+            hashlib.sha256(code_verifier.encode()).digest()
+        ).rstrip(b"=").decode()
+
+    auth_url = get_auth_url(client_id, code_challenge)
+
+    print("Opening Spotify authorization page in your browser...")
+    print(f"If it doesn't open, visit this URL manually:\n{auth_url}\n")
+    webbrowser.open(auth_url)
+
+    print("\n" + "="*60)
+    print("AUTHORIZATION INSTRUCTIONS")
+    print("="*60)
+    print("1. Log in to Spotify if prompted")
+    print("2. Click 'Authorize' to grant permission")
+    print("3. Your browser will redirect to http://127.0.0.1:8080/callback?code=...")
+    print("4. Copy the 'code' parameter from the URL")
+    print("5. Run: uv run podcast-agent spotify-auth --code YOUR_CODE --code-verifier YOUR_VERIFIER")
+    print("="*60 + "\n")
+    print(f"IMPORTANT: Save this code_verifier for later: {code_verifier}")
+    print(f"Redirect URI to add in Spotify Dashboard: {REDIRECT_URI}")
+    print("="*60 + "\n")
+
+    if not code or not code_verifier:
+        print("No authorization code or code_verifier provided via --code and --code-verifier arguments.")
+        print("Please run: uv run podcast-agent spotify-auth --code YOUR_CODE --code-verifier YOUR_VERIFIER")
+        return
+
+    print("\nExchanging authorization code for tokens...")
+    tokens = await exchange_code_for_tokens(client_id, client_secret, code, code_verifier)
+    access_token = tokens.get("access_token")
+    refresh_token = tokens.get("refresh_token")
+    expires_in = tokens.get("expires_in", 3600)
+
+    # Store tokens
+    set_secret(SPOTIFY_ACCESS_TOKEN_ENV, access_token)
+    set_secret(SPOTIFY_REFRESH_TOKEN_ENV, refresh_token)
+    from datetime import datetime
+    expires_at = datetime.now().timestamp() + expires_in - 300  # 5 min buffer
+    set_secret(SPOTIFY_TOKEN_EXPIRES_AT_ENV, str(expires_at))
+
+    print("✓ Authorization successful!")
+    print("✓ Tokens have been stored in the OS keychain")
+    print("✓ Spotify playlist access is now enabled")
+
+
+def _spotify_auth_sync(code: str | None = None, code_verifier: str | None = None) -> None:
+    """Synchronous wrapper for Spotify OAuth."""
+    asyncio.run(_spotify_auth(code, code_verifier))
+
+
+async def _find_and_download_preview(title: str, artist: str, out: Path) -> bool:
+    """Find and download iTunes preview, then append to episode."""
+    import httpx
+    from .audio.excerpt import (
+        concatenate_mp3s,
+        download_preview,
+        find_itunes_preview_url,
+        generate_silence_mp3,
+    )
+
+    episode_mp3_path = out / "episode.mp3"
+    if not episode_mp3_path.exists():
+        return False
+
+    episode_mp3 = episode_mp3_path.read_bytes()
+
+    async with httpx.AsyncClient(timeout=30, follow_redirects=True) as client:
+        preview_url = await find_itunes_preview_url(client, title, artist)
+        if not preview_url:
+            return False
+
+        preview_path = out / "music_preview.mp3"
+        if not await download_preview(client, preview_url, preview_path):
+            return False
+
+    # Generate silence gap
+    silence_path = out / "silence.mp3"
+    silence_mp3 = generate_silence_mp3(duration_seconds=2.0)
+    silence_path.write_bytes(silence_mp3)
+
+    # Save original episode
+    episode_path = out / "episode_voice.mp3"
+    episode_path.write_bytes(episode_mp3)
+
+    # Concatenate: episode + silence + preview
+    if concatenate_mp3s([episode_path, silence_path, preview_path], episode_mp3_path):
+        return True
+    else:
+        # Restore original if concatenation failed
+        episode_mp3_path.write_bytes(episode_mp3)
+        return False
+
+
 def main() -> None:
     p = argparse.ArgumentParser(prog="podcast-agent")
-    p.add_argument("command", choices=["collect", "write", "tts", "run", "serve", "mail-check", "secret-set", "secret-delete", "secret-check", "secret-migrate"])
+    p.add_argument("command", choices=["collect", "write", "tts", "run", "serve", "mail-check", "secret-set", "secret-delete", "secret-check", "secret-migrate", "spotify-auth"])
+    p.add_argument("--code", help="spotify-auth: authorization code from Spotify (OAuth PKCE flow)")
+    p.add_argument("--code-verifier", help="spotify-auth: PKCE code verifier (from spotify-auth output)")
     p.add_argument("name", nargs="?", help="secret-set / secret-delete: name of the secret")
     p.add_argument("--config", default="config.yaml")
     p.add_argument("--date", help="output day folder (default: today)")
@@ -142,11 +280,27 @@ def main() -> None:
         for line in check_accounts(cfg) or ["no mail accounts configured"]:
             print(line)
         return
+
+    if cmd == "spotify-auth":
+        _spotify_auth_sync(args.code, args.code_verifier)
+        return
+
     needs = {"write": "data.json", "tts": "script.md"}.get(cmd)
     out = _day_dir(cfg, args.date, needs)
 
     if cmd in ("collect", "run"):
         data = asyncio.run(collect_all(cfg))
+        # Select a random track from Spotify playlist if enabled
+        if cfg.spotify.enabled and data.get("spotify"):
+            from .collectors.spotify_playlist import select_random_track
+            random_track = select_random_track(data["spotify"])
+            if random_track:
+                # Handle both SpotifyRelease object and dict
+                if hasattr(random_track, 'model_dump'):
+                    data["music_track"] = random_track.model_dump(mode="json")
+                else:
+                    data["music_track"] = random_track
+                data["spotify"] = []  # Clear the list, keep only the selected track
         (out / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"wrote {out / 'data.json'}")
     if cmd in ("write", "run"):
@@ -165,5 +319,25 @@ def main() -> None:
         else:
             synthesize = lambda text, c: synthesize_azure(text, c.tts)  # noqa: E731
         target = out / ("episode.mp3" if not args.tts else f"episode_{args.tts}.mp3")
-        target.write_bytes(synthesize(text, cfg))
+        episode_mp3 = synthesize(text, cfg)
+        target.write_bytes(episode_mp3)
         print(f"wrote {target}")
+
+        # Append music excerpt if a track was selected
+        data_path = out / "data.json"
+        if data_path.exists():
+            data = json.loads(data_path.read_text(encoding="utf-8"))
+        else:
+            data = {}
+        music_track = data.get("music_track")
+        if music_track and music_track.get("title") and music_track.get("artist"):
+            title = music_track["title"]
+            artist = music_track["artist"]
+            print(f"Looking for audio excerpt: {title} by {artist}")
+
+            try:
+                success = asyncio.run(_find_and_download_preview(title, artist, out))
+                if success:
+                    print(f"Appended music excerpt to {out / 'episode.mp3'}")
+            except Exception as e:
+                print(f"Error appending music excerpt: {e}, keeping voice-only episode")

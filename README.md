@@ -18,6 +18,8 @@ Pipeline: **collect** data, **write** a script with an LLM, **voice** it with a 
 | Mail | Read-only IMAP, or a local Maildir kept by `mbsync` | Local sorting, see `MAIL.md` |
 | News | Google News RSS per category | Order and categories are configurable |
 | Quote | citationdujour.fr | Built into the script without LLM commentary |
+| Outings | Optional (event APIs) | Weekend outing suggestions (concerts, exhibitions, movies, theater) - see `OUTINGS_SPOTIFY.md` |
+| Music Releases | iTunes Search API (no auth) | New album releases - free, no authentication required |
 | Insights | Rules (umbrella, frost, heat, wind, weekend) | Always mentioned in the script |
 
 Script: French by default (English supported), friendly tone, 1 to 8 minutes. Voice: Piper, Kyutai Pocket TTS (both
@@ -42,7 +44,7 @@ Edit `config.yaml` first (name, language, voice, news categories, engines). Ever
 
 | Command | Purpose |
 |---|---|
-| `collect` | Gather weather, agenda, reminders, mail, news, quote into `data.json` |
+| `collect` | Gather weather, agenda, reminders, mail, news, quote, music releases into `data.json` |
 | `write` | Write the script from `data.json` (saves `prompt_sent.txt`, exactly what the LLM received) |
 | `tts` | Voice `script.md`. `--tts piper\|pocket\|azure` tries another engine and writes `episode_<engine>.mp3` |
 | `run` | `collect`, `write`, `tts` |
@@ -55,12 +57,14 @@ Options: `--config FILE`, `--date YYYY-MM-DD` (output folder).
 ## Configuration highlights (`config.yaml`)
 
 - `user`: `name`, `assistant_name`, `language` (`fr` | `en`), `voice_gender`, `address_form` (`tu` | `vous`), `interests`.
+- `schedule`: `hour` (0-23) and `timezone` for daily automatic generation.
 - `news`: `categories` in episode order (`local`, `national`, `world`, `business`, `science`, `technology`, `sports`,
   `entertainment`, `health`), `items_per_category`.
 - `llm`: script writer. `provider: ollama` (local) or `openai` (any OpenAI-compatible API, with `base_url`) or
   `anthropic`; the API key name goes in `api_key_env`.
 - `mail.llm`: model that classifies mail; keep it local.
 - `tts`: `provider: piper | pocket | azure`; voice defaults come from `user.language` + `user.voice_gender`.
+- `itunes`: music releases from iTunes Search API (no authentication required).
 - `privacy`: what may leave the machine when a cloud model writes the script (see below).
 - `icloud`, `mail`: accounts, filters and rules.
 
@@ -85,7 +89,7 @@ Options: `--config FILE`, `--date YYYY-MM-DD` (output folder).
 ```
 config.yaml            personalization and engines
 src/podcast_agent/
-  collectors/          location, weather, news, quote, icloud (calendar), macos_reminders, mail
+  collectors/          location, weather, news, quote, icloud (calendar), macos_reminders, mail, outings, spotify_playlist
   mail/                read-only IMAP client, Maildir reader, parsing, local store, classification
   writer/              LLM clients (ollama, openai-compatible, anthropic), script prompts
   tts/                 piper, pocket (Kyutai), azure, speech normalisation, mp3 encoding
@@ -94,7 +98,7 @@ src/podcast_agent/
   secrets.py           keychain / environment lookup
   receiver.py          FastAPI receiver for the phone
   voices.py            voice catalog per language and gender
-deploy/                mbsync config, run-daily.sh, launchd plist
+deploy/                mbsync config, run-daily.sh, launchd plist, install-launchd.sh, setup-wake.sh
 tests/                 unit tests (fake servers, fake LLM, fake TTS)
 output/<date>/         data.json, script.md, prompt_sent.txt, episode.mp3
 data/                  local state: location, reminders, mail store (git-ignored where private)
@@ -105,12 +109,18 @@ data/                  local state: location, reminders, mail store (git-ignored
 1. `uv sync` and fill the secrets: `uv run podcast-agent secret-check`.
 2. Mail: `deploy/mbsyncrc.example` (pull-only) and `MAIL.md`.
 3. Phone: location (and reminders on non-Mac hosts) through iPhone Shortcuts, see `SHORTCUTS.md`.
-4. Schedule `deploy/run-daily.sh` (launchd plist provided, or cron / systemd timer) for about 06:00.
+4. Configure the schedule in `config.yaml` under `schedule.hour` (default: 6).
+5. On macOS, run `./deploy/install-launchd.sh` to install the launch agent (runs daily at the configured hour).
+   Logs go to `logs/daily.log`.
+6. Optional: run `sudo ./deploy/setup-wake.sh` to automatically wake the computer 5 minutes before the job.
+   For Linux, set up a cron job or systemd timer (with `rtcwake` for wake-up).
 
 ## More documentation
 
 - `MAIL.md`: read-only mail design, provider setup, secrets.
 - `SHORTCUTS.md`: iPhone Shortcuts, reaching the receiver over HTTPS, reminders on Mac.
+- `SCHEDULE_SETUP.md`: schedule configuration, launch agent installation and management.
+- `OUTINGS_SPOTIFY.md`: outing suggestions and Spotify new releases configuration.
 - `../Solution Architecture.md`: requirements, architecture decisions, costs, risks.
 
 ## Known limits
