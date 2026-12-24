@@ -2,7 +2,7 @@
 # Install the podcast-agent daily job to macOS launchd
 set -euo pipefail
 
-PROJECT_DIR="/Users/jiceher/Documents/podcast-agent"
+PROJECT_DIR="/Users/jiceher/podcast-agent"
 PLIST_FILE="$PROJECT_DIR/deploy/com.podcast-agent.daily.plist"
 LAUNCH_AGENT_DIR="$HOME/Library/LaunchAgents"
 TARGET_PLIST="$LAUNCH_AGENT_DIR/com.podcast-agent.daily.plist"

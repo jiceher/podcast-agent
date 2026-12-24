@@ -169,6 +169,7 @@ class Config(BaseModel):
     script: ScriptConfig = ScriptConfig()
     tts: TTSConfig = TTSConfig()
     output_dir: Path = Path("output")
+    publish_dir: Path = Path("~/Documents/podcast-agent/output")  # final episodes: episode-dd-mm-yyyy.mp3
 
     @model_validator(mode="after")
     def _derive_voices(self):

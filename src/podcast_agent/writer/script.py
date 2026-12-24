@@ -1,6 +1,6 @@
 import json
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from ..config import Config
@@ -27,9 +27,9 @@ Règles strictes :
 - Météo : cite le jour par son nom tel qu'il figure dans les données (ne calcule jamais de jour de la semaine) ; pour les jours suivants, ne retiens que ce qui compte (pluie, froid, week-end). N'écris jamais « les conseils », « les données » ni « la rubrique » : intègre les conseils naturellement.
 - Actualités : traite CHAQUE rubrique fournie (France, Monde, Science, Sport...) en une à trois phrases, sans en omettre.
 - Courrier : indique le nombre de messages importants (personnels d'abord, puis administratifs) avec l'expéditeur et l'essentiel, puis, uniquement si la clé « ignorés » figure dans les données, en une phrase combien d'autres messages ont été ignorés ; sinon ne parle pas de messages ignorés. Ne cite jamais de lien, de numéro, de code ni de montant précis de compte. Si un compte est inaccessible, dis-le brièvement.
-- Ordre des rubriques : météo, agenda, rappels, courrier, actualités, sorties, spotify, citation. Agenda : détaille aujourd'hui avec les heures, puis résume brièvement les jours suivants jusqu'à dimanche ; s'il n'y a rien aujourd'hui, dis-le en une phrase. Heures dites à la française (« quatorze heures trente »). Rappels : cite ceux en retard ou à échéance proche, regroupe les autres ; si la clé « rappels » est absente, n'en parle pas du tout.
+- Ordre des rubriques : météo, agenda, rappels, courrier, actualités, sorties, citation, puis conclusion ; la musique du jour, si présente, est annoncée dans la toute dernière phrase. Agenda : détaille aujourd'hui avec les heures, puis résume brièvement les jours suivants jusqu'à dimanche ; s'il n'y a rien aujourd'hui, dis-le en une phrase. Heures dites à la française (« quatorze heures trente »). Rappels : cite ceux en retard ou à échéance proche (au plus un mois), regroupe les autres ; si la clé « rappels » est absente, n'en parle pas du tout.
 |- Sorties : si présentes, mentionne 2 à 3 idées de sorties pour le week-end, choisies selon les centres d'intérêt de l'auditeur (films, expositions, histoire, littérature...), avec le titre et la source ; ce sont des titres d'actualité, n'invente ni dates ni horaires ni lieux précis.
-|- Spotify : si présentes, mentionne la sélection musicale du jour (titre, artiste) et annonce qu'un extrait sera joué à la fin. Si la clé « musique_du_jour » figure dans les données, mentionne-la et annonce qu'un extrait de cette musique sera joué à la fin du podcast.
+|- Spotify : si présentes, mentionne les nouveautés. Si la clé « musique_du_jour » figure dans les données, ne la mentionne QUE dans la toute dernière phrase du podcast, après la citation et ton mot d'encouragement : annonce la musique (titre, artiste) et dis qu'un extrait va être joué maintenant. Rien ne doit suivre cette phrase.
 - Identifiants : les éléments entre doubles crochets (par exemple [[PERSONNE1]], [[LIEU1]], [[UTILISATEUR]]) sont des identifiants à recopier exactement, sans les modifier ni les traduire ni les décliner ; traite-les comme le vrai nom ou le vrai lieu.
 - Agenda : reprends les titres d'événements tels quels, sans les interpréter ni ajouter de détail (ne transforme pas « Xbox » en « session Xbox »).
 - Messages ignorés : n'en parle que si leur nombre figure dans les données.
@@ -50,10 +50,10 @@ Strict rules:
 - Get straight to the point: no filler, no personal remarks, no opinions, no commentary on the news, no rhetorical questions or questions to the listener. State the facts of the headlines concisely and neutrally, adding nothing.
 - Quote of the day: do not write it yourself. Put the marker [[CITATION]] alone on a line where it should be read (just before your conclusion); it will be replaced automatically. Do not introduce or comment on it.
 - Mail ("courrier"): give the number of important messages (personal first, then administrative) with sender and gist, then, only if the key "ignorés" is present in the data, in one sentence how many others were ignored; otherwise do not mention ignored messages. Never quote links, numbers, codes or account amounts. If an account is unreachable, say so briefly (the data is in French: express it in English).
-- Section order: weather, agenda, reminders, mail, news, outings, spotify, quote. Agenda: detail today with times, then briefly summarize the following days until Sunday; if nothing today, say so in one sentence. Reminders: mention overdue or soon-due ones, group the others.
+- Section order: weather, agenda, reminders, mail, news, outings, quote, music of the day (at the very end). Agenda: detail today with times, then briefly summarize the following days until Sunday; if nothing today, say so in one sentence. Reminders: mention overdue or soon-due ones, group the others.
 |- Outings: if present, mention 2-3 weekend outing ideas chosen to match the listener's interests (movies, exhibitions, history, literature...) with title and source; these are news headlines, do not invent dates, times or precise venues.
 |- Spotify: if present, mention 2-3 new music releases with title, artist and album type.
-|- Music of the day: if the key "musique_du_jour" is in the data, mention it and announce that an excerpt of this music will play at the end of the podcast.
+|- Music of the day: if the key "musique_du_jour" is in the data, mention it ONLY in the very last sentence of the podcast, after the quote and your encouraging word: name the music (title, artist) and say an excerpt plays now. Nothing may follow that sentence.
 - Identifiers: items in double square brackets (e.g. [[PERSONNE1]], [[LIEU1]], [[UTILISATEUR]]) are identifiers to copy exactly, without changing, translating or inflecting them; treat them as the real name or place.
 - Agenda: use event titles as they are, without interpreting or adding detail.
 - Ignored messages: only mention them if their number is in the data.
@@ -151,10 +151,13 @@ def _agenda(events: list[dict] | None, red: Redactor | None = None) -> list[dict
 def _reminders(reminders: list[dict] | None, red: Redactor | None = None) -> list[dict] | None:
     out = []
     for r in reminders or []:
+        if not r.get("due"):
+            continue
+        due = datetime.fromisoformat(r["due"])
+        if due.replace(tzinfo=None) > datetime.now() + timedelta(days=30):
+            continue
         item = {"titre": red.scrub(r["title"]) if red else r["title"]}
-        if r.get("due"):
-            due = datetime.fromisoformat(r["due"])
-            item["échéance"] = f"{french_date(due.date())} à {_hhmm(due)}" if (due.hour or due.minute) else french_date(due.date())
+        item["échéance"] = f"{french_date(due.date())} à {_hhmm(due)}" if (due.hour or due.minute) else french_date(due.date())
         if r.get("overdue"):
             item["en_retard"] = True
         out.append(item)

@@ -5,14 +5,30 @@ user:
   language: fr             # fr | en : language of the script AND of the voice
   voice_gender: female     # female | male
   address_form: tu         # tu | vous (French only)
-  interests: []            # free hints used to pick highlights, e.g. [football, astronomie, cinéma]
+  interests: [movie, photography, history, litterature]            # free hints used to pick highlights, e.g. [football, astronomie, cinéma]
 
 news:
   country: FR              # Google News edition
   # Order matters (episode order).
   # Available: local, national, world, business, science, technology, sports, entertainment, health
-  categories: [national, world, science, sports]
-  items_per_category: 3
+  categories: [local, national, world, science, technology, health, sports, entertainment]
+  items_per_category: 1
+
+# ---- Schedule (when to generate the podcast) ---------------------------------
+schedule:
+  hour: 6  # 0-23: when the daily podcast is generated (macOS launchd / Linux cron)
+  timezone: Europe/Paris  # timezone for the schedule
+
+# ---- iCloud (calendar, reminders) -------------------------------------------
+icloud:
+  # Credentials are in .env (ICLOUD_USERNAME, ICLOUD_APP_PASSWORD)
+  # Calendar: leave empty to sync all calendars, or specify names
+  calendars: []
+  exclude_calendars: [Anniversaires, "Jours fériés"]
+  # Reminders: auto = macOS Reminders app on this Mac, file = JSON from iPhone Shortcut, caldav = via iCloud (legacy lists only)
+  reminders_source: auto
+  reminder_lists: []  # empty = all lists
+  reminders_file: data/reminders.json
 
 # ---- Location --------------------------------------------------------------
 timezone: Europe/Paris
@@ -60,15 +76,32 @@ script:
 #   llm: {provider: ollama, model: qwen3:8b}       # local model recommended: mail never leaves the machine
 
 mail:
-  llm: {provider: ollama, model: qwen3:8b}   # mail bodies are classified locally, never sent to a cloud API
+  llm: {provider: openai, base_url: https://api.deepseek.com, model: deepseek-chat, api_key_env: DEEPSEEK_API_KEY}
   lookback_hours: 24
   retention_days: 30
   accounts:
-    # Direct read-only IMAP (credentials from the OS keychain). Windows test setup.
-    - {name: Free, host: imap.free.fr, username_env: FREE_USER, password_env: FREE_PASS}
-    - {name: "1&1", host: imap.ionos.fr, username_env: ONE_USER, password_env: ONE_PASS}
     # On the Mac (target), use local copies kept by mbsync instead, see deploy/mbsyncrc.example:
-    # - {name: Free, type: maildir, path: ~/Mail/free}
-    # - {name: "1&1", type: maildir, path: ~/Mail/ionos}
+    - {name: Free, type: maildir, path: ~/Mail/free}
+    - {name: "1&1", type: maildir, path: ~/Mail/ionos}
+    # Direct read-only IMAP (credentials from the OS keychain). Windows test setup.
+    # - {name: Free, host: imap.free.fr, username_env: FREE_USER, password_env: FREE_PASS}
+    # - {name: "1&1", host: imap.ionos.fr, username_env: ONE_USER, password_env: ONE_PASS}
   rules:
     administrative_senders: [impots.gouv.fr, ameli.fr, laposte.fr]
+
+# ---- Outings (concerts, exhibitions, movies, theater) -----------------------
+# Weekend ideas searched (Google News) from user.interests + home.city
+outings:
+  enabled: true
+  categories: [concert, exhibition, movie, theater]
+  max_items: 5
+
+# ---- Music Releases (Spotify Playlist, requires OAuth) ---------------------------
+# Note: Uses Spotify API to get playlist items. Requires OAuth 2.0 authorization.
+# Run 'uv run podcast-agent spotify-auth --code YOUR_CODE' to authorize.
+spotify:
+  enabled: true  # Set to true after running 'uv run podcast-agent spotify-auth'
+  client_id_env: SPOTIFY_CLIENT_ID
+  client_secret_env: SPOTIFY_CLIENT_SECRET
+  playlist_id: "5oXFlMFTmq3LvXXQCrpMB6"
+  max_releases: 5

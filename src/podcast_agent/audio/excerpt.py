@@ -192,3 +192,37 @@ def concatenate_mp3s(mp3_files: list[Path], output_path: Path) -> bool:
     except Exception as e:
         log.warning("Failed to concatenate MP3s: %r", e)
         return False
+
+
+def _decode_pcm(path: Path, sample_rate: int | None = None) -> tuple[bytes, int]:
+    """Decode any audio file to 16-bit mono PCM (afconvert); returns (pcm, sample_rate)."""
+    wav_path = path.with_suffix(".decoded.wav")
+    fmt = f"LEI16@{sample_rate}" if sample_rate else "LEI16"
+    cmd = ["afconvert", "-f", "WAVE", "-d", fmt, "-c", "1", str(path), str(wav_path)]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"afconvert failed: {r.stderr}")
+    try:
+        with wave.open(str(wav_path), "rb") as w:
+            return w.readframes(w.getnframes()), w.getframerate()
+    finally:
+        wav_path.unlink(missing_ok=True)
+
+
+def append_excerpt(voice_mp3: Path, preview: Path, output_path: Path, gap_seconds: float = 1.5, tail_seconds: float = 0.5) -> bool:
+    """Decode voice + preview to PCM at the voice sample rate and re-encode as ONE mp3.
+
+    Binary MP3 concatenation breaks when sample rates differ (voice 24 kHz vs preview 22.05 kHz): players keep the
+    first header, so the excerpt is silent/garbled and the end of the voice is cut."""
+    try:
+        from ..tts.audio import pcm_to_mp3
+
+        voice, rate = _decode_pcm(voice_mp3)
+        music, _ = _decode_pcm(preview, rate)
+        silence = b"\x00\x00" * int(rate * gap_seconds)
+        tail = b"\x00\x00" * int(rate * tail_seconds)
+        output_path.write_bytes(pcm_to_mp3(voice + tail + silence + music, rate))
+        return True
+    except Exception as e:
+        log.warning("Failed to append excerpt: %r", e)
+        return False

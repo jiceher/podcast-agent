@@ -206,12 +206,7 @@ def _spotify_auth_sync(code: str | None = None, code_verifier: str | None = None
 async def _find_and_download_preview(title: str, artist: str, out: Path) -> bool:
     """Find and download iTunes preview, then append to episode."""
     import httpx
-    from .audio.excerpt import (
-        concatenate_mp3s,
-        download_preview,
-        find_itunes_preview_url,
-        generate_silence_mp3,
-    )
+    from .audio.excerpt import download_preview, find_itunes_preview_url
 
     episode_mp3_path = out / "episode.mp3"
     if not episode_mp3_path.exists():
@@ -228,22 +223,14 @@ async def _find_and_download_preview(title: str, artist: str, out: Path) -> bool
         if not await download_preview(client, preview_url, preview_path):
             return False
 
-    # Generate silence gap
-    silence_path = out / "silence.mp3"
-    silence_mp3 = generate_silence_mp3(duration_seconds=2.0)
-    silence_path.write_bytes(silence_mp3)
+    from .audio.excerpt import append_excerpt
 
-    # Save original episode
     episode_path = out / "episode_voice.mp3"
     episode_path.write_bytes(episode_mp3)
-
-    # Concatenate: episode + silence + preview
-    if concatenate_mp3s([episode_path, silence_path, preview_path], episode_mp3_path):
+    if append_excerpt(episode_path, preview_path, episode_mp3_path):
         return True
-    else:
-        # Restore original if concatenation failed
-        episode_mp3_path.write_bytes(episode_mp3)
-        return False
+    episode_mp3_path.write_bytes(episode_mp3)
+    return False
 
 
 def main() -> None:
@@ -341,3 +328,10 @@ def main() -> None:
                     print(f"Appended music excerpt to {out / 'episode.mp3'}")
             except Exception as e:
                 print(f"Error appending music excerpt: {e}, keeping voice-only episode")
+        if not args.tts:
+            import shutil
+            dest = cfg.publish_dir.expanduser()
+            dest.mkdir(parents=True, exist_ok=True)
+            final = dest / f"episode-{date.today():%d-%m-%Y}.mp3"
+            shutil.move(str(target), final)
+            print(f"moved episode to {final}")
