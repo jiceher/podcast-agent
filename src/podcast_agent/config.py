@@ -124,7 +124,7 @@ class LLMConfig(BaseModel):
     max_tokens: int = 3000
     base_url: str = "http://localhost:11434"
     model: str = "qwen3:14b"
-    temperature: float = 0.7
+    temperature: float | None = 0.7  # None: omit (some newer models reject it)
     num_ctx: int = 8192
     timeout_s: int = 900
 

@@ -44,7 +44,7 @@ class AnthropicLLM:
             json={
                 "model": self.cfg.model,
                 "max_tokens": self.cfg.max_tokens,
-                "temperature": self.cfg.temperature,
+                **({"temperature": self.cfg.temperature} if self.cfg.temperature is not None else {}),
                 "system": system,
                 "messages": [{"role": "user", "content": user}],
             },
