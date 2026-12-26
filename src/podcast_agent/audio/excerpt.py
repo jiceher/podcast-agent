@@ -209,7 +209,22 @@ def _decode_pcm(path: Path, sample_rate: int | None = None) -> tuple[bytes, int]
         wav_path.unlink(missing_ok=True)
 
 
-def append_excerpt(voice_mp3: Path, preview: Path, output_path: Path, gap_seconds: float = 1.5, tail_seconds: float = 0.5) -> bool:
+def apply_fades(pcm: bytes, rate: int, fade_in_s: float = 2.0, fade_out_s: float = 2.0) -> bytes:
+    """Linear fade in/out on 16-bit mono PCM."""
+    from array import array
+
+    a = array("h")
+    a.frombytes(pcm)
+    n = len(a)
+    fi, fo = min(int(rate * fade_in_s), n // 2), min(int(rate * fade_out_s), n // 2)
+    for i in range(fi):
+        a[i] = int(a[i] * i / fi)
+    for i in range(fo):
+        a[n - 1 - i] = int(a[n - 1 - i] * i / fo)
+    return a.tobytes()
+
+
+def append_excerpt(voice_mp3: Path, preview: Path, output_path: Path, gap_seconds: float = 1.5, tail_seconds: float = 0.5, fade_seconds: float = 2.0) -> bool:
     """Decode voice + preview to PCM at the voice sample rate and re-encode as ONE mp3.
 
     Binary MP3 concatenation breaks when sample rates differ (voice 24 kHz vs preview 22.05 kHz): players keep the
@@ -219,6 +234,7 @@ def append_excerpt(voice_mp3: Path, preview: Path, output_path: Path, gap_second
 
         voice, rate = _decode_pcm(voice_mp3)
         music, _ = _decode_pcm(preview, rate)
+        music = apply_fades(music, rate, fade_seconds, fade_seconds)
         silence = b"\x00\x00" * int(rate * gap_seconds)
         tail = b"\x00\x00" * int(rate * tail_seconds)
         output_path.write_bytes(pcm_to_mp3(voice + tail + silence + music, rate))

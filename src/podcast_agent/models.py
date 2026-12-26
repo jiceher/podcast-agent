@@ -85,6 +85,7 @@ class Outing(BaseModel):
     location: str | None = None
     description: str = ""
     link: str | None = None
+    pick: str | None = None  # LLM-extracted top recommendation from the source article
 
 
 class SpotifyRelease(BaseModel):

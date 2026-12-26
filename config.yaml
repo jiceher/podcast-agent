@@ -57,6 +57,7 @@ tts:
     Puyraimond: Puiraimon
     Zemmour: Zémour
     Ebner: Èbnère
+    Marylin: Mariline
 
 script:
   target_words: 1000

@@ -53,7 +53,7 @@ async def _search(client: httpx.AsyncClient, cfg: Config, category: str, query: 
     return items
 
 
-async def collect_outings(cfg: Config, client: httpx.AsyncClient, city: str) -> list[Outing]:
+async def collect_outings(cfg: Config, client: httpx.AsyncClient, city: str, llm=None) -> list[Outing]:
     queries = build_queries(cfg, city)
     per_query = max(1, -(-cfg.outings.max_items // len(queries)))
     res = await asyncio.gather(*(_search(client, cfg, c, q, per_query) for c, q in queries), return_exceptions=True)
@@ -71,4 +71,8 @@ async def collect_outings(cfg: Config, client: httpx.AsyncClient, city: str) -> 
             if o and o.title.lower() not in seen and len(outings) < cfg.outings.max_items:
                 seen.add(o.title.lower())
                 outings.append(o)
+    if llm is not None:
+        from .outing_picks import add_picks
+
+        await add_picks(client, llm, outings)
     return outings

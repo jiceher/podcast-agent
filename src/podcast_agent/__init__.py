@@ -38,7 +38,7 @@ async def collect_all(cfg) -> dict:
             asyncio.to_thread(collect_mail, cfg, make_llm(cfg.mail.llm or cfg.llm)),
         ]
         if cfg.outings.enabled:
-            tasks.append(collect_outings(cfg, client, loc.city))
+            tasks.append(collect_outings(cfg, client, loc.city, make_llm(cfg.llm)))
         else:
             tasks.append(asyncio.sleep(0))  # Placeholder
         if cfg.spotify.enabled:
