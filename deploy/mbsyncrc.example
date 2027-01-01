@@ -1,0 +1,60 @@
+# ~/.mbsyncrc : PULL-ONLY copy of your mailboxes to ~/Mail (nothing is ever written to the servers).
+# Passwords come from the macOS Keychain (PassCmd), never from a file. Check option names with `man mbsync`
+# for your isync version (1.4+: TLSType; older: SSLType).
+#
+# Store each password once (you are prompted, nothing is echoed):
+#   security add-generic-password -s mbsync-free -a YOUR_FREE_LOGIN -w
+#   security add-generic-password -s mbsync-ionos -a YOU@YOUR-DOMAIN -w
+# Linux alternative:  PassCmd "secret-tool lookup service mbsync-free"   or   PassCmd "pass show mail/free"
+
+# ---------- Free ----------
+IMAPAccount free
+Host imap.free.fr
+User YOUR_FREE_LOGIN
+PassCmd "security find-generic-password -s mbsync-free -a YOUR_FREE_LOGIN -w"
+TLSType IMAPS
+CertificateFile /etc/ssl/cert.pem
+
+IMAPStore free-remote
+Account free
+
+MaildirStore free-local
+Path ~/Mail/free/
+Inbox ~/Mail/free/INBOX
+SubFolders Verbatim
+
+Channel free
+Far :free-remote:
+Near :free-local:
+Patterns INBOX
+Sync Pull
+Create Near
+Remove None
+Expunge None
+SyncState *
+
+# ---------- 1&1 / IONOS ----------
+IMAPAccount ionos
+Host imap.ionos.fr
+User YOU@YOUR-DOMAIN
+PassCmd "security find-generic-password -s mbsync-ionos -a YOU@YOUR-DOMAIN -w"
+TLSType IMAPS
+CertificateFile /etc/ssl/cert.pem
+
+IMAPStore ionos-remote
+Account ionos
+
+MaildirStore ionos-local
+Path ~/Mail/ionos/
+Inbox ~/Mail/ionos/INBOX
+SubFolders Verbatim
+
+Channel ionos
+Far :ionos-remote:
+Near :ionos-local:
+Patterns INBOX
+Sync Pull
+Create Near
+Remove None
+Expunge None
+SyncState *

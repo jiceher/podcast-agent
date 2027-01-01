@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>podcast-agent settings</title>
+<style>
+  :root { color-scheme: light dark; --line: #8884; --accent: #2563eb; }
+  body { font: 15px/1.45 -apple-system, system-ui, sans-serif; margin: 0; background: Canvas; color: CanvasText; }
+  header { position: sticky; top: 0; background: Canvas; border-bottom: 1px solid var(--line); padding: 10px 20px; display: flex; gap: 16px; align-items: center; z-index: 1; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  main { display: flex; gap: 24px; max-width: 980px; margin: auto; padding: 20px; }
+  nav { position: sticky; top: 70px; align-self: flex-start; width: 190px; }
+  nav button { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 7px 10px; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; }
+  nav button.on { background: var(--accent); color: #fff; }
+  section { display: none; flex: 1; min-width: 0; } section.on { display: block; }
+  .field { margin-bottom: 14px; } .field > label { display: block; font-weight: 600; }
+  .help { opacity: .65; font-size: 13px; }
+  input:not([type=checkbox]), select, textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; }
+  textarea { min-height: 110px; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin: 8px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .primary { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 7px 16px; font: inherit; cursor: pointer; }
+  summary { cursor: pointer; margin: 10px 0; }
+  #status { font-size: 13px; max-width: 520px; } #status.error { color: #dc2626; }
+  @media (max-width: 700px) { main { display: block; } nav { position: static; width: auto; display: flex; flex-wrap: wrap; } nav button { width: auto; } }
+</style>
+</head>
+<body>
+<header><h1>podcast-agent settings</h1><span id="status" role="status"></span><button class="primary" id="save">Save</button></header>
+<main><nav id="nav"></nav></main>
+<script>
+const token = location.hash.slice(1), main = document.querySelector("main"), nav = document.getElementById("nav");
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+let readers = [], secretInputs = [], birthday, current = 0;
+
+async function api(path, body) {
+  const r = await fetch(path, { method: body ? "POST" : "GET", headers: { "x-setup-token": token, "content-type": "application/json" }, body: body && JSON.stringify(body) });
+  const j = await r.json();
+  if (!r.ok) throw new Error(typeof j.detail === "string" ? j.detail : JSON.stringify(j.detail));
+  return j;
+}
+const say = (text, error) => { const s = document.getElementById("status"); s.textContent = text; s.className = error ? "error" : ""; };
+
+function accounts(value) {
+  const box = el("div"), cards = [];
+  const add = (a = { type: "imap" }) => {
+    const inputs = {}, card = el("div", { className: "card" });
+    for (const [key, label] of [["name", "Name"], ["type", "Type"], ["host", "IMAP server"], ["port", "Port"], ["username_env", "Login entry name"], ["password_env", "Password entry name"], ["path", "Local folder (maildir)"]]) {
+      inputs[key] = key === "type" ? el("select", {}, el("option", { value: "imap" }, "imap"), el("option", { value: "maildir" }, "maildir")) : el("input");
+      inputs[key].value = a[key] ?? (key === "type" ? "imap" : "");
+      card.append(el("label", {}, label, inputs[key]));
+    }
+    const entry = { a, inputs };
+    card.append(el("button", { type: "button", onclick: () => { cards.splice(cards.indexOf(entry), 1); card.remove(); } }, "Remove mailbox"));
+    cards.push(entry); box.insertBefore(card, more);
+  };
+  const more = el("button", { type: "button", onclick: () => add() }, "Add a mailbox");
+  box.append(more); (value || []).forEach(add);
+  return [box, () => cards.map(({ a, inputs }) => {
+    const out = { ...a };
+    for (const [k, i] of Object.entries(inputs)) { if (i.value === "") delete out[k]; else out[k] = k === "port" ? Number(i.value) : i.value; }
+    return out;
+  })];
+}
+
+function control(f) {
+  const v = f.present ? f.value : f.default;
+  if (f.type === "accounts") return accounts(f.value);
+  if (f.type === "bool") { const i = el("input", { type: "checkbox", checked: !!v }); return [i, () => i.checked]; }
+  if (f.type === "select") {
+    const i = el("select", {}, ...(f.present || v ? [] : [el("option", { value: "" }, "(default)")]), ...f.options.map(o => el("option", { value: o }, o)));
+    i.value = v ?? ""; return [i, () => i.value || null];
+  }
+  if (f.type === "map") {
+    const i = el("textarea", { value: Object.entries(v || {}).map(([k, x]) => `${k} = ${x}`).join("\n") });
+    return [i, () => Object.fromEntries(i.value.split("\n").filter(l => l.includes("=")).map(l => [l.slice(0, l.indexOf("=")).trim(), l.slice(l.indexOf("=") + 1).trim()]))];
+  }
+  const i = el("input", { value: f.type === "list" ? (v || []).join(", ") : v ?? "" });
+  if (f.type === "list") return [i, () => i.value.split(",").map(s => s.trim()).filter(Boolean)];
+  if (f.type.endsWith("int") || f.type.endsWith("float")) {
+    i.type = "number"; i.step = f.type === "int" ? 1 : "any";
+    return [i, () => i.value === "" ? null : Number(i.value)];
+  }
+  return [i, () => i.value === "" ? null : i.value];
+}
+
+const row = (label, node, help) => el("div", { className: "field" }, el("label", {}, label), node, el("div", { className: "help" }, help || ""));
+
+function show(n) {
+  current = n;
+  [...nav.children].forEach((b, i) => b.classList.toggle("on", i === n));
+  main.querySelectorAll("section").forEach((s, i) => s.classList.toggle("on", i === n));
+}
+
+async function load() {
+  const data = await api("/api/settings");
+  readers = []; secretInputs = []; nav.textContent = ""; main.querySelectorAll("section").forEach(s => s.remove());
+  const page = (title) => { const s = el("section", {}, el("h2", {}, title)); main.append(s); const n = nav.children.length; nav.append(el("button", { onclick: () => show(n) }, title)); return s; };
+  for (const section of data.sections) {
+    const s = page(section.title), more = el("details", {}, el("summary", {}, "Advanced settings"));
+    for (const f of section.fields) {
+      const [node, read] = control(f), initial = JSON.stringify(read());
+      readers.push({ path: f.path, read, initial });
+      (f.advanced ? more : s).append(row(f.label, node, f.help));
+    }
+    if (section.title === "You") {
+      birthday = el("input", { type: "date", value: data.birthday }); birthday.dataset.initial = data.birthday;
+      s.append(row("Your birthday", birthday, "Optional. Kept private in .env; only used to wish you a happy birthday."));
+    }
+    if (section.title === "Daily schedule") s.append(el("button", { className: "primary", onclick: enable }, "Save and turn on daily generation (macOS)"));
+    if (more.children.length > 1) s.append(more);
+  }
+  const keys = page("Keys and passwords");
+  keys.append(el("p", { className: "help" }, "Stored in the private .env file of this computer. Saved values are never displayed; leave a box empty to keep it. Save after adding a mailbox to see its entries here."));
+  for (const k of data.secrets) {
+    const i = el("input", { type: "password", autocomplete: "new-password", placeholder: k.set ? "saved" : "not set" });
+    secretInputs.push([k.name, i]); keys.append(row(k.name, i));
+  }
+  show(current);
+}
+
+async function save() {
+  const changes = {};
+  for (const r of readers) { const v = r.read(); if (JSON.stringify(v) !== r.initial) changes[r.path] = v; }
+  const secrets = Object.fromEntries(secretInputs.filter(([, i]) => i.value).map(([n, i]) => [n, i.value]));
+  try {
+    await api("/api/settings", { changes, secrets, birthday: birthday.value === birthday.dataset.initial ? null : birthday.value });
+    await load(); say("Saved"); return true;
+  } catch (e) { say("Not saved: " + e.message, true); return false; }
+}
+async function enable() {
+  if (!await save()) return;
+  try { say((await api("/api/schedule", {})).message); } catch (e) { say(e.message, true); }
+}
+document.getElementById("save").onclick = save;
+load().catch(e => say(e.message, true));
+</script>
+</body>
+</html>

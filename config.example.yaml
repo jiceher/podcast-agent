@@ -1,0 +1,48 @@
+# Copy of the settings, without anything personal. Easiest way to edit: `uv run podcast-agent setup`.
+# Keys and passwords never go here: they belong in .env (see .env.example) or in the system keychain.
+user:
+  name: ""                 # how the host addresses you
+  assistant_name: ""       # optional name of the host
+  language: fr             # fr | en : language of the script AND of the voice
+  voice_gender: female     # female | male
+  address_form: vous       # tu | vous (French only)
+  interests: []            # e.g. [cinema, photography, history]
+
+schedule:
+  hour: 6
+  minute: 0
+
+timezone: Europe/Paris
+home:                      # used when the phone position is unknown (see SHORTCUTS.md)
+  city: Paris
+  latitude: 48.8566
+  longitude: 2.3522
+
+news:
+  country: FR
+  # Order matters. Available: local, national, world, business, science, technology, sports, entertainment, health
+  categories: [national, world, science, technology]
+  items_per_category: 2
+
+llm:                       # script writer: ollama | anthropic | openai (any OpenAI-compatible API)
+  provider: ollama
+  base_url: http://localhost:11434
+  model: qwen3:14b
+
+tts:
+  provider: piper          # piper (local) | pocket (local, needs: uv sync --extra pocket) | azure (cloud)
+  pronunciations: {}       # word: how to say it
+
+script:
+  target_words: 700
+  max_words: 1100
+
+# Mail is optional and read-only, see MAIL.md
+mail:
+  accounts: []
+
+outings:
+  enabled: true
+
+spotify:
+  enabled: false
